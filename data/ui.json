@@ -496,7 +496,7 @@
     "ja": "資料・運営情報",
     "en": "Sources & site info"
   },
-  "infoExtUrl": "",
+  "infoExtUrl": "about/",
   "soundHint": {
     "ja": "音をオンにして、お楽しみください。",
     "en": "Best enjoyed with sound on."
@@ -548,6 +548,18 @@
   "wNote": {
     "ja": "お名前や連絡先、ほかの人が分かることは書かないでください。書いたメモは、店の外の受付（Googleフォーム）に届きます。",
     "en": "Please don't write names, contact details or anything that identifies someone. Your note is sent to a form outside the bar (Google Forms)."
+  },
+  "wPolicy": {
+    "ja": "書く前に：",
+    "en": "Before you write:"
+  },
+  "guideTitle": {
+    "ja": "ご利用案内",
+    "en": "Guide & Terms"
+  },
+  "privacyTitle": {
+    "ja": "プライバシーポリシー",
+    "en": "Privacy Policy"
   },
   "wSend": {
     "ja": "マスターにわたす",

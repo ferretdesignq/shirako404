@@ -1,0 +1,136 @@
+{
+  "_note": "ご利用案内（/guide/）とプライバシーポリシー（/privacy/）の文章。tools/build_site.js がここから情報ページを作る。{contact} はお問い合わせ先（contact）に置きかわる。文章の確定はいずみP。",
+  "updated": "2026-12-01",
+  "contact": {
+    "ja": "（お問い合わせ先：未定）",
+    "en": "(Contact: to be announced)",
+    "url": ""
+  },
+  "guide": {
+    "title": { "ja": "ご利用案内", "en": "Guide & Terms" },
+    "lead": {
+      "ja": "SHIRAKO 404 を楽しんでいただくための、約束ごとと大切なお知らせです。",
+      "en": "A few promises and notes to help you enjoy SHIRAKO 404."
+    },
+    "sections": [
+      {
+        "h": { "ja": "この作品について", "en": "About this piece" },
+        "p": [
+          { "ja": "SHIRAKO 404 は、千葉県長生郡白子町を舞台にした、架空のバーのウェブ作品です。実在のお店ではありません。", "en": "SHIRAKO 404 is a web piece about a fictional bar set in Shirako, Chosei District, Chiba. It is not a real shop." },
+          { "ja": "このバーでは、お酒も飲みものも出しません。お酒をすすめる作品ではありません。", "en": "No alcohol or drinks are served, and this piece does not encourage drinking." },
+          { "ja": "白子町・白子町観光協会など、町や団体の公式の事業ではありません。町の正式な情報は、白子町のウェブサイトをご覧ください。", "en": "This is not an official project of Shirako Town, the Shirako Tourism Association or any other body. For official information, please see the town's website." },
+          { "ja": "無料で、登録もいりません。", "en": "It is free and needs no sign-up." }
+        ]
+      },
+      {
+        "h": { "ja": "事実と創作の見分け方", "en": "Telling fact from fiction" },
+        "p": [
+          { "ja": "店の会話は、物語として楽しんでください。コースターの裏や地図では、「史実・記録」「伝承」「伝言板より」「LCLの作品」「このバーの創作」を、色と名前で分けています。くわしくは「このサイトについて」をご覧ください。", "en": "Please enjoy the conversations at the bar as a story. On the back of the coasters and on the map, records, legends, notes from the board, LCL works and the bar's own tales are marked with different colors and labels. See “About this site” for details." }
+        ],
+        "link": "about"
+      },
+      {
+        "h": { "ja": "地域の情報について", "en": "About local information" },
+        "p": [
+          { "ja": "史実・記録は、出典を確かめて書いています。それでも、施設や行事、営業のようすは変わることがあります。お出かけの前に、公式の情報で確かめてください。", "en": "Records are written from checked sources. Even so, facilities, events and opening hours can change. Please check official information before you go." },
+          { "ja": "町を歩くときは、私有地や立ち入りが禁止されている場所に入らず、地域の方の暮らしに配慮してください。", "en": "When you walk around town, please stay out of private land and closed areas, and be considerate of the people who live there." }
+        ]
+      },
+      {
+        "h": { "ja": "伝言板への投稿", "en": "Posting to the message board" },
+        "p": [
+          { "ja": "伝言板には、白子町の好きな場所や思い出、うわさ話などを寄せていただけます。寄せられた話は、マスター（運営者）がひとつずつ読み、内容を整えて、伝言板・地図・情報ページに載せることがあります。すべてを載せるわけではありません。", "en": "You can share favorite places, memories and rumors about Shirako on the board. The Master (the operator) reads each note and may edit it before showing it on the board, the map or the info pages. Not every note will be shown." },
+          { "ja": "お名前・連絡先・住所など、あなたやほかの人が分かることは書かないでください。呼び名を書いた場合は、メモに添えて表示することがあります。", "en": "Please do not write names, contact details, addresses or anything that identifies you or anyone else. If you give a nickname, it may be shown with your note." },
+          { "ja": "次のような内容は載せません：人やお店を傷つける内容、個人が分かる内容、私有地や危ない場所への立ち入りをうながす内容、宣伝が目的の内容、ほかの人の文章や写真の書き写し。", "en": "We will not show notes that hurt people or shops, identify individuals, encourage entering private or dangerous places, are mainly advertising, or copy someone else's writing or photos." },
+          { "ja": "載せた話は「伝言板より」として、事実と確かめたものではないことが分かるようにしています。", "en": "Notes that are shown are labeled “From the board”, so it is clear they are not verified facts." },
+          { "ja": "投稿された文章は、この作品の中や作品の紹介で、言葉を整えたり英語に訳したりして使わせていただきます（費用はかかりません）。載せた話を取り下げたいときは、お問い合わせください。", "en": "By posting, you allow us to use your note, with light edits or an English translation, in this piece and in introductions to it, free of charge. If you want a shown note taken down, please contact us." }
+        ]
+      },
+      {
+        "h": { "ja": "文章・絵・曲の権利", "en": "Rights to text, art and music" },
+        "p": [
+          { "ja": "この作品の文章・絵・曲・キャラクター（しーらっこ・マスター）の権利は、制作者にあります。無断での転載・配布・販売はご遠慮ください。", "en": "The text, art, music and characters (Shiiracco and the Master) of this piece belong to their creators. Please do not repost, distribute or sell them without permission." },
+          { "ja": "画面のスクリーンショットを、作品名「SHIRAKO 404」を添えて SNS などで紹介していただくのは歓迎です。", "en": "You are welcome to share screenshots on social media with the title “SHIRAKO 404”." },
+          { "ja": "店の曲は、Local Creative Lab が Suno（Proプラン）で制作したものです。", "en": "The music in the bar was made by Local Creative Lab with Suno (Pro plan)." },
+          { "ja": "地図の元データは OpenStreetMap を使っています（© OpenStreetMap contributors）。町や県の資料は、それぞれ出典を書いて引用しています。", "en": "The map is based on OpenStreetMap data (© OpenStreetMap contributors). Town and prefecture materials are quoted with their sources." }
+        ]
+      },
+      {
+        "h": { "ja": "外部のサイトへのリンク", "en": "Links to other sites" },
+        "p": [
+          { "ja": "白子町のウェブサイトや Google マップなど、外のサイトへのリンクがあります。リンク先の内容は、それぞれのサイトの責任で運営されています。", "en": "This site links to other sites, such as the Shirako Town website and Google Maps. Those sites are run under their own responsibility." }
+        ]
+      },
+      {
+        "h": { "ja": "おことわり", "en": "Disclaimer" },
+        "p": [
+          { "ja": "内容は、できるだけ正しく保つよう努めていますが、その正しさや新しさを保証するものではありません。この作品の情報を使ったことで起きたことについて、運営者は責任を負いかねます。", "en": "We do our best to keep the content correct, but cannot guarantee that it is accurate or up to date. The operator cannot take responsibility for anything that results from using the information here." },
+          { "ja": "内容は、お知らせなく変えたり、終えたりすることがあります。", "en": "The content may change or end without notice." }
+        ]
+      },
+      {
+        "h": { "ja": "運営者・お問い合わせ", "en": "Operator and contact" },
+        "p": [
+          { "ja": "運営：Local Creative Lab（LCL）", "en": "Run by Local Creative Lab (LCL)" },
+          { "ja": "{contact}", "en": "{contact}" }
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": { "ja": "プライバシーポリシー", "en": "Privacy Policy" },
+    "lead": {
+      "ja": "SHIRAKO 404 で、どんな情報をどこに保存し、何に使うかをお知らせします。この作品には、会員登録やログインはありません。",
+      "en": "What information SHIRAKO 404 keeps, where, and why. There is no sign-up or log-in."
+    },
+    "sections": [
+      {
+        "h": { "ja": "あなたのブラウザの中だけに保存するもの", "en": "Kept only in your browser" },
+        "p": [
+          { "ja": "続きから楽しめるように、次のことを、あなたのブラウザの中（ローカルストレージ）に保存します。聞いた話（集めたコースター）、来た回数と前回の日付、見た場面、言語、音楽のオン・オフ、地図の「行ってみたい・行った」の印。", "en": "So you can pick up where you left off, the following is saved in your browser (local storage): the stories you have heard (your coasters), how many times you have visited and your last visit date, scenes you have seen, language, music on/off, and your “want to go / been there” marks on the map." },
+          { "ja": "これらは運営者には送られず、運営者が見ることもできません。会話の文章は保存しません。", "en": "This is never sent to us, and we cannot see it. The conversation text is not saved." },
+          { "ja": "消したいときは、「このバーについて」の「このブラウザの記録を消す」を押すか、ブラウザのサイトデータを消してください。", "en": "To erase it, press “Clear this browser's record” in “About this bar”, or clear this site's data in your browser." }
+        ]
+      },
+      {
+        "h": { "ja": "Cookie とアクセス解析", "en": "Cookies and analytics" },
+        "p": [
+          { "ja": "この作品は Cookie を使っていません。アクセス解析（来た人の数や動きを調べる仕組み）や広告も使っていません。今後使うことにした場合は、始める前にこのページでお知らせします。", "en": "This piece does not use cookies, analytics (tools that count or track visitors) or ads. If that ever changes, we will update this page before it starts." }
+        ]
+      },
+      {
+        "h": { "ja": "伝言板で受け取る情報", "en": "What we receive from the message board" },
+        "p": [
+          { "ja": "伝言板の「メモを書く」や受付のフォームから送られた、次の内容を受け取ります。話の種類、場所、伝言、その場所との関係（任意）、伝言板での呼び名（任意）、確認の印。お名前・メールアドレス・住所を書く欄はありません。", "en": "When you use “Write a note” on the board or the submission form, we receive: the kind of story, the place, your note, your link to the place (optional), your nickname for the board (optional), and the confirmation tick. There are no fields for your name, email address or home address." },
+          { "ja": "送られた内容は、Google フォーム（Google LLC のサービス）を通して、運営者の Google アカウントの表計算シートに保存されます。送るときの通信は Google のサーバーに届き、Google のプライバシーポリシーにしたがって扱われます。", "en": "Notes are sent through Google Forms (a Google LLC service) and stored in a spreadsheet in the operator's Google account. The submission reaches Google's servers and is handled under Google's privacy policy." },
+          { "ja": "使い道は、伝言板・地図・情報ページに載せるかどうかを決めて載せることと、この作品づくりの参考にすることだけです。宣伝のメールを送ったり、ほかの人に渡したりはしません（法律で求められた場合をのぞきます）。", "en": "We use notes only to decide whether to show them on the board, the map or the info pages, and as reference for making this piece. We never send marketing messages or pass notes to anyone else, unless the law requires it." },
+          { "ja": "受け取った内容は、運営者だけが見られる場所で管理し、作品の公開を終えるときに消します。", "en": "Notes are kept where only the operator can see them, and deleted when the piece closes." }
+        ]
+      },
+      {
+        "h": { "ja": "サイトの置き場所", "en": "Where the site is hosted" },
+        "p": [
+          { "ja": "このサイトは GitHub Pages（GitHub, Inc. のサービス）に置いています。ページを開いたとき、GitHub が安全のために、接続元の IP アドレスなどを記録することがあります。くわしくは GitHub のプライバシーに関する説明をご覧ください。", "en": "This site is hosted on GitHub Pages (a GitHub, Inc. service). When you open a page, GitHub may log your IP address and similar data for security. See GitHub's privacy statement for details." },
+          { "ja": "外のサイトへのリンク（白子町のウェブサイト、Google マップなど）を開いたあとは、そのサイトの決まりにしたがいます。", "en": "Once you follow a link to another site (such as the Shirako Town website or Google Maps), that site's own rules apply." }
+        ]
+      },
+      {
+        "h": { "ja": "お問い合わせ・取り下げのお願い", "en": "Contact and take-down requests" },
+        "p": [
+          { "ja": "載った話を取り下げてほしいとき、受け取った内容を消してほしいとき、このページについて知りたいときは、こちらへご連絡ください。{contact}", "en": "To have a shown note taken down, to have your submission deleted, or to ask about this page, please contact us. {contact}" }
+        ]
+      },
+      {
+        "h": { "ja": "このページの変更", "en": "Changes to this page" },
+        "p": [
+          { "ja": "内容を変えたときは、このページを更新し、更新日を書きかえます。", "en": "If anything changes, we will update this page and its date." },
+          { "ja": "運営：Local Creative Lab（LCL）", "en": "Run by Local Creative Lab (LCL)" }
+        ]
+      }
+    ],
+    "links": [
+      { "ja": "Google のプライバシーポリシー", "en": "Google Privacy Policy", "url": "https://policies.google.com/privacy" },
+      { "ja": "GitHub のプライバシーに関する説明（英語）", "en": "GitHub Privacy Statement", "url": "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" }
+    ]
+  }
+}

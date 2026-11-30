@@ -35,5 +35,7 @@
 ## このサイトについて
 
 - [このサイトについて](https://ferretdesignq.github.io/shirako404/about/): 運営者・出典の方針・史実と創作の見分け方
+- [ご利用案内](https://ferretdesignq.github.io/shirako404/guide/): 作品の約束ごと・伝言板への投稿・権利
+- [プライバシーポリシー](https://ferretdesignq.github.io/shirako404/privacy/): 保存する情報と使い道
 - 運営：Local Creative Lab（LCL）
 - 白子町の公式情報：https://www.town.shirako.lg.jp/

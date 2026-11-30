@@ -563,7 +563,11 @@ function buildWriteForm(box, opt) {
   const ag = el('label', 'agree'); const cb = el('input'); cb.type = 'checkbox'; cb.name = 'agree'; cb.checked = !!writeDraft.agree; ag.append(cb, el('span', null, tr(UI.wAgree)));
   const msg = el('p', 'wMsg'); msg.setAttribute('role', 'status');
   const send = el('button', 'primary', tr(UI.wSend)); send.type = 'submit';
-  f.append(kinds, lab(tr(UI.wPlace), place), lab(tr(UI.wText), text), lab(tr(UI.wRelation), rel), lab(tr(UI.wName), name), ag, el('p', 'wNote', tr(UI.wNote)), msg, send);
+  // 投稿の条件とプライバシーポリシーへの直接のリンク（新しいタブで開く。書きかけは消えない）
+  const pol = el('p', 'wNote wPolicy', tr(UI.wPolicy) + ' ');
+  const pre = lang === 'en' ? 'en/' : '';
+  [['guide/', UI.guideTitle], ['privacy/', UI.privacyTitle]].forEach(([u, t], i) => { const a = el('a', null, tr(t)); a.href = pre + u; a.target = '_blank'; a.rel = 'noopener'; if (i) pol.append(' ・ '); pol.append(a); });
+  f.append(kinds, lab(tr(UI.wPlace), place), lab(tr(UI.wText), text), lab(tr(UI.wRelation), rel), lab(tr(UI.wName), name), ag, el('p', 'wNote', tr(UI.wNote)), pol, msg, send);
   // 書きかけは、パネルを閉じても消えないように覚えておく（このページを開いているあいだだけ）
   f.oninput = f.onchange = () => { writeDraft = { open: true, kind: (f.querySelector('input[name=kind]:checked') || {}).value, place: place.value, text: text.value, relation: rel.value, name: name.value, agree: cb.checked }; msg.textContent = ''; };
   f.onsubmit = async e => {
