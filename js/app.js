@@ -59,7 +59,7 @@ ctx.imageSmoothingEnabled = false;
 let anim = { mTalking: false, mBlinkUntil: 0, mNextBlink: 0, talking: false, smileUntil: 0, blinkUntil: 0, nextBlink: 0, wave: null, item: null, coaster: null };
 let hoverHot = null, seaMode = false, peekKey = null, focusKey = null;
 let focusFrom = 0;
-function setFocus(k) { if (k !== focusKey) focusFrom = performance.now(); focusKey = k; document.body.classList.toggle('guiding', !!k); document.querySelectorAll('#places button').forEach(b => b.classList.toggle('focus', b.dataset.k === k)); }
+function setFocus(k) { if (k !== focusKey) focusFrom = performance.now(); focusKey = k; document.body.classList.toggle('guiding', !!k); document.querySelectorAll('#places button').forEach(b => b.classList.toggle('focus', b.dataset.k === k)); $('btnInfo').classList.toggle('focus', k === 'info'); }
 const audio = $('audio');
 
 function drawFrame(t) {
@@ -164,7 +164,7 @@ function drawFrame(t) {
 // 案内のスポットライト：店の中を暗くし、案内している物だけ明るく残す。上に、はねる矢印
 const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
 function drawSpotlight(t) {
-  const r = HOT[focusKey];
+  const r = HOT[focusKey]; if (!r) return; // 「？」など、絵の外のものを案内しているとき
   const since = Math.min(1, (t - focusFrom) / 350); // 少しずつ暗くなる
   ctx.save();
   ctx.fillStyle = `rgba(8,6,20,${0.62 * since})`;
@@ -308,7 +308,7 @@ function pendingMaster() {
 
 let pendingChoices = false;
 async function play(id) {
-  if (id === 'hub_choices' && infoHintPending) { infoHintPending = false; setTimeout(() => { toast(tr(UI.infoHint), 6000); $('btnInfo').classList.add('hint'); }, 600); }
+  // はじめての夜の「？」の案内は、店内の案内の中で「？」を光らせて伝える（下に別のお知らせは出さない）
   if (id === 'hub') { const m = pendingMaster(); if (m) { store.see(m.node); id = m.node; } }
   const node = await responder.node(id, { items: store.state().items });
   document.body.classList.toggle('masterTime', !!node.special);

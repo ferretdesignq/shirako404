@@ -230,3 +230,6 @@ body.mapOpen .siteFoot { display: none; }
 .door .sound p { margin: 0; font-size: .8rem; color: var(--sub); }
 #btnSound { min-height: 40px; padding: 6px 16px; border-width: 1px; border-radius: 999px; font-size: .85rem; color: var(--text); border-color: rgba(243, 233, 207, .5); background: rgba(11, 9, 24, .55); }
 #btnSound[aria-pressed="true"] { color: var(--amber); border-color: var(--amber); box-shadow: 0 0 10px rgba(255, 211, 94, .35); }
+
+/* 店内の案内で「？」を示すとき（ほかの物と同じように光らせる） */
+#btnInfo.focus { border-color: var(--amber); color: var(--amber); box-shadow: 0 0 0 2px var(--amber), 0 0 14px rgba(255, 211, 94, .6); animation: guidePulse 1s ease-in-out infinite; z-index: 25; }
