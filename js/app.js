@@ -444,16 +444,24 @@ function openRecords(focusId) {
   const list = $('recList'); list.innerHTML = '';
   const tracks = (MUSIC.tracks || []).filter(t => !t.hidden); // 店のBGM（hidden）は棚に並べない
   tracks.forEach(tk => {
-    const li = document.createElement('div'); li.className = 'rec' + (audio.dataset.id === tk.id && !audio.paused ? ' on' : '');
+    const loaded = audio.dataset.id === tk.id, playing = loaded && !audio.paused;
+    const li = document.createElement('div'); li.className = 'rec' + (playing ? ' on' : loaded && audio.currentTime > 0 ? ' paused' : '');
     const jacket = document.createElement('div'); jacket.className = 'jacket'; jacket.style.background = tk.color || '#3a2e5a';
+    if (tk.cover) { const im = document.createElement('img'); im.src = imgSrc(tk.cover); im.alt = ''; jacket.append(im); }
     const txt = document.createElement('div'); txt.className = 'recTxt';
     const h = document.createElement('b'); h.textContent = tr(tk.title);
     const p = document.createElement('p'); p.textContent = tr(tk.note);
     txt.append(h, p);
     if (tk.link) { const a = document.createElement('a'); a.href = tk.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = tr(UI.listenElsewhere); txt.append(a); }
-    const b = document.createElement('button'); b.textContent = audio.dataset.id === tk.id && !audio.paused ? '■' : '▶';
-    b.onclick = () => { playTrack(audio.dataset.id === tk.id && !audio.paused ? null : tk); openRecords(); };
-    li.append(jacket, txt, b); list.append(li);
+    // 再生／一時停止（同じボタン）と、停止（最初に戻す）
+    const ctl = document.createElement('div'); ctl.className = 'recCtl';
+    const b = document.createElement('button'); b.textContent = playing ? '❚❚' : '▶'; b.setAttribute('aria-label', tr(playing ? UI.recPause : UI.recPlay)); b.title = b.getAttribute('aria-label');
+    b.onclick = () => { playTrack(playing ? null : tk); openRecords(); };
+    const st = document.createElement('button'); st.textContent = '■'; st.className = 'stop'; st.setAttribute('aria-label', tr(UI.recStop)); st.title = tr(UI.recStop);
+    st.disabled = !(loaded && (playing || audio.currentTime > 0));
+    st.onclick = () => { stopTrack(); openRecords(); };
+    ctl.append(b, st);
+    li.append(jacket, txt, ctl); list.append(li);
     if (tk.id === focusId) setTimeout(() => li.scrollIntoView({ block: 'nearest' }), 0);
   });
   // まだ曲がない棚は「入荷待ち」の空きジャケットを見せる
@@ -618,6 +626,9 @@ function playTrack(tk) {
   $('btnSound').setAttribute('aria-pressed', on); $('soundTxt').textContent = tr(on ? UI.soundOn : UI.soundOff);
   $('musicTxt').textContent = on ? 'ON' : 'OFF';
 }
+function stopTrack() { playTrack(null); try { audio.currentTime = 0; } catch (e) { /* 読み込み前 */ } }
+// 画像の場所（スマホ用の1ファイル版では、中に埋め込んだ画像を使う）
+function imgSrc(p) { return (typeof __IMG !== 'undefined' && __IMG[p]) || p; }
 function setMusic(on) {
   const tk = tonightTrack();
   if (on && !tk) { toast(tr(UI.musicPending)); on = false; }

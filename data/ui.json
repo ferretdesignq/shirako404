@@ -178,6 +178,18 @@
     "ja": "曲は少しずつ入荷します。",
     "en": "More records arrive little by little."
   },
+  "recPlay": {
+    "ja": "再生",
+    "en": "Play"
+  },
+  "recPause": {
+    "ja": "一時停止",
+    "en": "Pause"
+  },
+  "recStop": {
+    "ja": "停止",
+    "en": "Stop"
+  },
   "recWaiting": {
     "ja": "入荷待ち",
     "en": "Coming soon"

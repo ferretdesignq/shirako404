@@ -40,7 +40,12 @@ body.sea .dlg, body.sea .choices, body.sea .places, body.sea #btnInfo, body.sea 
 .rec.empty { opacity: .55; }
 .rec.empty .recTxt { color: var(--sub); font-size: .85rem; }
 .rec.on .jacket { box-shadow: 0 0 0 2px var(--amber); }
+.rec .jacket { overflow: hidden; }
+.rec .jacket img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.rec .recCtl { display: flex; gap: 6px; }
 .rec button { min-width: 48px; }
+.rec button.stop:disabled { opacity: .35; cursor: default; }
+.rec.paused .jacket { box-shadow: 0 0 0 2px rgba(255, 200, 90, .45); }
 
 /* ---- 裏面のつながり・区分の追加（町の人の声／LCLの作品） ---- */
 .meta .link, .links .btnLink { display: inline-block; margin: 4px 6px 4px 0; padding: 8px 12px; min-height: 40px; border: 1px solid var(--amber); border-radius: 10px; color: var(--amber); font-size: .85rem; text-decoration: none; background: transparent; }

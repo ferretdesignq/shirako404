@@ -1,19 +1,20 @@
 {
-  "_note": "流す曲。src に web/audio/ のファイル名を書く（例 audio/night01.mp3）。空なら「準備中」と出る。 theme=true の曲が「♪」と入口で流れる店のBGM。hidden=true はレコード棚に並べない（月の形での選曲は3曲以上になってから）。",
+  "_note": "流す曲。src に web/audio/ のファイル名を書く（例 audio/night01.mp3）。空なら「準備中」と出る。 theme=true の曲が「♪」と入口で流れる店のBGM。hidden=true はレコード棚に並べない（月の形での選曲は3曲以上になってから）。 cover に img/ の絵を入れると、レコードのジャケットになる（なければ color の色）。",
   "tracks": [
     {
       "id": "bgm",
       "theme": true,
-      "hidden": true,
       "title": {
         "ja": "Night Guide 404",
         "en": "Night Guide 404"
       },
       "note": {
-        "ja": "店で流れている曲",
-        "en": "The bar music"
+        "ja": "404のテーマソング",
+        "en": "The theme song of SHIRAKO 404"
       },
-      "src": "audio/bgm_night_guide_404.mp3"
+      "src": "audio/bgm_night_guide_404.mp3",
+      "cover": "img/cover_404.png",
+      "color": "#2b3a6a"
     },
     {
       "id": "theme",
@@ -26,7 +27,8 @@
         "en": "A song of the night shore"
       },
       "src": "audio/theme_yoru_no_namibe.mp3",
-      "color": "#2b3a6a"
+      "color": "#2b3a6a",
+      "hidden": true
     },
     {
       "id": "kyousoukyoku",
@@ -35,11 +37,12 @@
         "en": "Shirako Kyousoukyoku"
       },
       "note": {
-        "ja": "地引網の唄",
-        "en": "A song of the beach-seine nets"
+        "ja": "地引網をテーマにした唄",
+        "en": "A song inspired by beach-seine fishing"
       },
       "src": "audio/shirako_kyousoukyoku.mp3",
-      "color": "#7a3b2a"
+      "color": "#7a3b2a",
+      "cover": "img/cover_kyousoukyoku.webp"
     }
   ]
 }
