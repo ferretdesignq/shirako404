@@ -32,12 +32,12 @@
      "kind": "legend",
      "text": {
       "ja": "白子神社には、沖から白い亀の上に白蛇がとぐろを巻いてやって来たのを里人が見つけ、その白蛇を祀った、という由来が伝わっています。",
-      "en": "At Shirako Shrine, it is told that villagers found a white snake coiled on the back of a white turtle that came in from the open sea, and enshrined that white snake."
+      "en": "According to the legend of Shirako Shrine, villagers discovered a white snake coiled on the back of a white turtle that had come in from the open sea. They enshrined the snake."
      },
      "source": {
       "title": "千葉県公式観光サイト ちば観光ナビ「白子神社」",
       "url": "https://maruchiba.jp/spot/detail_10291.html",
-      "title_en": "Chiba Prefecture official tourism site \"Maruchiba\": Shirako Shrine (in Japanese)"
+      "title_en": "Chiba Prefecture official tourism site \"Chiba Kanko Navi\": Shirako Shrine (in Japanese)"
      },
      "status": "checked"
     },
@@ -91,7 +91,7 @@
    "official": "https://www.town.shirako.lg.jp/0000000309.html",
    "master": {
     "ja": "網を引く声が、聞こえてきそうな場所です。",
-    "en": "A place where you can almost hear the voices hauling in the nets."
+    "en": "You can almost hear the voices of people hauling in the nets."
    },
    "entries": [
     {
@@ -156,7 +156,7 @@
    },
    "area": {
     "ja": "白子町の海沿い（宿があちこちにあります）",
-    "en": "Inns along the coast"
+    "en": "Along the coast (inns in many places)"
    },
    "lat": 35.445,
    "lon": 140.4043,
@@ -228,7 +228,7 @@
    },
    "area": {
     "ja": "白子町（町の東、海に出るところ）",
-    "en": "Where the river meets the sea"
+    "en": "East side of town, where the river meets the sea"
    },
    "lat": 35.4497,
    "lon": 140.4058,
@@ -296,7 +296,7 @@
      "kind": "fact",
      "text": {
       "ja": "町史は、縄文時代の白子町の大半は海または潟湖だったと考えられる、と書いています。",
-      "en": "The town history writes that most of Shirako in the Jomon period is thought to have been sea or lagoon."
+      "en": "According to the town history, most of present-day Shirako is thought to have been covered by the sea or lagoons during the Jomon period."
      },
      "source": {
       "title": "『白子町史』（1965年）二八ページ",
@@ -480,7 +480,7 @@
      "kind": "voice",
      "text": {
       "ja": "海沿いの桜道。早咲きの桜なので、まわりのどこよりも早く桜を楽しめます。春じゃなくても、お散歩コースにぴったり。",
-      "en": "A cherry-lined road by the sea. These trees bloom early, so you can enjoy cherry blossoms here before anywhere else around. Even outside spring, it's a perfect place for a walk."
+      "en": "A cherry-lined road by the sea. These trees bloom early, so you can enjoy cherry blossoms here earlier than anywhere else nearby. Even outside spring, it's a perfect place for a walk."
      },
      "source": {
       "title": "店の伝言板（2026-12-16、呼び名 123P）",
@@ -599,7 +599,7 @@
     "kind": "fact",
     "text": {
      "ja": "特産は「白子たまねぎ」（4月下旬〜5月の限定）、葉たまねぎ、トマトなど。",
-     "en": "Local specialties include \"Shirako onions\" (late April to May only), green onions, and tomatoes."
+     "en": "Local specialties include \"Shirako onions\" (late April to May only), young onions with green tops, and tomatoes."
     },
     "source": {
      "title": "白子町「白子町の特産野菜」",
@@ -612,12 +612,12 @@
     "kind": "fact",
     "text": {
      "ja": "町内には約340面のテニスコートがあり、テニスやサッカーの合宿でも人気です。",
-     "en": "There are about 340 tennis courts in town, popular for tennis and soccer training camps."
+     "en": "Shirako has around 340 tennis courts and is a popular destination for tennis and soccer training camps."
     },
     "source": {
      "title": "白子町温泉ホテル協同組合「白子温泉を2倍楽しむ」",
      "url": "https://www.shirako-onsen.jp/enjoy/sports.html",
-     "title_en": "Shirako Onsen Hotel Cooperative: Enjoy Shirako Onsen (in Japanese)"
+     "title_en": "Shirako Onsen Hotel Cooperative: \"Enjoy Shirako Onsen Twice as Much\" (in Japanese)"
     },
     "status": "checked"
    },

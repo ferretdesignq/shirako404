@@ -10,7 +10,7 @@
   },
   "tagline": {
     "ja": "白子町の海辺にある、夜だけのバー（のような場所）",
-    "en": "A bar-like place by the night sea of Shirako"
+    "en": "A night-only bar (of sorts) by the sea in Shirako"
   },
   "enter": {
     "ja": "扉を開ける",
@@ -114,7 +114,7 @@
   },
   "song": {
     "ja": "この夜の曲",
-    "en": "Song"
+    "en": "Tonight's song"
   },
   "songPending": {
     "ja": "準備中",
@@ -256,7 +256,7 @@
   },
   "tellNote": {
     "ja": "マスターが、ひとつずつ確かめています。すべては載せられません。",
-    "en": "The master checks each one. Not everything can be posted."
+    "en": "The Master checks each one. Not everything can be posted."
   },
   "placesTitle": {
     "ja": "白子町の場所",
@@ -264,7 +264,7 @@
   },
   "masterSays": {
     "ja": "マスター",
-    "en": "The master"
+    "en": "The Master"
   },
   "isNew": {
     "ja": "新しい",
@@ -356,7 +356,7 @@
   },
   "boardText": {
     "ja": "白子町の好きな場所、おすすめのお店、昔の思い出、地名の話など。マスターがひとつずつ確かめて、ここに貼ります。すべては貼れません。お名前や連絡先は書かないでください。",
-    "en": "Favorite places, shops, old memories, place names... The master checks each one and pins some here. Not everything can be pinned. Please don't include names or contact details."
+    "en": "Favorite places, shops, old memories, place names... The Master checks each one and pins some here. Not everything can be pinned. Please don't include names or contact details."
   },
   "boardSend": {
     "ja": "話を寄せる",
@@ -468,7 +468,7 @@
     {
       "t": "p",
       "ja": "この場所が、白子町を知る入り口のひとつになればうれしいです。",
-      "en": "We would be happy if this place became one of the doorways to getting to know Shirako."
+      "en": "We hope this place can be one of the doorways to Shirako."
     },
     {
       "t": "credit",
@@ -527,7 +527,7 @@
   },
   "wName": {
     "ja": "伝言板での呼び名（任意。空なら「町のだれか」）",
-    "en": "Nickname on the board (optional)"
+    "en": "Nickname on the board (optional; if blank, \"someone in town\")"
   },
   "wAgree": {
     "ja": "内容を整えて伝言板に貼ることがあると分かりました",
@@ -535,11 +535,11 @@
   },
   "wNote": {
     "ja": "お名前や連絡先、ほかの人が分かることは書かないでください。書いたメモは、店の外の受付（Googleフォーム）に届きます。",
-    "en": "Please don’t write names, contact details or anything that identifies someone. Notes go to our reception outside the bar (Google Forms)."
+    "en": "Please don't write names, contact details or anything that identifies someone. Your note is sent to a form outside the bar (Google Forms)."
   },
   "wSend": {
     "ja": "マスターにわたす",
-    "en": "Hand it to the master"
+    "en": "Hand it to the Master"
   },
   "wSending": {
     "ja": "わたしています…",
@@ -551,7 +551,7 @@
   },
   "wThanks": {
     "ja": "マスター「たしかに、受け取りました。……ひとつずつ、読ませてもらいますね。」",
-    "en": "The master: “Received. I’ll read each one carefully.”"
+    "en": "The Master: “Received. I’ll read each one carefully.”"
   },
   "wFail": {
     "ja": "うまく届かなかったようです。こちらの受付からお願いします：",

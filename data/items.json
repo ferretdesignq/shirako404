@@ -17,7 +17,7 @@
      "kind": "creation",
      "text": {
       "ja": "小瓶は、このバーの見立てです。中身を飲むものではありません。",
-      "en": "The vial is this bar's way of picturing it. It is not something to drink."
+      "en": "The vial is a fictional representation created for this bar. Its contents are not meant to be drunk."
      }
     },
     {
@@ -74,7 +74,7 @@
    "id": "old_float",
    "name": {
     "ja": "古い浮き玉",
-    "en": "The Old Float"
+    "en": "The Old Glass Float"
    },
    "sprite": "float",
    "front": {
@@ -86,7 +86,7 @@
      "kind": "creation",
      "text": {
       "ja": "この浮き玉そのものは、このバーの創作です。昔の地曳網の浮きと同じものではありません。",
-      "en": "This float itself is the bar's invention. It is not the same as the floats used in beach-seine fishing long ago."
+      "en": "This particular float is fictional. It is not the same type of float historically used in beach-seine fishing."
      }
     },
     {
@@ -148,26 +148,26 @@
    "sprite": "scale",
    "front": {
     "ja": "月の光を一枚だけ、切り取ったような鱗。",
-    "en": "A scale like a single slice cut from the moonlight."
+    "en": "A scale that looks like a sliver of moonlight."
    },
    "sections": [
     {
      "kind": "creation",
      "text": {
       "ja": "白い鱗と、それを落としていった白蛇の話は、このバーだけの創作です。神社の伝承ではありません。",
-      "en": "The white scale, and the white snake that left it, are this bar's own invention. They are not part of the shrine's legend."
+      "en": "The white scale and the story of the white snake leaving it behind are fictional additions created for this bar. They are not part of the shrine's legend."
      }
     },
     {
      "kind": "legend",
      "text": {
       "ja": "白子神社には、沖から白い亀の上に白蛇がとぐろを巻いてやって来たのを里人が見つけ、その白蛇を祀った、という由来が伝わっています。",
-      "en": "At Shirako Shrine, it is told that villagers found a white snake coiled on the back of a white turtle that came in from the open sea, and enshrined that white snake."
+      "en": "According to the legend of Shirako Shrine, villagers discovered a white snake coiled on the back of a white turtle that had come in from the open sea. They enshrined the snake."
      },
      "source": {
       "title": "千葉県公式観光サイト ちば観光ナビ「白子神社」",
       "url": "https://maruchiba.jp/spot/detail_10291.html",
-      "title_en": "Chiba Prefecture official tourism site \"Maruchiba\": Shirako Shrine (in Japanese)"
+      "title_en": "Chiba Prefecture official tourism site \"Chiba Kanko Navi\": Shirako Shrine (in Japanese)"
      },
      "status": "checked"
     },
@@ -204,21 +204,21 @@
    "sprite": "onion",
    "front": {
     "ja": "海のそばの畑で育った、果物のような甘さ。",
-    "en": "Sweet as fruit, grown in fields near the sea."
+    "en": "Grown in fields by the sea. Sweet as fruit."
    },
    "sections": [
     {
      "kind": "creation",
      "text": {
       "ja": "このたまねぎは、このバーの見立てです。",
-      "en": "This onion is this bar's way of picturing it."
+      "en": "This particular onion is a fictional representation created for this bar."
      }
     },
     {
      "kind": "fact",
      "text": {
       "ja": "「白子たまねぎ」は、ミネラルの多い土で育ち、肉厚で糖度が高いとされます。4月下旬から5月の限定の野菜です。",
-      "en": "\"Shirako onions\" are said to be thick and high in sugar, grown in mineral-rich soil. They are available only from late April through May."
+      "en": "Shirako onions are grown in mineral-rich soil and are said to have thick, fleshy layers and a high sugar content. They are in season only from late April through May."
      },
      "source": {
       "title": "白子町「白子町の特産野菜」",
@@ -231,7 +231,7 @@
      "kind": "fact",
      "text": {
       "ja": "5月には、収穫体験のイベントが開かれています。ほかに、葉たまねぎ（1〜3月）やトマトも町の特産です。",
-      "en": "In May, harvesting events are held. Green onions (January to March) and tomatoes are also local specialties."
+      "en": "Onion harvesting events are held in May. Young onions with their green tops attached (January to March) and tomatoes are also local specialties."
      },
      "source": {
       "title": "白子町「白子町の特産野菜」",
@@ -258,19 +258,19 @@
      "kind": "creation",
      "text": {
       "ja": "ボールが海まで転がってくる、というのは、しーらっこの作り話です。",
-      "en": "Balls rolling all the way to the sea is just a tale made up by Shiiracco."
+      "en": "Shiiracco made up the story about tennis balls rolling all the way to the sea."
      }
     },
     {
      "kind": "fact",
      "text": {
       "ja": "町内には約340面のテニスコートがあり、テニスやサッカーの合宿でも人気です。",
-      "en": "There are about 340 tennis courts in town, popular for tennis and soccer training camps."
+      "en": "Shirako has around 340 tennis courts and is a popular destination for tennis and soccer training camps."
      },
      "source": {
       "title": "白子町温泉ホテル協同組合「白子温泉を2倍楽しむ」",
       "url": "https://www.shirako-onsen.jp/enjoy/sports.html",
-      "title_en": "Shirako Onsen Hotel Cooperative: Enjoy Shirako Onsen (in Japanese)"
+      "title_en": "Shirako Onsen Hotel Cooperative: \"Enjoy Shirako Onsen Twice as Much\" (in Japanese)"
      },
      "status": "checked"
     },
@@ -278,12 +278,12 @@
      "kind": "fact",
      "text": {
       "ja": "白子のテニスコートのほとんどは、砂入り人工芝の「オムニコート」です。",
-      "en": "Most of Shirako's tennis courts are \"omni courts\" of sand-filled artificial turf."
+      "en": "Most of Shirako's tennis courts have sand-filled artificial grass surfaces, known in Japan as \"omni courts.\""
      },
      "source": {
       "title": "白子町温泉ホテル協同組合「白子温泉を2倍楽しむ」",
       "url": "https://www.shirako-onsen.jp/enjoy/sports.html",
-      "title_en": "Shirako Onsen Hotel Cooperative: Enjoy Shirako Onsen (in Japanese)"
+      "title_en": "Shirako Onsen Hotel Cooperative: \"Enjoy Shirako Onsen Twice as Much\" (in Japanese)"
      },
      "status": "checked"
     }
@@ -306,7 +306,7 @@
      "kind": "creation",
      "text": {
       "ja": "田んぼで貝がらを見つけた、というのは、しーらっこの作り話です。",
-      "en": "Finding a shell in the rice paddies is just a tale made up by Shiiracco."
+      "en": "Shiiracco made up the story about finding a shell in the rice paddies."
      }
     },
     {
@@ -324,7 +324,7 @@
      "kind": "fact",
      "text": {
       "ja": "町史は、縄文時代の白子町の大半は、海または潟湖だったと考えられる、としています。",
-      "en": "The town history says most of Shirako in the Jomon period is thought to have been sea or lagoon."
+      "en": "According to the town history, most of present-day Shirako is thought to have been covered by the sea or lagoons during the Jomon period."
      },
      "source": {
       "title": "『白子町史』（1965年）二八ページ",
