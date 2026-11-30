@@ -1,9 +1,22 @@
 {
-  "_note": "流す曲。src に web/audio/ のファイル名を書く（例 audio/night01.mp3）。空なら「準備中」と出る。 theme=true の曲が「♪」で流れる店のテーマ（月の形での選曲は3曲以上になってから）。",
+  "_note": "流す曲。src に web/audio/ のファイル名を書く（例 audio/night01.mp3）。空なら「準備中」と出る。 theme=true の曲が「♪」と入口で流れる店のBGM。hidden=true はレコード棚に並べない（月の形での選曲は3曲以上になってから）。",
   "tracks": [
     {
-      "id": "theme",
+      "id": "bgm",
       "theme": true,
+      "hidden": true,
+      "title": {
+        "ja": "Night Guide 404",
+        "en": "Night Guide 404"
+      },
+      "note": {
+        "ja": "店で流れている曲",
+        "en": "The bar music"
+      },
+      "src": "audio/bgm_night_guide_404.mp3"
+    },
+    {
+      "id": "theme",
       "title": {
         "ja": "夜の波辺",
         "en": "Night Shore"

@@ -434,7 +434,7 @@ $('shelfClose').onclick = () => { $('shelf').hidden = true; };
 function openRecords(focusId) {
   closePanels();
   const list = $('recList'); list.innerHTML = '';
-  const tracks = MUSIC.tracks || [];
+  const tracks = (MUSIC.tracks || []).filter(t => !t.hidden); // 店のBGM（hidden）は棚に並べない
   tracks.forEach(tk => {
     const li = document.createElement('div'); li.className = 'rec' + (audio.dataset.id === tk.id && !audio.paused ? ' on' : '');
     const jacket = document.createElement('div'); jacket.className = 'jacket'; jacket.style.background = tk.color || '#3a2e5a';
