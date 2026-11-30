@@ -26,7 +26,7 @@ const HOT = {
 const SPARK = { map: [47, 79], books: [96, 132], player: [133, 138], window: [338, 22] };
 const MOON_BOX = [386, 29, 403, 46];
 // マスターがいる夜（満月の夜と、はじめての夜）：しーらっこは左に寄り、右にマスターが並ぶ
-const PAIR = { otterX: 84, masterX: 178, masterY: 68 };
+const PAIR = { otterX: 96, otterScale: 0.82, masterX: 178, masterY: 68 }; // 並ぶ夜は、しーらっこを少し小さく（カウンターの線はそろえる）
 // 2人が並ぶと、カウンターの上の本とランプより前に出てしまうので、描いたあとで店の絵から戻す
 const FRONT = [[52, 131, 99, 150], [287, 104, 316, 150]];
 let masterHere = false;          // 背景に描かれた月の範囲
@@ -80,7 +80,8 @@ function drawFrame(t) {
   }
   const ox = masterHere ? PAIR.otterX : G.OX;
   ctx.save(); ctx.beginPath(); ctx.rect(0, 0, G.GW, G.CY); ctx.clip();
-  ctx.drawImage(IM[key] || IM.f_base, ox, G.OY);
+  if (masterHere) { const im = IM[key] || IM.f_base, k = PAIR.otterScale; ctx.imageSmoothingEnabled = false; ctx.drawImage(im, ox, Math.round(G.CY - (G.CY - G.OY) * k), Math.round(im.width * k), Math.round(im.height * k)); }
+  else ctx.drawImage(IM[key] || IM.f_base, ox, G.OY);
   // マスター（話すときは口が開き、ときどきまばたき）
   if (masterHere) {
     let m = 'm_base';
@@ -92,7 +93,7 @@ function drawFrame(t) {
   ctx.restore();
   const sg = ctx.createLinearGradient(0, G.CY - 6, 0, G.CY);
   sg.addColorStop(0, 'rgba(12,6,24,0)'); sg.addColorStop(1, 'rgba(12,6,24,0.5)');
-  ctx.fillStyle = sg; ctx.fillRect(ox, G.CY - 6, 99, 6);
+  ctx.fillStyle = sg; ctx.fillRect(ox, G.CY - 6, masterHere ? 82 : 99, 6);
   if (masterHere) {
     ctx.fillRect(PAIR.masterX, G.CY - 6, IM.m_base.width, 6);
     FRONT.forEach(([x0, y0, x1, y1]) => ctx.drawImage(IM.bg, x0, y0, x1 - x0, y1 - y0, x0, y0, x1 - x0, y1 - y0));
