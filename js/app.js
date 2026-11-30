@@ -225,6 +225,7 @@ function cond(c) {
   if (c.hasAll && !c.hasAll.every(store.has)) return false;
   if (c.notAll && c.notAll.every(store.has)) return false;
   if (c.first !== undefined && (store.state().visits <= 1) !== c.first) return false;
+  if (c.full !== undefined && (moon.nameIndex() === 4) !== c.full) return false; // 満月の夜（マスターが表にいる）
   if (c.pool === 'some' && !poolChoices().length) return false;
   const allHeard = () => (SCRIPT.stories || []).every(s => store.has(s.id));
   if (c.pool === 'none' && (poolChoices().length || !allHeard())) return false;

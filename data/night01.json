@@ -1,5 +1,5 @@
 {
- "_note": "店の台本。nodes の各場面は lines（セリフ）→ give（コースターを渡す）→ after → choices か next か end。if は has／not（聞いた話）、first（初回）、pool（some=今夜の品が残っている／later=今夜の分は聞いたが、まだ聞いていない話が棚にある／none=棚の話をぜんぶ聞いた）で分岐。focus は、そのセリフのあいだ店の物を光らせる（map/books/player/window/board）。stories は「話の棚」：来るたびに、まだ聞いていない話から2つがカウンターに並ぶ。話を足すときは stories に1件と、その場面（nodes）を足す。master は、コースターが at 枚になったときのマスターの話。",
+ "_note": "店の台本。nodes の各場面は lines（セリフ）→ give（コースターを渡す）→ after → choices か next か end。if は has／not（聞いた話）、first（初回）、full（満月の夜）、pool（some=今夜の品が残っている／later=今夜の分は聞いたが、まだ聞いていない話が棚にある／none=棚の話をぜんぶ聞いた）で分岐。focus は、そのセリフのあいだ店の物を光らせる（map/books/player/window/board）。stories は「話の棚」：来るたびに、まだ聞いていない話から2つがカウンターに並ぶ。話を足すときは stories に1件と、その場面（nodes）を足す。master は、コースターが at 枚になったときのマスターの話。",
  "id": "night01",
  "title": {
   "ja": "第一夜",
@@ -52,6 +52,13 @@
     {
      "who": "otter",
      "text": {
+      "ja": "今夜は、マスターもいるよ。めずらしいんだよ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
       "ja": "はじめてだよね。お店の中を、少しだけ案内するね。",
       "en": ""
      }
@@ -66,6 +73,16 @@
      "text": {
       "ja": "おかえり。また来てくれたんだね。",
       "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "今夜は満月だから、マスターも表にいるんだ。",
+      "en": ""
+     },
+     "if": {
+      "full": true
      }
     },
     {
