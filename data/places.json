@@ -1,0 +1,604 @@
+{
+ "_note": "白子町の地図に載せる場所。1件＝1か所。lat/lon は緯度・経度（国土地理院の住所検索などで確かめる）。approx=true は位置が目安。kind は fact=史実・記録／legend=伝承／voice=伝言板より（伝言板に寄せられた話）／creation=このバーの創作／lcl=LCLの作品。master はマスターのひとこと（創作）。coaster はバーの話（items.json）とつなぐ。form が空なら「教える」ボタンは出ない。載せる前に、今の住所で白子町かを確かめる。 launch は公開日。これより後に足した場所だけ、30日間「新しい」の印が出る。",
+ "form": "https://docs.google.com/forms/d/e/1FAIpQLSel09Py1c2Dl931SoIMNST47njm1IEOPAmQ3WcMNhmvM4axJQ/viewform?usp=pp_url",
+ "formPlaceField": "entry.866375425",
+ "places": [
+  {
+   "id": "shirako_shrine",
+   "name": {
+    "ja": "白子神社",
+    "en": "Shirako Shrine"
+   },
+   "area": {
+    "ja": "白子町関",
+    "en": "Seki, Shirako"
+   },
+   "lat": 35.460575,
+   "lon": 140.371674,
+   "icon": "shrine",
+   "tag": {
+    "ja": "歴史・文化",
+    "en": "History & culture"
+   },
+   "added": "2026-12-16",
+   "coaster": "white_scale",
+   "official": "https://maruchiba.jp/spot/detail_10291.html",
+   "master": {
+    "ja": "……ここは、静かな場所ですよ。",
+    "en": ""
+   },
+   "entries": [
+    {
+     "kind": "legend",
+     "text": {
+      "ja": "白子神社には、沖から白い亀の上に白蛇がとぐろを巻いてやって来たのを里人が見つけ、その白蛇を祀った、という由来が伝わっています。",
+      "en": ""
+     },
+     "source": {
+      "title": "千葉県公式観光サイト ちば観光ナビ「白子神社」",
+      "url": "https://maruchiba.jp/spot/detail_10291.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "白子神社の本殿は、千葉県の有形文化財に指定されています（平成28年）。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「町の指定文化財」",
+      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "「白子神社の樹木群」は町の天然記念物です（平成13年指定）。町の一覧では「自由開放」となっています。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「町の指定文化財」",
+      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+     },
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "id": "jibikiami",
+   "name": {
+    "ja": "九十九里地引網発祥の地記念碑",
+    "en": "Monument to the Birthplace of Kujukuri Beach-Seine Fishing"
+   },
+   "area": {
+    "ja": "白子町剃金",
+    "en": "Sorigane, Shirako"
+   },
+   "lat": 35.450962,
+   "lon": 140.401901,
+   "icon": "stone",
+   "tag": {
+    "ja": "歴史・文化",
+    "en": "History & culture"
+   },
+   "added": "2026-12-16",
+   "coaster": "old_float",
+   "official": "https://www.town.shirako.lg.jp/0000000309.html",
+   "master": {
+    "ja": "網を引く声が、聞こえてきそうな場所です。",
+    "en": ""
+   },
+   "entries": [
+    {
+     "kind": "legend",
+     "text": {
+      "ja": "紀州の西宮久助が難風で南白亀浦に流れ着き、剃金村の長嶋某の家に身を寄せて、九十九里浦にはじめて地曳網の漁法を伝えた、という説があります。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）序五ページ（「房総水産図誌」などの記す説として）",
+      "url": ""
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "九十九里の地曳網漁場は日本最大の漁場で、ここでとれたいわしの干鰯（ほしか）は、各地の畑の肥料として全国に流れました。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）序五ページ",
+      "url": ""
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "剃金には「九十九里地引網発祥の地記念碑」があり、町の指定文化財（史跡）です。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「町の指定文化財」",
+      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "町の文化財の一覧では、同じ剃金に「チリー津波の碑」（町の史跡、昭和53年指定）もあり、どちらも「自由開放」となっています。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「町の指定文化財」",
+      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+     },
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "id": "onsen",
+   "name": {
+    "ja": "白子温泉",
+    "en": "Shirako Onsen"
+   },
+   "area": {
+    "ja": "白子町の海沿い（宿があちこちにあります）",
+    "en": "Inns along the coast"
+   },
+   "lat": 35.445,
+   "lon": 140.4043,
+   "approx": false,
+   "icon": "spring",
+   "tag": {
+    "ja": "産業・観光",
+    "en": "Industry & travel"
+   },
+   "added": "2026-12-16",
+   "coaster": "golden_vial",
+   "official": "https://www.town.shirako.lg.jp/0000000376.html",
+   "master": {
+    "ja": "あたたかい海の名残りが、湧いているそうです。",
+    "en": ""
+   },
+   "entries": [
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "白子町には白子温泉があります。平成元年（1989年）1月に「白子温泉誕生（中里民宿）」と町の年表にあります。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「白子町のあゆみ」",
+      "url": "https://www.town.shirako.lg.jp/0000000287.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "町の紹介では「美肌の湯」とされ、天然成分のヨードを含みます。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「白子温泉」",
+      "url": "https://www.town.shirako.lg.jp/0000000376.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "湯のもとは、地下約2,000mから天然ガスと一緒に上がる「かん水」です。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「白子町観光振興プラン」",
+      "url": "https://www.town.shirako.lg.jp/cmsfiles/contents/0000004/4615/kankousinnkoupuran.pdf"
+     },
+     "status": "pending"
+    }
+   ],
+   "zone": {
+    "rx": 1900,
+    "ry": 450,
+    "rot": -73
+   }
+  },
+  {
+   "id": "nabaki_mouth",
+   "name": {
+    "ja": "南白亀川の河口",
+    "en": "Mouth of the Nabaki River"
+   },
+   "area": {
+    "ja": "白子町（町の東、海に出るところ）",
+    "en": "Where the river meets the sea"
+   },
+   "lat": 35.4497,
+   "lon": 140.4058,
+   "approx": true,
+   "icon": "river",
+   "tag": {
+    "ja": "自然・風景",
+    "en": "Nature & views"
+   },
+   "added": "2026-12-16",
+   "master": {
+    "ja": "川の名前に、白い亀がいるんです。",
+    "en": ""
+   },
+   "entries": [
+    {
+     "kind": "legend",
+     "text": {
+      "ja": "紀州の西宮久助という人が、嵐で南白亀浦に流れ着き、剃金村に身を寄せて、九十九里浦に地曳網の漁を伝えた――そういう説を、町史は「房総水産図誌」などから紹介しています。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）序五ページ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "old_coast",
+   "name": {
+    "ja": "縄文のころの海岸線",
+    "en": "The shoreline of the Jomon era"
+   },
+   "area": {
+    "ja": "白子町関の西のあたり（位置は目安）",
+    "en": "Western Seki (approximate)"
+   },
+   "lat": 35.4515,
+   "lon": 140.3625,
+   "approx": true,
+   "icon": "wave",
+   "tag": {
+    "ja": "歴史・文化",
+    "en": "History & culture"
+   },
+   "added": "2026-12-16",
+   "master": {
+    "ja": "昔は、ここまで海だったのかもしれませんね。",
+    "en": ""
+   },
+   "entries": [
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "町史によると、縄文時代の後期・晩期の海岸線は標高約5mと考えられ、町の西部の関地区は、ちょうどそのころの海岸線にあたります。潟湖を囲む砂州が発達していたと推察されています。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）三〇ページ"
+     }
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "町史は、縄文時代の白子町の大半は海または潟湖だったと考えられる、と書いています。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）二八ページ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hamajuku_iseki",
+   "name": {
+    "ja": "浜宿新田遺跡（上沼の蛇塚）",
+    "en": "Hamajuku-shinden Site"
+   },
+   "area": {
+    "ja": "白子町浜宿のあたり（位置は目安）",
+    "en": "Around Hamajuku (approximate)"
+   },
+   "lat": 35.4712,
+   "lon": 140.3992,
+   "approx": true,
+   "icon": "stone",
+   "tag": {
+    "ja": "歴史・文化",
+    "en": "History & culture"
+   },
+   "added": "2026-12-16",
+   "official": "https://www.town.shirako.lg.jp/0000000309.html",
+   "master": {
+    "ja": "蛇塚、という名前が、少し気になりますね。",
+    "en": ""
+   },
+   "entries": [
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "昭和9年3月、上沼の溜池を掘っていて「蛇塚」と呼ぶ付近の水底から、土師器と板碑が見つかりました。なぜ一緒に埋まっていたのかは分かっていません。町史は、6世紀ごろ上沼の近くに人が住んでいたと考えています。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）六八〜六九ページ"
+     }
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "「浜宿新田遺跡」は町の史跡です（昭和55年指定）。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「町の指定文化財」",
+      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+     },
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "id": "enjoji_maki",
+   "name": {
+    "ja": "円成寺の大槙",
+    "en": "The great maki tree of Enjoji"
+   },
+   "area": {
+    "ja": "白子町五井",
+    "en": "Goi, Shirako"
+   },
+   "lat": 35.449547,
+   "lon": 140.381302,
+   "icon": "tree",
+   "tag": {
+    "ja": "自然・風景",
+    "en": "Nature & views"
+   },
+   "added": "2026-12-16",
+   "official": "https://www.town.shirako.lg.jp/0000000309.html",
+   "entries": [
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "町の天然記念物です（平成8年指定）。町の一覧では「自由開放」となっています。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「町の指定文化財」",
+      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+     },
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "id": "manji_toro",
+   "name": {
+    "ja": "卍灯籠",
+    "en": "The Manji Lantern"
+   },
+   "area": {
+    "ja": "白子町牛込",
+    "en": "Ushigome, Shirako"
+   },
+   "lat": 35.470119,
+   "lon": 140.390305,
+   "icon": "lantern",
+   "tag": {
+    "ja": "歴史・文化",
+    "en": "History & culture"
+   },
+   "added": "2026-12-16",
+   "official": "https://www.town.shirako.lg.jp/0000000309.html",
+   "entries": [
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "町の有形文化財（工芸品）です（昭和55年指定）。町の一覧では「自由開放」となっています。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「町の指定文化財」",
+      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+     },
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "id": "shirako_sakura",
+   "name": {
+    "ja": "しらこ桜の並木",
+    "en": "Shirako cherry trees"
+   },
+   "area": {
+    "ja": "白子町中里（中里海岸入り口の南側）",
+    "en": "Nakazato, Shirako (south of the Nakazato beach entrance)"
+   },
+   "lat": 35.430015,
+   "lon": 140.396114,
+   "icon": "tree",
+   "tag": {
+    "ja": "自然・風景",
+    "en": "Nature & views"
+   },
+   "added": "2026-12-16",
+   "official": "https://shirako.net/shirako-sakura/",
+   "master": {
+    "ja": "……海の風に当たる桜は、少しせっかちなんです。",
+    "en": ""
+   },
+   "entries": [
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "県道30号線（九十九里ビーチライン）沿いに、早咲きの「しらこ桜」が約300本植えられています。見頃は2月から3月初旬で、静岡の河津桜と同じころです。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町観光協会「しらこ温泉桜祭り」",
+      "url": "https://shirako.net/shirako-sakura/"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "見頃に合わせて「しらこ温泉桜祭り」が開かれます。会場は白子町中里の、中里海岸入り口の南側のあたりです。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町観光協会「しらこ温泉桜祭り」",
+      "url": "https://shirako.net/shirako-sakura/"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "voice",
+     "text": {
+      "ja": "海沿いの桜道。早咲きの桜なので、まわりのどこよりも早く桜を楽しめます。春じゃなくても、お散歩コースにぴったり。",
+      "en": ""
+     },
+     "source": {
+      "title": "店の伝言板（2026-12-16、呼び名 123P）"
+     },
+     "status": "checked"
+    }
+   ]
+  }
+ ],
+ "launch": "2026-12-16",
+ "about": {
+  "id": "about",
+  "name": {
+   "ja": "白子町のこと",
+   "en": "About Shirako"
+  },
+  "sprite": "town",
+  "front": {
+   "ja": "窓の外にある、本当の町。",
+   "en": "The real town outside the window."
+  },
+  "sections": [
+   {
+    "kind": "fact",
+    "text": {
+     "ja": "千葉県の中央部、九十九里浜沿いにある町です。東京都心から約70km圏にあります。",
+     "en": ""
+    },
+    "source": {
+     "title": "白子町「町の位置・地勢」",
+     "url": "https://www.town.shirako.lg.jp/0000000255.html"
+    },
+    "status": "checked"
+   },
+   {
+    "kind": "fact",
+    "text": {
+     "ja": "東西5.7km、南北6.3kmの、ほぼ正方形の町です。面積は27.50km²。ほとんどが平らな田園地帯です。",
+     "en": ""
+    },
+    "source": {
+     "title": "白子町「町の位置・地勢」",
+     "url": "https://www.town.shirako.lg.jp/0000000255.html"
+    },
+    "status": "checked"
+   },
+   {
+    "kind": "fact",
+    "text": {
+     "ja": "町の東は九十九里浜。砂浜と松林がつづき、太平洋が広がります。天気の良い日は、西に富士山が見えます。",
+     "en": ""
+    },
+    "source": {
+     "title": "白子町「町の位置・地勢」",
+     "url": "https://www.town.shirako.lg.jp/0000000255.html"
+    },
+    "status": "checked"
+   },
+   {
+    "kind": "fact",
+    "text": {
+     "ja": "昭和30年（1955年）、1町2村が合併し、白子神社の名をとって「白子町」が生まれました。",
+     "en": ""
+    },
+    "source": {
+     "title": "白子町「町の沿革」",
+     "url": "https://www.town.shirako.lg.jp/0000000246.html"
+    },
+    "status": "checked"
+   },
+   {
+    "kind": "fact",
+    "text": {
+     "ja": "町の中央を、南白亀川（なばきがわ）が流れています。",
+     "en": ""
+    },
+    "source": {
+     "title": "白子町「南白亀川（なばきがわ）」",
+     "url": "https://www.town.shirako.lg.jp/0000000367.html"
+    },
+    "status": "checked"
+   },
+   {
+    "kind": "fact",
+    "text": {
+     "ja": "海水浴場は、古所と中里の2つです。",
+     "en": ""
+    },
+    "source": {
+     "title": "白子町「海水浴」",
+     "url": "https://www.town.shirako.lg.jp/0000000371.html"
+    },
+    "status": "checked"
+   },
+   {
+    "kind": "fact",
+    "text": {
+     "ja": "平成元年（1989年）に白子温泉が誕生しました。",
+     "en": ""
+    },
+    "source": {
+     "title": "白子町「白子町のあゆみ」",
+     "url": "https://www.town.shirako.lg.jp/0000000287.html"
+    },
+    "status": "checked"
+   },
+   {
+    "kind": "fact",
+    "text": {
+     "ja": "特産は「白子たまねぎ」（4月下旬〜5月の限定）、葉たまねぎ、トマトなど。",
+     "en": ""
+    },
+    "source": {
+     "title": "白子町「白子町の特産野菜」",
+     "url": "https://www.town.shirako.lg.jp/0000001324.html"
+    },
+    "status": "checked"
+   },
+   {
+    "kind": "fact",
+    "text": {
+     "ja": "町内には約340面のテニスコートがあり、テニスやサッカーの合宿でも人気です。",
+     "en": ""
+    },
+    "source": {
+     "title": "白子町温泉ホテル協同組合「白子温泉を2倍楽しむ」",
+     "url": "https://www.shirako-onsen.jp/enjoy/sports.html"
+    },
+    "status": "checked"
+   },
+   {
+    "kind": "creation",
+    "text": {
+     "ja": "このバーは、地図にはのらない店です。でも、窓の外の町は、本当にあります。",
+     "en": ""
+    }
+   }
+  ]
+ }
+}

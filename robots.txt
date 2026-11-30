@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ferretdesignq.github.io/shirako404/sitemap.xml

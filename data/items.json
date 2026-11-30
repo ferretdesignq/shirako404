@@ -1,0 +1,323 @@
+{
+ "_note": "コースター（話のしるし）のデータ。kind は fact=史実・記録／legend=伝承／creation=このバーの創作。status は checked=確認済み／pending=要確認（承認待ちページで確認する）。文章は言語ごと（ja／en）。en が空なら ja を出す。 placeId は地図の場所（places.json）。",
+ "items": [
+  {
+   "id": "golden_vial",
+   "name": {
+    "ja": "黄金の小瓶",
+    "en": "The Golden Vial"
+   },
+   "sprite": "vial",
+   "front": {
+    "ja": "地の底から上がってきた、あたたかい海の名残り。",
+    "en": ""
+   },
+   "sections": [
+    {
+     "kind": "creation",
+     "text": {
+      "ja": "小瓶は、このバーの見立てです。中身を飲むものではありません。",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "白子町には白子温泉があります。平成元年（1989年）1月に「白子温泉誕生（中里民宿）」と町の年表にあります。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「白子町のあゆみ」",
+      "url": "https://www.town.shirako.lg.jp/0000000287.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "町の紹介では「美肌の湯」とされ、天然成分のヨードを含みます。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「白子温泉」",
+      "url": "https://www.town.shirako.lg.jp/0000000376.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "湯のもとは、地下約2,000mから天然ガスと一緒に上がる「かん水」です。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「白子町観光振興プラン」",
+      "url": "https://www.town.shirako.lg.jp/cmsfiles/contents/0000004/4615/kankousinnkoupuran.pdf"
+     },
+     "status": "pending"
+    }
+   ],
+   "place": {
+    "name": {
+     "ja": "白子温泉（白子町）",
+     "en": "Shirako Onsen, Shirako Town"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E5%AD%90%E6%B8%A9%E6%B3%89"
+   },
+   "song": null,
+   "placeId": "onsen"
+  },
+  {
+   "id": "old_float",
+   "name": {
+    "ja": "古い浮き玉",
+    "en": "The Old Float"
+   },
+   "sprite": "float",
+   "front": {
+    "ja": "網を海に浮かべていた、丸いもの。遠くから流れ着いたらしい。",
+    "en": ""
+   },
+   "sections": [
+    {
+     "kind": "creation",
+     "text": {
+      "ja": "この浮き玉そのものは、このバーの創作です。昔の地曳網の浮きと同じものではありません。",
+      "en": ""
+     }
+    },
+    {
+     "kind": "legend",
+     "text": {
+      "ja": "紀州の西宮久助が難風で南白亀浦に流れ着き、剃金村の長嶋某の家に身を寄せて、九十九里浦にはじめて地曳網の漁法を伝えた、という説があります。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）序五ページ（「房総水産図誌」などの記す説として）",
+      "url": ""
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "九十九里の地曳網漁場は日本最大の漁場で、ここでとれたいわしの干鰯（ほしか）は、各地の畑の肥料として全国に流れました。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）序五ページ",
+      "url": ""
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "剃金には「九十九里地引網発祥の地記念碑」があり、町の指定文化財（史跡）です。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「町の指定文化財」",
+      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+     },
+     "status": "checked"
+    }
+   ],
+   "place": {
+    "name": {
+     "ja": "九十九里地引網発祥の地記念碑（白子町剃金）",
+     "en": "Monument to the Birthplace of Kujukuri Beach-Seine Fishing, Sorigane"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%8D%81%E4%B9%9D%E9%87%8C%E5%9C%B0%E5%BC%95%E7%B6%B2%E7%99%BA%E7%A5%A5%E3%81%AE%E5%9C%B0%E8%A8%98%E5%BF%B5%E7%A2%91"
+   },
+   "song": "kyousoukyoku",
+   "placeId": "jibikiami"
+  },
+  {
+   "id": "white_scale",
+   "name": {
+    "ja": "白い鱗",
+    "en": "The White Scale"
+   },
+   "sprite": "scale",
+   "front": {
+    "ja": "月の光を一枚だけ、切り取ったような鱗。",
+    "en": ""
+   },
+   "sections": [
+    {
+     "kind": "creation",
+     "text": {
+      "ja": "白い鱗と、それを落としていった白蛇の話は、このバーだけの創作です。神社の伝承ではありません。",
+      "en": ""
+     }
+    },
+    {
+     "kind": "legend",
+     "text": {
+      "ja": "白子神社には、沖から白い亀の上に白蛇がとぐろを巻いてやって来たのを里人が見つけ、その白蛇を祀った、という由来が伝わっています。",
+      "en": ""
+     },
+     "source": {
+      "title": "千葉県公式観光サイト ちば観光ナビ「白子神社」",
+      "url": "https://maruchiba.jp/spot/detail_10291.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "白子神社の本殿は、千葉県の有形文化財に指定されています（平成28年）。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「町の指定文化財」",
+      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+     },
+     "status": "checked"
+    }
+   ],
+   "place": {
+    "name": {
+     "ja": "白子神社（白子町関）",
+     "en": "Shirako Shrine, Seki, Shirako Town"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E5%AD%90%E7%A5%9E%E7%A4%BE+%E7%99%BD%E5%AD%90%E7%94%BA"
+   },
+   "song": null,
+   "placeId": "shirako_shrine"
+  },
+  {
+   "id": "sweet_onion",
+   "name": {
+    "ja": "甘いたまねぎ",
+    "en": "The Sweet Onion"
+   },
+   "sprite": "onion",
+   "front": {
+    "ja": "海のそばの畑で育った、果物のような甘さ。",
+    "en": ""
+   },
+   "sections": [
+    {
+     "kind": "creation",
+     "text": {
+      "ja": "このたまねぎは、このバーの見立てです。",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "「白子たまねぎ」は、ミネラルの多い土で育ち、肉厚で糖度が高いとされます。4月下旬から5月の限定の野菜です。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「白子町の特産野菜」",
+      "url": "https://www.town.shirako.lg.jp/0000001324.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "5月には、収穫体験のイベントが開かれています。ほかに、葉たまねぎ（1〜3月）やトマトも町の特産です。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町「白子町の特産野菜」",
+      "url": "https://www.town.shirako.lg.jp/0000001324.html"
+     },
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "id": "tennis_ball",
+   "name": {
+    "ja": "古いテニスボール",
+    "en": "The Old Tennis Ball"
+   },
+   "sprite": "ball",
+   "front": {
+    "ja": "浜まで転がってきた、黄色いボール。",
+    "en": ""
+   },
+   "sections": [
+    {
+     "kind": "creation",
+     "text": {
+      "ja": "ボールが海まで転がってくる、というのは、しーらっこの作り話です。",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "町内には約340面のテニスコートがあり、テニスやサッカーの合宿でも人気です。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町温泉ホテル協同組合「白子温泉を2倍楽しむ」",
+      "url": "https://www.shirako-onsen.jp/enjoy/sports.html"
+     },
+     "status": "checked"
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "白子のテニスコートのほとんどは、砂入り人工芝の「オムニコート」です。",
+      "en": ""
+     },
+     "source": {
+      "title": "白子町温泉ホテル協同組合「白子温泉を2倍楽しむ」",
+      "url": "https://www.shirako-onsen.jp/enjoy/sports.html"
+     },
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "id": "small_shell",
+   "name": {
+    "ja": "小さな貝がら",
+    "en": "The Small Shell"
+   },
+   "sprite": "shell",
+   "front": {
+    "ja": "田んぼのほうで見つかった、という貝がら。",
+    "en": ""
+   },
+   "placeId": "old_coast",
+   "sections": [
+    {
+     "kind": "creation",
+     "text": {
+      "ja": "田んぼで貝がらを見つけた、というのは、しーらっこの作り話です。",
+      "en": ""
+     }
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "縄文時代の後期・晩期の海岸線は標高約5mと考えられ、町の西部の関地区は、ちょうどそのころの海岸線にあたると、町史は書いています。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）三〇ページ"
+     }
+    },
+    {
+     "kind": "fact",
+     "text": {
+      "ja": "町史は、縄文時代の白子町の大半は、海または潟湖だったと考えられる、としています。",
+      "en": ""
+     },
+     "source": {
+      "title": "『白子町史』（1965年）二八ページ"
+     }
+    }
+   ]
+  }
+ ]
+}

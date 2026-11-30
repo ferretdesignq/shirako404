@@ -1,0 +1,580 @@
+{
+  "_note": "画面の文言。言語ごと。en が空なら ja を出す。",
+  "barName": {
+    "ja": "SHIRAKO 404",
+    "en": "SHIRAKO 404"
+  },
+  "barSub": {
+    "ja": "NIGHT BAR",
+    "en": "NIGHT BAR"
+  },
+  "tagline": {
+    "ja": "白子町の海辺にある、夜だけのバー（のような場所）",
+    "en": "A bar-like place by the night sea of Shirako"
+  },
+  "enter": {
+    "ja": "扉を開ける",
+    "en": "Open the door"
+  },
+  "errMsg": {
+    "ja": "お探しのページは、見つかりませんでした。",
+    "en": "The page you were looking for could not be found."
+  },
+  "errSub": {
+    "ja": "The requested page could not be found.",
+    "en": ""
+  },
+  "fiction1": {
+    "ja": "地図にはのらない、白子町のバー。",
+    "en": "A bar in Shirako that no map will show."
+  },
+  "fiction2": {
+    "ja": "今夜もひっそり、営業中。",
+    "en": "Quietly open again tonight."
+  },
+  "skip": {
+    "ja": "スキップ",
+    "en": "Skip"
+  },
+  "infoHint": {
+    "ja": "はじめての方へ：右上の「？」（このバーについて）を、一度お読みください。",
+    "en": "First time here? Please read \"About this bar\" (the ? at the top right) once."
+  },
+  "next": {
+    "ja": "つぎへ",
+    "en": "Next"
+  },
+  "shelfTitle": {
+    "ja": "町の本棚",
+    "en": "The Town Bookshelf"
+  },
+  "shelfNote": {
+    "ja": "コースターは、このスマホ（ブラウザ）の中だけに残ります。どこにも送られません。履歴を消すと、なくなります。",
+    "en": "Your coasters live only in this browser. Nothing is sent anywhere. Clearing your browser data removes them."
+  },
+  "close": {
+    "ja": "とじる",
+    "en": "Close"
+  },
+  "back": {
+    "ja": "もどる",
+    "en": "Back"
+  },
+  "flip": {
+    "ja": "裏を見る",
+    "en": "See the back"
+  },
+  "musicOn": {
+    "ja": "音楽：オン",
+    "en": "Music: on"
+  },
+  "musicOff": {
+    "ja": "音楽：オフ",
+    "en": "Music: off"
+  },
+  "musicPending": {
+    "ja": "曲は準備中です",
+    "en": "Music coming soon"
+  },
+  "got": {
+    "ja": "「{name}」のコースターが、席に残りました。",
+    "en": "A coaster of “{name}” was left at your seat."
+  },
+  "again": {
+    "ja": "もう一度、店に入る",
+    "en": "Come in again"
+  },
+  "kind_fact": {
+    "ja": "史実・記録",
+    "en": "Record"
+  },
+  "kind_legend": {
+    "ja": "伝承",
+    "en": "Legend"
+  },
+  "kind_creation": {
+    "ja": "このバーの創作",
+    "en": "Our own tale"
+  },
+  "pending": {
+    "ja": "確認中",
+    "en": "Checking"
+  },
+  "source": {
+    "ja": "出典",
+    "en": "Source"
+  },
+  "place": {
+    "ja": "場所",
+    "en": "Place"
+  },
+  "map": {
+    "ja": "地図で見る",
+    "en": "Open map"
+  },
+  "song": {
+    "ja": "この夜の曲",
+    "en": "Song"
+  },
+  "songPending": {
+    "ja": "準備中",
+    "en": "Coming soon"
+  },
+  "notice1": {
+    "ja": "白子町の公式サイトではありません。個人の創作です。",
+    "en": "This is not an official site of Shirako Town. It is a personal creative project."
+  },
+  "notice2": {
+    "ja": "このバーでは、お酒も飲みものも出しません。",
+    "en": "No alcohol or drinks are served at this bar."
+  },
+  "notice3": {
+    "ja": "史実・伝承・伝言板に寄せられた話・このバーの創作は、コースターの裏や地図で分けて書いています。",
+    "en": "Records, legends, notes from the board and our own tales are kept apart on the coasters and the map."
+  },
+  "maker": {
+    "ja": "音楽と制作：Local Creative Lab（LCL）",
+    "en": "Music & making: Local Creative Lab (LCL)"
+  },
+  "info": {
+    "ja": "このバーについて",
+    "en": "About this bar"
+  },
+  "moonLabel": {
+    "ja": "今夜の月",
+    "en": "Moon"
+  },
+  "moon": {
+    "ja": [
+      "新月",
+      "三日月",
+      "上弦の月",
+      "十三夜の月",
+      "満月",
+      "十六夜の月",
+      "下弦の月",
+      "有明の月"
+    ],
+    "en": [
+      "new",
+      "crescent",
+      "first quarter",
+      "waxing gibbous",
+      "full",
+      "waning gibbous",
+      "last quarter",
+      "waning crescent"
+    ]
+  },
+  "shelfMine": {
+    "ja": "あなたが聞いた話",
+    "en": "Stories you heard"
+  },
+  "recTitle": {
+    "ja": "レコード棚",
+    "en": "Record Shelf"
+  },
+  "recNote": {
+    "ja": "曲は少しずつ入荷します。",
+    "en": "More records arrive little by little."
+  },
+  "recWaiting": {
+    "ja": "入荷待ち",
+    "en": "Coming soon"
+  },
+  "listen": {
+    "ja": "この曲を聴く",
+    "en": "Listen"
+  },
+  "listenElsewhere": {
+    "ja": "配信で聴く",
+    "en": "Listen elsewhere"
+  },
+  "seeOnMap": {
+    "ja": "地図でこの場所を見る",
+    "en": "See this place on the map"
+  },
+  "seaHint": {
+    "ja": "← 店にもどる",
+    "en": "← Back inside"
+  },
+  "place_map": {
+    "ja": "地図",
+    "en": "Map"
+  },
+  "place_books": {
+    "ja": "本棚",
+    "en": "Books"
+  },
+  "place_player": {
+    "ja": "レコード",
+    "en": "Records"
+  },
+  "place_window": {
+    "ja": "海を見る",
+    "en": "The sea"
+  },
+  "kind_voice": {
+    "ja": "伝言板より",
+    "en": "From the board"
+  },
+  "kind_lcl": {
+    "ja": "LCLの作品",
+    "en": "Work by LCL"
+  },
+  "kind_place": {
+    "ja": "場所",
+    "en": "Place"
+  },
+  "mapTitle": {
+    "ja": "白子町の地図",
+    "en": "Map of Shirako"
+  },
+  "mapHint": {
+    "ja": "気になる印を押してください。指で動かせます。",
+    "en": "Tap a mark. Drag to look around."
+  },
+  "mapAll": {
+    "ja": "一覧で見る",
+    "en": "List"
+  },
+  "mapOpenApp": {
+    "ja": "地図アプリで開く",
+    "en": "Open in maps"
+  },
+  "mapOfficial": {
+    "ja": "くわしくは公式で",
+    "en": "Official info"
+  },
+  "tell": {
+    "ja": "この場所について教える",
+    "en": "Tell us about this place"
+  },
+  "tellAll": {
+    "ja": "白子町のおすすめを教える",
+    "en": "Recommend a place in Shirako"
+  },
+  "tellNote": {
+    "ja": "マスターが、ひとつずつ確かめています。すべては載せられません。",
+    "en": "The master checks each one. Not everything can be posted."
+  },
+  "placesTitle": {
+    "ja": "白子町の場所",
+    "en": "Places in Shirako"
+  },
+  "masterSays": {
+    "ja": "マスター",
+    "en": "The master"
+  },
+  "isNew": {
+    "ja": "新しい",
+    "en": "New"
+  },
+  "open": {
+    "ja": "ひらく",
+    "en": "Open"
+  },
+  "seaGo": {
+    "ja": "ながめる",
+    "en": "Look out"
+  },
+  "peek_map_t": {
+    "ja": "白子町の地図",
+    "en": "Map of Shirako"
+  },
+  "peek_map": {
+    "ja": "窓の外の町を、地図で歩けます。",
+    "en": "Walk the town outside the window."
+  },
+  "peek_books_t": {
+    "ja": "町の本棚",
+    "en": "The Town Bookshelf"
+  },
+  "peek_books": {
+    "ja": "町の場所の一覧と、あなたが聞いた話のコースター。",
+    "en": "Places in town, and the coasters of stories you heard."
+  },
+  "peek_player_t": {
+    "ja": "レコードプレイヤー",
+    "en": "Record player"
+  },
+  "peek_player": {
+    "ja": "店の曲を選んで聴けます。",
+    "en": "Pick a record and listen."
+  },
+  "peek_window_t": {
+    "ja": "窓",
+    "en": "Window"
+  },
+  "peek_window": {
+    "ja": "文字を消して、しばらく海をながめます。",
+    "en": "Hide the words and watch the sea for a while."
+  },
+  "giftHow": {
+    "ja": "聞いた話は、コースターになって本棚にたまっていきます。夜が増えると、話も増えます。",
+    "en": "Each story you hear becomes a coaster on the bookshelf. More nights, more stories."
+  },
+  "shelfHow": {
+    "ja": "聞いた話は、コースターになってここにたまります。裏には、史実・伝承・このバーの創作を分けて書いています。",
+    "en": "Stories you hear are kept here as coasters. The back keeps records, legends and our tales apart."
+  },
+  "reset": {
+    "ja": "このブラウザの記録を消す",
+    "en": "Clear this browser's record"
+  },
+  "resetQ": {
+    "ja": "聞いた話（コースター）、来た回数、地図の印を消して、はじめての夜にもどります。よろしいですか？",
+    "en": "This clears your coasters, visits and map marks, and starts again from your first night. OK?"
+  },
+  "resetYes": {
+    "ja": "消す",
+    "en": "Clear"
+  },
+  "resetNo": {
+    "ja": "やめる",
+    "en": "Cancel"
+  },
+  "aboutBtn": {
+    "ja": "白子町のこと",
+    "en": "About Shirako"
+  },
+  "place_board": {
+    "ja": "伝言板",
+    "en": "Board"
+  },
+  "boardBadge": {
+    "ja": "募集中",
+    "en": "Open"
+  },
+  "boardTitle": {
+    "ja": "伝言板",
+    "en": "Message Board"
+  },
+  "boardLead": {
+    "ja": "町の話、あつめています。",
+    "en": "We're collecting stories of the town."
+  },
+  "boardText": {
+    "ja": "白子町の好きな場所、おすすめのお店、昔の思い出、地名の話など。マスターがひとつずつ確かめて、ここに貼ります。すべては貼れません。お名前や連絡先は書かないでください。",
+    "en": "Favorite places, shops, old memories, place names... The master checks each one and pins some here. Not everything can be pinned. Please don't include names or contact details."
+  },
+  "boardSend": {
+    "ja": "話を寄せる",
+    "en": "Share a story"
+  },
+  "boardSoon": {
+    "ja": "受付の準備中です。もう少しお待ちください。",
+    "en": "Submissions open soon."
+  },
+  "boardEmpty": {
+    "ja": "まだメモは貼られていません。こんなふうに貼っていきます。",
+    "en": "No notes yet. They will look like this."
+  },
+  "boardStamp": {
+    "ja": "見本",
+    "en": "SAMPLE"
+  },
+  "boardSamples": [
+    {
+      "text": {
+        "ja": "海に向かって願い事をすると、その願いが叶うというベンチがあるらしい。",
+        "en": "They say there is a bench where, if you make a wish facing the sea, it comes true."
+      }
+    },
+    {
+      "text": {
+        "ja": "白子町には、イケメンの神様がいるらしい。どんな神様なんだろう？",
+        "en": "They say Shirako has a handsome god. What kind of god could it be?"
+      }
+    }
+  ],
+  "boardPinned": {
+    "ja": "貼った日",
+    "en": "Pinned"
+  },
+  "notice4": {
+    "ja": "町の話は、店の伝言板で集めています（すべては載せられません）。",
+    "en": "We collect town stories on the bar's message board (not all can be posted)."
+  },
+  "guide": {
+    "ja": "お店の使い方を見る",
+    "en": "How to use this bar"
+  },
+  "notice5": {
+    "ja": "カウンターに並ぶ品（話）は、少しずつ増えていきます。ときどき、のぞきに来てください。",
+    "en": "New items (stories) arrive at the counter little by little. Drop by now and then."
+  },
+  "guideStep": {
+    "ja": "案内 {n}/{all}",
+    "en": "Tour {n}/{all}"
+  },
+  "tapNext": {
+    "ja": "タップで次へ",
+    "en": "Tap to continue"
+  },
+  "guideSkip": {
+    "ja": "案内をとばす ✕",
+    "en": "Skip tour ✕"
+  },
+  "readTown": {
+    "ja": "町の案内を読む（ゲームなしで）",
+    "en": "Read the town guide (no game)"
+  },
+  "placePage": {
+    "ja": "この場所のページ（文字で読む）",
+    "en": "Read this place as a page"
+  },
+  "aboutConcept": [
+    {
+      "t": "title",
+      "ja": "地図にない店の話。",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ja": "SHIRAKO 404は、白子町に暮らすクリエイターがつくった、架空のナイトバーです。",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ja": "なぜ、404なのか。",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ja": "404は、Not Found。",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ja": "現実には存在しないこのバーで、まだ知らなかった白子町に出会う。そんな意味を込めています。",
+      "en": ""
+    },
+    {
+      "t": "h",
+      "ja": "町の記憶を、未来へ。",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ja": "町史に記された歴史や、地域に伝わる物語。",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ja": "白子町が持つ大切な文化資産を、今の時代に合った表現で伝え、未来へつないでいきたい。",
+      "en": ""
+    },
+    {
+      "t": "p",
+      "ja": "この場所が、白子町を知る入り口のひとつになればうれしいです。",
+      "en": ""
+    },
+    {
+      "t": "credit",
+      "label": {
+        "ja": "A project by",
+        "en": "A project by"
+      },
+      "ja": "Local Creative Lab",
+      "en": "Local Creative Lab"
+    }
+  ],
+  "infoExt": {
+    "ja": "資料・運営情報",
+    "en": "Sources & site info"
+  },
+  "infoExtUrl": "",
+  "soundHint": {
+    "ja": "音をオンにして、お楽しみください。",
+    "en": "Best enjoyed with sound on."
+  },
+  "soundOff": {
+    "ja": "♪ 音をオンにする",
+    "en": "♪ Turn sound on"
+  },
+  "soundOn": {
+    "ja": "♪ 音：オン",
+    "en": "♪ Sound: on"
+  },
+  "boardWrite": {
+    "ja": "メモを書く",
+    "en": "Write a note"
+  },
+  "wKind": {
+    "ja": "どんな話？",
+    "en": "What kind of story?"
+  },
+  "wPlace": {
+    "ja": "どこの話？（分かる範囲で）",
+    "en": "Where? (if you know)"
+  },
+  "wText": {
+    "ja": "伝言",
+    "en": "Your note"
+  },
+  "wTextPh": {
+    "ja": "たとえば：海に向かって願い事をすると…",
+    "en": "e.g. They say if you make a wish facing the sea…"
+  },
+  "wRelation": {
+    "ja": "その場所との関係（任意）",
+    "en": "Your link to the place (optional)"
+  },
+  "wRelationNone": {
+    "ja": "えらばない",
+    "en": "Skip"
+  },
+  "wName": {
+    "ja": "伝言板での呼び名（任意。空なら「町のだれか」）",
+    "en": "Nickname on the board (optional)"
+  },
+  "wAgree": {
+    "ja": "内容を整えて伝言板に貼ることがあると分かりました",
+    "en": "I understand the note may be edited before it is pinned"
+  },
+  "wNote": {
+    "ja": "お名前や連絡先、ほかの人が分かることは書かないでください。書いたメモは、店の外の受付（Googleフォーム）に届きます。",
+    "en": "Please don’t write names, contact details or anything that identifies someone. Notes go to our reception outside the bar (Google Forms)."
+  },
+  "wSend": {
+    "ja": "マスターにわたす",
+    "en": "Hand it to the master"
+  },
+  "wSending": {
+    "ja": "わたしています…",
+    "en": "Handing it over…"
+  },
+  "wNeed": {
+    "ja": "「どんな話？」を選び、「伝言」を書いて、いちばん下の確認に印をつけてください。",
+    "en": "Please choose a kind, write your note and tick the box."
+  },
+  "wThanks": {
+    "ja": "マスター「たしかに、受け取りました。……ひとつずつ、読ませてもらいますね。」",
+    "en": "The master: “Received. I’ll read each one carefully.”"
+  },
+  "wFail": {
+    "ja": "うまく届かなかったようです。こちらの受付からお願いします：",
+    "en": "It didn’t go through. Please use this form instead:"
+  },
+  "wOpenForm": {
+    "ja": "受付（Googleフォーム）を開く",
+    "en": "Open the form (Google Forms)"
+  },
+  "wAnother": {
+    "ja": "もう一枚書く",
+    "en": "Write another"
+  },
+  "noteMap": {
+    "ja": "{name}を地図で見る",
+    "en": "See {name} on the map"
+  },
+  "boardOlder": {
+    "ja": "これまでのメモ（{n}枚）",
+    "en": "Earlier notes ({n})"
+  },
+  "boardOlderHide": {
+    "ja": "これまでのメモをしまう",
+    "en": "Hide earlier notes"
+  }
+}

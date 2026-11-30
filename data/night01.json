@@ -1,0 +1,1092 @@
+{
+ "_note": "店の台本。nodes の各場面は lines（セリフ）→ give（コースターを渡す）→ after → choices か next か end。if は has／not（聞いた話）、first（初回）、pool（some=今夜の品が残っている／later=今夜の分は聞いたが、まだ聞いていない話が棚にある／none=棚の話をぜんぶ聞いた）で分岐。focus は、そのセリフのあいだ店の物を光らせる（map/books/player/window/board）。stories は「話の棚」：来るたびに、まだ聞いていない話から2つがカウンターに並ぶ。話を足すときは stories に1件と、その場面（nodes）を足す。master は、コースターが at 枚になったときのマスターの話。",
+ "id": "night01",
+ "title": {
+  "ja": "第一夜",
+  "en": "Night One"
+ },
+ "cast": {
+  "otter": {
+   "name": {
+    "ja": "しーらっこ",
+    "en": "Shiiracco"
+   },
+   "sprite": true
+  },
+  "master": {
+   "name": {
+    "ja": "マスター（奥の声）",
+    "en": "Master (from the back)"
+   },
+   "sprite": false
+  },
+  "narr": {
+   "name": {
+    "ja": "",
+    "en": ""
+   },
+   "sprite": false
+  }
+ },
+ "start": {
+  "first": "open_first",
+  "return": "open_return"
+ },
+ "nodes": {
+  "open_first": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "……あれ、迷い込んだ？",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "ここは、地図にのってないお店。飲みものは出さないけど、物語ならあるよ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "はじめてだよね。お店の中を、少しだけ案内するね。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "guide"
+  },
+  "open_return": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "おかえり。また来てくれたんだね。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "if": {
+      "has": "golden_vial"
+     },
+     "text": {
+      "ja": "そういえば、先日の小瓶……まだ、あたたかい？",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "if": {
+      "has": "old_float",
+      "not": "golden_vial"
+     },
+     "text": {
+      "ja": "このあいだの浮き玉のコースター、まだ持ってる？",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "さて、今夜はどうしましょうか。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub_choices"
+  },
+  "hub": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "ほかに、なにか気になる？",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub_choices"
+  },
+  "hub_choices": {
+   "lines": [],
+   "choices": [
+    {
+     "text": {
+      "ja": "カウンターの、あれは何？",
+      "en": ""
+     },
+     "next": "mystery"
+    },
+    {
+     "text": {
+      "ja": "白子町って、どんなところ？",
+      "en": "What is Shirako like?"
+     },
+     "next": "town_1"
+    },
+    {
+     "text": {
+      "ja": "昔の話を聞かせて",
+      "en": ""
+     },
+     "next": "old_story",
+     "if": {
+      "not": "white_scale"
+     }
+    },
+    {
+     "text": {
+      "ja": "そろそろ帰ります",
+      "en": ""
+     },
+     "next": "leave"
+    }
+   ]
+  },
+  "mystery": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "今夜は、これが届いてるよ。どれが気になる？",
+      "en": ""
+     },
+     "if": {
+      "pool": "some"
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "今夜の品は、もうぜんぶ話しちゃった。次に来たときは、また別の品が並んでるよ。",
+      "en": ""
+     },
+     "if": {
+      "pool": "later"
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "新しい品は、まだ届いてないんだ。話は少しずつ増えていくから、また来てね。",
+      "en": ""
+     },
+     "if": {
+      "pool": "none"
+     }
+    }
+   ],
+   "pool": true,
+   "choices": [
+    {
+     "text": {
+      "ja": "やっぱり、いいや",
+      "en": ""
+     },
+     "next": "hub"
+    }
+   ]
+  },
+  "vial_1": {
+   "show": "golden_vial",
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "これ？ 地面のずっと下から、上がってきたんだって。",
+      "en": ""
+     }
+    }
+   ],
+   "choices": [
+    {
+     "text": {
+      "ja": "飲みもの？",
+      "en": ""
+     },
+     "next": "vial_2a"
+    },
+    {
+     "text": {
+      "ja": "どうして金色なの？",
+      "en": ""
+     },
+     "next": "vial_2b"
+    }
+   ]
+  },
+  "vial_2a": {
+   "show": "golden_vial",
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "ううん、飲まないよ。ここは、なにも飲まないバーだから。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "vial_3"
+  },
+  "vial_2b": {
+   "show": "golden_vial",
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "地面のずっと下から汲み上げた水には、ヨウ素っていう成分がたくさん含まれているんだって。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "vial_3"
+  },
+  "vial_3": {
+   "show": "golden_vial",
+   "lines": [
+    {
+     "who": "master",
+     "text": {
+      "ja": "……深いところから、ガスと一緒に、塩の水が上がってくるんです。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "白子では、それをお湯にしています。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "あたたかい海の、名残りなんだって。",
+      "en": ""
+     }
+    }
+   ],
+   "give": "golden_vial",
+   "after": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "はい、話のしるしに、コースターを置いておいたよ。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub"
+  },
+  "float_1": {
+   "show": "old_float",
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "これは浮き玉。網を海に浮かべておくためのもの。",
+      "en": ""
+     }
+    }
+   ],
+   "choices": [
+    {
+     "text": {
+      "ja": "どこから来たの？",
+      "en": ""
+     },
+     "next": "float_2"
+    },
+    {
+     "text": {
+      "ja": "網って？",
+      "en": ""
+     },
+     "next": "float_2"
+    }
+   ]
+  },
+  "float_2": {
+   "show": "old_float",
+   "lines": [
+    {
+     "who": "master",
+     "text": {
+      "ja": "昔、この浜に流れ着いた漁師がいた、という話があります。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "紀州から来たその人が、地曳網の漁を伝えた……町の本には、そういう説が書かれています。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "浜から、みんなで網を引くんだって。",
+      "en": ""
+     }
+    }
+   ],
+   "choices": [
+    {
+     "text": {
+      "ja": "みんなで？",
+      "en": ""
+     },
+     "next": "float_3"
+    },
+    {
+     "text": {
+      "ja": "ふうん",
+      "en": ""
+     },
+     "next": "float_3"
+    }
+   ]
+  },
+  "float_3": {
+   "show": "old_float",
+   "lines": [
+    {
+     "who": "master",
+     "text": {
+      "ja": "とれたいわしは干されて、遠くの畑の肥料になったそうです。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "海のものが、遠くの畑に行くの。ふしぎだね。",
+      "en": ""
+     }
+    }
+   ],
+   "give": "old_float",
+   "after": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "これも、コースターにしておいたよ。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub"
+  },
+  "old_story": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "昔の話なら、マスターのほうがくわしいよ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "では、神社に伝わる話をひとつ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "沖から、白い亀がやって来た。その背には、白い蛇がとぐろを巻いていた。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "里の人は、その白蛇を祀った……白子神社には、そう伝わっています。",
+      "en": ""
+     }
+    }
+   ],
+   "choices": [
+    {
+     "text": {
+      "ja": "続きは？",
+      "en": ""
+     },
+     "next": "old_2"
+    },
+    {
+     "text": {
+      "ja": "本当の話？",
+      "en": ""
+     },
+     "next": "old_2"
+    }
+   ]
+  },
+  "old_2": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "ここからは、このバーだけの話ね。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "白蛇はときどき、夜の浜に鱗を一枚だけ落としていくんだ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "今夜は{moon}。……ほら、ひとつ見つけておいたよ。",
+      "en": ""
+     }
+    }
+   ],
+   "give": "white_scale",
+   "after": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "コースターの裏に、神社の話と、ぼくの話を分けて書いておいたよ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "……",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "その鱗は、大事にしてあげてください。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub"
+  },
+  "sea": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "うん。いいよ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "narr",
+     "text": {
+      "ja": "（波の音だけが、しばらく続く）",
+      "en": ""
+     }
+    }
+   ],
+   "choices": [
+    {
+     "text": {
+      "ja": "もう少しだけ",
+      "en": ""
+     },
+     "next": "sea_2"
+    },
+    {
+     "text": {
+      "ja": "話を聞かせて",
+      "en": ""
+     },
+     "next": "hub"
+    }
+   ]
+  },
+  "sea_2": {
+   "lines": [
+    {
+     "who": "narr",
+     "text": {
+      "ja": "（沖のほうで、灯りがひとつ揺れている）",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "今夜は{moon}だね。",
+      "en": ""
+     }
+    }
+   ],
+   "choices": [
+    {
+     "text": {
+      "ja": "うん",
+      "en": ""
+     },
+     "next": "hub"
+    },
+    {
+     "text": {
+      "ja": "そろそろ帰ります",
+      "en": ""
+     },
+     "next": "leave"
+    }
+   ]
+  },
+  "leave": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "またおいで。窓の外の町も、よかったら地図で歩いてみて。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "おやすみなさい。",
+      "en": ""
+     }
+    }
+   ],
+   "end": true
+  },
+  "town_1": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "白子町？ 千葉県の九十九里浜にある、朝日がきれいな町だよ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "東京から車で約1時間半。黄金色の温泉が湧く、小さな海辺の町なんだ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "白い蛇と亀の、不思議な言い伝えもあるんだよ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "くわしいことは、このカードに書いておいたよ。",
+      "en": ""
+     }
+    }
+   ],
+   "card": "about",
+   "next": "hub"
+  },
+  "guide": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "左の壁の額は、白子町の地図。窓の外の町を、歩くように見られるよ。",
+      "en": ""
+     },
+     "focus": "map"
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "本の山は、町の本棚。聞いた話のコースターと、白子町のことがしまってある。",
+      "en": ""
+     },
+     "focus": "books"
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "レコードプレイヤーでは、店の曲を選んで聴けるよ。",
+      "en": ""
+     },
+     "focus": "player"
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "窓は、ただ海をながめたいときに。押すと、文字が消えるよ。",
+      "en": ""
+     },
+     "focus": "window"
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "伝言板では、町の話を集めてるんだ。知ってることがあったら、教えてね。",
+      "en": ""
+     },
+     "focus": "board"
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "それと、カウンターには、ときどき新しい品が届くの。話は少しずつ増えていくから、また来てね。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "光っているものは、いつでも押していいからね。お店の案内は、右上の「？」からもう一度見られるよ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "さて、どうしましょうか。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub_choices"
+  },
+  "onion_1": {
+   "show": "sweet_onion",
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "これ？ たまねぎ。……でも、ちょっと特別なの。",
+      "en": ""
+     }
+    }
+   ],
+   "choices": [
+    {
+     "text": {
+      "ja": "たまねぎ？",
+      "en": ""
+     },
+     "next": "onion_2"
+    },
+    {
+     "text": {
+      "ja": "特別って？",
+      "en": ""
+     },
+     "next": "onion_2"
+    }
+   ]
+  },
+  "onion_2": {
+   "show": "sweet_onion",
+   "lines": [
+    {
+     "who": "master",
+     "text": {
+      "ja": "白子の畑は、海のミネラルを含んだ土なんだそうです。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "そこで育つたまねぎは、肉厚で、甘い。春の終わりから五月にかけての、限られた時期だけのものです。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "果物みたいに甘いんだって。ちょっと不思議でしょ？",
+      "en": ""
+     }
+    }
+   ],
+   "give": "sweet_onion",
+   "after": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "話のしるしに、コースターを置いておいたよ。五月になったら、本物で確かめてみて。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub"
+  },
+  "tennis_1": {
+   "show": "tennis_ball",
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "これはね、浜で拾ったテニスボール。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "この町では、ボールがときどき、海まで転がってくるんだ。……なんてね。",
+      "en": ""
+     }
+    }
+   ],
+   "choices": [
+    {
+     "text": {
+      "ja": "どうして？",
+      "en": ""
+     },
+     "next": "tennis_2"
+    },
+    {
+     "text": {
+      "ja": "テニス？",
+      "en": ""
+     },
+     "next": "tennis_2"
+    }
+   ]
+  },
+  "tennis_2": {
+   "show": "tennis_ball",
+   "lines": [
+    {
+     "who": "master",
+     "text": {
+      "ja": "町には、およそ三百四十面のテニスコートがあるそうです。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "暖かい土地なので、テニスやサッカーの合宿の人たちが、たくさん来るんですよ。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "夏の夜はね、遠くでボールの音がする気がする。",
+      "en": ""
+     }
+    }
+   ],
+   "give": "tennis_ball",
+   "after": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "これも、コースターにしておいたよ。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub"
+  },
+  "shell_1": {
+   "show": "small_shell",
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "この貝がら、どこで見つけたと思う？",
+      "en": ""
+     }
+    }
+   ],
+   "choices": [
+    {
+     "text": {
+      "ja": "海？",
+      "en": ""
+     },
+     "next": "shell_2"
+    },
+    {
+     "text": {
+      "ja": "どこ？",
+      "en": ""
+     },
+     "next": "shell_2"
+    }
+   ]
+  },
+  "shell_2": {
+   "show": "small_shell",
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "海じゃないの。町のずっと西、田んぼのほう。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "ずっと昔、縄文のころ。町の西の関のあたりは、ちょうど海岸線だったと、町の本にあります。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "白子町の大半は、海か、潟湖だったと考えられているそうです。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "田んぼの下に、昔の海が眠ってるんだね。",
+      "en": ""
+     }
+    }
+   ],
+   "give": "small_shell",
+   "after": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "コースターの裏に、町の本の話を書いておいたよ。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub"
+  },
+  "master_1": {
+   "special": true,
+   "lines": [
+    {
+     "who": "narr",
+     "text": {
+      "ja": "（店の灯りが、ひとつ落ちた。奥から、マスターが出てくる）",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "……五つ目、ですね。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "少しだけ、わたしの話をしましょうか。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "この店の灯りは、いつ消えても、おかしくないものなんです。地図にはのらない店ですから。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "でも、誰かが話を聞きに来るたびに、灯りが、ひとつ戻る。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "……昔、浜で、白いものに助けられたことがありましてね。その話は、また今度。",
+      "en": ""
+     }
+    },
+    {
+     "who": "narr",
+     "text": {
+      "ja": "（灯りが戻る）",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "マスターが自分の話をするの、はじめて聞いた……。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub"
+  },
+  "master_2": {
+   "special": true,
+   "lines": [
+    {
+     "who": "narr",
+     "text": {
+      "ja": "（店の灯りが、ふたつ落ちた。奥から、マスターが出てくる）",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "……十枚目、ですね。よく、通ってくださいました。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "前に、浜で白いものに助けられた、とお話ししましたね。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "若いころ、霧の濃い晩に、夜の浜で帰り道を見うしなったことがあるんです。波の音ばかりで、どちらが海かも分からない。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "そのとき、足もとで、白いものが一枚だけ、月の光みたいに光っていました。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "拾って顔を上げたら、霧の向こうに、小さな灯りがひとつ。……この店の灯りでした。",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "わたしがここで灯りの番をしているのは、たぶん、そのときのお礼なんでしょう。",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "if": {
+      "has": "white_scale"
+     },
+     "text": {
+      "ja": "……それって、もしかして、あの鱗と同じ……？",
+      "en": ""
+     }
+    },
+    {
+     "who": "master",
+     "text": {
+      "ja": "さあ、どうでしょう。……拾ったものが何だったのかは、また今度。",
+      "en": ""
+     }
+    },
+    {
+     "who": "narr",
+     "text": {
+      "ja": "（灯りが戻る）",
+      "en": ""
+     }
+    },
+    {
+     "who": "otter",
+     "text": {
+      "ja": "マスター、ずっと前から、ここにいたんだね……。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub"
+  },
+  "guide_skip": {
+   "lines": [
+    {
+     "who": "otter",
+     "text": {
+      "ja": "うん、わかった。光っているものは、いつでも押していいからね。案内は、右上の「？」からまた見られるよ。",
+      "en": ""
+     }
+    }
+   ],
+   "next": "hub_choices"
+  }
+ },
+ "stories": [
+  {
+   "id": "golden_vial",
+   "choice": {
+    "ja": "金色の小瓶",
+    "en": ""
+   },
+   "start": "vial_1"
+  },
+  {
+   "id": "old_float",
+   "choice": {
+    "ja": "丸いガラスの玉",
+    "en": ""
+   },
+   "start": "float_1"
+  },
+  {
+   "id": "sweet_onion",
+   "choice": {
+    "ja": "つやつやの、たまねぎ？",
+    "en": ""
+   },
+   "start": "onion_1"
+  },
+  {
+   "id": "tennis_ball",
+   "choice": {
+    "ja": "古いテニスボール",
+    "en": ""
+   },
+   "start": "tennis_1"
+  },
+  {
+   "id": "small_shell",
+   "choice": {
+    "ja": "小さな貝がら",
+    "en": ""
+   },
+   "start": "shell_1"
+  }
+ ],
+ "master": [
+  {
+   "at": 5,
+   "node": "master_1"
+  },
+  {
+   "at": 10,
+   "node": "master_2"
+  }
+ ]
+}

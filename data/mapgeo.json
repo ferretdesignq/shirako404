@@ -1,0 +1,16 @@
+{
+  "_note": "地図の絵（img/map.png）の範囲。tools/make_map.js が作る。場所の緯度・経度は、この範囲で絵の上の位置に直す。",
+  "bbox": [
+    140.33,
+    35.412,
+    140.44,
+    35.485
+  ],
+  "w": 400,
+  "h": 324,
+  "focus": [
+    180,
+    155
+  ],
+  "attribution": "地図の元データ © OpenStreetMap contributors"
+}

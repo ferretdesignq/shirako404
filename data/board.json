@@ -1,0 +1,80 @@
+{
+ "_note": "伝言板に貼るメモ。Googleフォームで受けた話のうち、いずみPが承認待ちページで「載せる」を押したものだけを Claude が足す。名前は出さない（許可があれば呼び名だけ）。place は地図の場所（places.json の id）。form は情報を寄せるフォームのURL（空なら「準備中」と出る）。 post は店の中の入力欄から、同じGoogleフォームに送るための設定（entry は質問の番号。フォームの質問や選択肢の文を変えたら、ここも合わせる）。 show は伝言板に常に貼っておく枚数（新しい順）。それより古いメモは「これまでのメモ」で見られる。",
+ "form": "https://docs.google.com/forms/d/e/1FAIpQLSel09Py1c2Dl931SoIMNST47njm1IEOPAmQ3WcMNhmvM4axJQ/viewform",
+ "notes": [
+  {
+   "id": "20261130-01",
+   "text": {
+    "ja": "海沿いの桜道。早咲きの桜なので、まわりのどこよりも早く桜を楽しめます。春じゃなくても、お散歩コースにぴったり。",
+    "en": ""
+   },
+   "from": {
+    "ja": "123P",
+    "en": "123P"
+   },
+   "date": "2026-12-16",
+   "place": "shirako_sakura"
+  }
+ ],
+ "post": {
+  "action": "https://docs.google.com/forms/d/e/1FAIpQLSel09Py1c2Dl931SoIMNST47njm1IEOPAmQ3WcMNhmvM4axJQ/formResponse",
+  "entries": {
+   "kind": "entry.2067663899",
+   "place": "entry.866375425",
+   "text": "entry.2087757309",
+   "relation": "entry.975898525",
+   "name": "entry.947378986",
+   "agree": "entry.1696063350"
+  },
+  "kinds": [
+   {
+    "v": "好きな場所・風景",
+    "en": "A favorite place or view"
+   },
+   {
+    "v": "昔の思い出",
+    "en": "An old memory"
+   },
+   {
+    "v": "言い伝え・うわさ",
+    "en": "A legend or rumor"
+   },
+   {
+    "v": "おすすめのお店・場所",
+    "en": "A shop or spot to recommend"
+   },
+   {
+    "v": "地名の話",
+    "en": "About a place name"
+   },
+   {
+    "v": "そのほか",
+    "en": "Something else"
+   }
+  ],
+  "relations": [
+   {
+    "v": "よく行く",
+    "en": "I go there often"
+   },
+   {
+    "v": "近くに住んでいる",
+    "en": "I live nearby"
+   },
+   {
+    "v": "昔住んでいた・通っていた",
+    "en": "I used to live or go there"
+   },
+   {
+    "v": "お店や施設の人",
+    "en": "I work there"
+   },
+   {
+    "v": "そのほか",
+    "en": "Other"
+   }
+  ],
+  "agree": "内容を整えて伝言板に貼ることがあると分かりました"
+ },
+ "show": 6
+}

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- seo:start（tools/build_site.js が作る。ここは手で直さない） -->
+<meta name="robots" content="noindex">
+<title>SHIRAKO 404｜白子町の海辺にある、夜だけの架空のバー</title>
+<meta name="description" content="千葉県白子町を舞台にした、夜だけ開く架空のバーのウェブ作品です。マスターの話を聞きながら、白子町の場所・史実・伝承を地図でたどれます。お酒は出しません。白子町の公式サイトではありません。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHIRAKO 404">
+<meta property="og:title" content="SHIRAKO 404｜白子町の海辺にある、夜だけの架空のバー">
+<meta property="og:description" content="千葉県白子町を舞台にした、夜だけ開く架空のバーのウェブ作品です。マスターの話を聞きながら、白子町の場所・史実・伝承を地図でたどれます。お酒は出しません。白子町の公式サイトではありません。">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://ferretdesignq.github.io/shirako404/">
+<meta property="og:image" content="https://ferretdesignq.github.io/shirako404/img/og.png">
+<link rel="canonical" href="https://ferretdesignq.github.io/shirako404/">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"SHIRAKO 404","alternateName":"SHIRAKO 404 NIGHT BAR","description":"千葉県白子町を舞台にした、夜だけ開く架空のバーのウェブ作品です。マスターの話を聞きながら、白子町の場所・史実・伝承を地図でたどれます。お酒は出しません。白子町の公式サイトではありません。","inLanguage":["ja","en"],"publisher":{"@type":"Organization","name":"Local Creative Lab","alternateName":"LCL"},"url":"https://ferretdesignq.github.io/shirako404/"},{"@context":"https://schema.org","@type":"CreativeWork","name":"SHIRAKO 404","genre":["ウェブ作品","フィクション"],"description":"千葉県白子町を舞台にした、夜だけ開く架空のバーのウェブ作品です。マスターの話を聞きながら、白子町の場所・史実・伝承を地図でたどれます。お酒は出しません。白子町の公式サイトではありません。","author":{"@type":"Organization","name":"Local Creative Lab","alternateName":"LCL"},"publisher":{"@type":"Organization","name":"Local Creative Lab","alternateName":"LCL"},"about":{"@type":"Place","name":"千葉県長生郡白子町"},"isAccessibleForFree":true},{"@context":"https://schema.org","@type":"Organization","name":"Local Creative Lab","alternateName":"LCL"}]</script>
+<!-- seo:end -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/places.css">
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="moon" id="moonLabel"></div>
+    <div class="tools">
+      <button class="icon" id="btnMusic" aria-pressed="false" title="音楽">♪<span id="musicTxt"></span></button>
+      <button class="icon" id="btnInfo" title="このバーについて">？</button>
+      <button class="icon" id="btnLang" title="Language">EN</button>
+    </div>
+  </header>
+
+  <div class="stage" id="stage">
+    <canvas id="c" width="426" height="237"></canvas>
+    <div class="dlg" id="dlg">
+      <div class="name" id="name"></div>
+      <div class="msg" id="msg"></div>
+      <div class="more" id="more" hidden><span id="moreTxt"></span> ▼</div>
+    </div>
+    <div class="door" id="door">
+      <div class="wall" aria-hidden="true"><canvas id="wallBase"></canvas><canvas class="wallLit" id="wallC"></canvas><canvas class="wallLit" id="wallW"></canvas></div>
+      <div class="scan" aria-hidden="true"></div>
+      <h1 class="neon" id="neon" aria-label="SHIRAKO 404">
+        <span class="neonRow" aria-hidden="true">
+          <svg class="moonTube" viewBox="0 0 24 24"><path d="M15 3a9 9 0 1 0 6 15A7 7 0 0 1 15 3z"/></svg>
+          <span class="nb" id="neonB"></span>
+          <span class="num" id="neonA"></span>
+        </span>
+        <span class="neonSub" id="neonSub" aria-hidden="true"></span>
+      </h1>
+      <div class="err" id="err" aria-hidden="true"><p id="errMsg"></p><p class="errSub" id="errSub"></p></div>
+      <div class="fic"><p id="fiction1"></p><p id="fiction2"></p></div>
+      <button class="primary" id="btnEnter"></button>
+      <div class="sound"><p id="soundHint"></p><button type="button" id="btnSound" aria-pressed="false"><span id="soundTxt"></span></button></div>
+      <button class="skip" id="btnSkip"></button>
+      <div class="light" aria-hidden="true"></div>
+    </div>
+    <button class="guideSkip" id="guideSkip"></button>
+    <div class="peek" id="peek" hidden>
+      <i class="ic" id="peekIc"></i>
+      <div class="peekTxt"><b id="peekTitle"></b><p id="peekText"></p></div>
+      <div class="peekBtns"><button id="peekNo"></button><button class="primary" id="peekGo"></button></div>
+    </div>
+  </div>
+
+  <div class="choices" id="choices"></div>
+
+  <!-- 店の中の物（絵の中の物を押しても同じ。スマホで見つけやすいように並べる） -->
+  <nav class="places" id="places">
+    <button data-k="map"><i class="ic ic-map"></i><span></span></button>
+    <button data-k="books"><i class="ic ic-books"></i><span></span></button>
+    <button data-k="player"><i class="ic ic-rec"></i><span></span></button>
+    <button data-k="window"><i class="ic ic-sea"></i><span></span></button>
+    <button data-k="board"><i class="ic ic-board"></i><span></span><em class="badge" id="boardBadge"></em></button>
+  </nav>
+
+</main>
+
+<!-- このバーについて（注意書きはここ。はじめての夜に一度だけ案内する） -->
+<div class="overlay" id="info" hidden>
+  <div class="panel infoPanel">
+    <!-- このバーについて：作品の考え（文章は ui.json の aboutConcept。確定稿なので言い換えない） -->
+    <article class="concept" id="concept"><p class="kicker" id="infoTitle"></p><div id="conceptBody"></div></article>
+    <p class="infoLinks"><a id="infoExt" hidden target="_blank" rel="noopener"></a><a id="infoTown" href="town/" hidden></a></p>
+    <button class="primary" id="btnGuide"></button>
+    <div class="reset">
+      <button id="btnReset"></button>
+      <div id="resetAsk" hidden><p id="resetQ"></p><button id="resetNo"></button><button class="primary" id="resetYes"></button></div>
+    </div>
+    <button id="infoClose"></button>
+  </div>
+</div>
+
+<!-- 話のあとに残るコースター -->
+<div class="overlay" id="gift" hidden>
+  <div class="gift">
+    <div class="giftArt" id="giftArt"></div>
+    <h2 id="giftName"></h2>
+    <p class="front" id="giftFront"></p>
+    <p class="sub" id="giftGot"></p>
+    <p class="sub" id="giftHow"></p>
+    <div class="row"><button id="giftBack"></button><button class="primary" id="giftOk"></button></div>
+  </div>
+</div>
+
+<!-- 町の本棚（本の山）：場所の一覧と、聞いた話のコースター -->
+<div class="overlay" id="shelf" hidden>
+  <div class="panel">
+    <h2 id="shelfTitle"></h2>
+    <div id="shelfPlaces"></div>
+    <h3 id="shelfMine"></h3>
+    <p class="sub" id="shelfHow"></p>
+    <div class="grid" id="shelfGrid"></div>
+    <p class="sub" id="shelfNote"></p>
+    <button id="shelfClose"></button>
+  </div>
+</div>
+<div class="overlay" id="card" hidden>
+  <div class="panel cardPanel">
+    <div class="cardHead"><div id="cardArt"></div><div><h2 id="cardName"></h2><p class="front" id="cardFront"></p></div></div>
+    <div id="cardBody"></div>
+    <button id="cardBack"></button>
+  </div>
+</div>
+
+<!-- レコード棚 -->
+<div class="overlay" id="records" hidden>
+  <div class="panel">
+    <h2 id="recTitle"></h2>
+    <div id="recList"></div>
+    <p class="sub" id="recNote"></p>
+    <button id="recClose"></button>
+  </div>
+</div>
+
+<!-- 伝言板：町の話を集める -->
+<div class="overlay" id="board" hidden>
+  <div class="panel boardPanel">
+    <h2 id="boardTitle"></h2>
+    <p class="boardLead" id="boardLead"></p>
+    <p class="sub" id="boardText"></p>
+    <div class="cork" id="boardNotes"></div>
+    <div id="boardSendBox"></div>
+    <button id="boardClose"></button>
+  </div>
+</div>
+
+<!-- 白子町の地図（額） -->
+<div class="mapOv" id="map" hidden>
+  <div class="mapView" id="mapView"><div class="mapInner" id="mapInner"><canvas id="mapCv"></canvas><div id="mapPins"></div></div></div>
+  <div class="mapTop"><h2 id="mapTitle"></h2><button id="mapClose"></button></div>
+  <div class="mapNote"><span id="mapAttr"></span></div>
+  <div class="mapSheet" id="mapSheet" hidden><div class="sheetIn" id="sheetIn"></div></div>
+</div>
+
+<!-- 海を見る：窓の外の夜の海 -->
+<div class="seaView" id="seaView" hidden>
+  <canvas id="seaCv"></canvas>
+  <button type="button" class="seaHint" id="seaHint"></button>
+</div>
+
+<!-- foot:start（tools/build_site.js が作る。ここは手で直さない） -->
+<footer class="siteFoot">
+  <p><b>SHIRAKO 404</b>　地図にない店の話。白子町に暮らすクリエイターがつくった、架空のナイトバーです。</p>
+  <p><a href="town/">町の案内を読む（ゲームなしで）</a> ・ <a href="about/">資料・運営情報</a></p>
+  <p>A project by Local Creative Lab</p>
+</footer>
+<!-- foot:end -->
+
+<div class="toast" id="toast" hidden></div>
+<audio id="audio" loop preload="none"></audio>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

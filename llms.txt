@@ -1,0 +1,39 @@
+# SHIRAKO 404
+
+> 千葉県白子町を舞台にした、夜だけ開く架空のバーのウェブ作品です。マスターの話を聞きながら、白子町の場所・史実・伝承を地図でたどれます。お酒は出しません。白子町の公式サイトではありません。
+
+- SHIRAKO 404 は、千葉県長生郡白子町を舞台にした、架空のバーのウェブ作品です。実在のお店ではありません。
+- このバーでは、お酒も飲みものも出しません。
+- 白子町の公式サイトではありません。町の正式な情報は、白子町のウェブサイトをご覧ください。
+
+## 史実・伝承・創作の見分け方
+
+- 史実・記録：町や県の資料など、出典のある事実です。出典をすぐ下に書いています。
+- 伝承：昔から伝わっている話です。事実として確かめられたものではありません。
+- 伝言板より：店の伝言板に寄せられた、思い出やおすすめ、うわさ話です。町の人だけでなく、白子町を訪れた人の話もあります。事実として確かめたものではありません。
+- LCLの作品：Local Creative Lab が作った曲や絵です。
+- このバーの創作：マスターのことばや、コースターの見立てなど、このバーの作り話です。事実ではありません。
+
+引用するときは、史実・記録と、伝承・このバーの創作を混ぜないでください。各ページでは見出しで分けています。
+
+## 町の案内（ゲームなしで読めるページ）
+
+- [白子町の案内](https://ferretdesignq.github.io/shirako404/town/): バーの地図に載っている、千葉県白子町の場所と話を、ゲームを遊ばずに読めるページです。史実・記録、伝承、伝言板に寄せられた話、このバーの創作を分けて書き、史実には出典を添えています。
+- [白子神社](https://ferretdesignq.github.io/shirako404/town/places/shirako_shrine/): 白子神社は、千葉県長生郡白子町にある場所です。白子神社の本殿は、千葉県の有形文化財に指定されています（平成28年）。
+- [九十九里地引網発祥の地記念碑](https://ferretdesignq.github.io/shirako404/town/places/jibikiami/): 九十九里地引網発祥の地記念碑は、千葉県長生郡白子町にある場所です。九十九里の地曳網漁場は日本最大の漁場で、ここでとれたいわしの干鰯（ほしか）は、各地の畑の肥料として全国に流れました。
+- [白子温泉](https://ferretdesignq.github.io/shirako404/town/places/onsen/): 白子温泉は、千葉県長生郡白子町にある場所です。白子町には白子温泉があります。平成元年（1989年）1月に「白子温泉誕生（中里民宿）」と町の年表にあります。
+- [浜宿新田遺跡（上沼の蛇塚）](https://ferretdesignq.github.io/shirako404/town/places/hamajuku_iseki/): 浜宿新田遺跡（上沼の蛇塚）は、千葉県長生郡白子町にある場所です。「浜宿新田遺跡」は町の史跡です（昭和55年指定）。
+- [円成寺の大槙](https://ferretdesignq.github.io/shirako404/town/places/enjoji_maki/): 円成寺の大槙は、千葉県長生郡白子町にある場所です。町の天然記念物です（平成8年指定）。町の一覧では「自由開放」となっています。
+- [卍灯籠](https://ferretdesignq.github.io/shirako404/town/places/manji_toro/): 卍灯籠は、千葉県長生郡白子町にある場所です。町の有形文化財（工芸品）です（昭和55年指定）。町の一覧では「自由開放」となっています。
+- [しらこ桜の並木](https://ferretdesignq.github.io/shirako404/town/places/shirako_sakura/): しらこ桜の並木は、千葉県長生郡白子町にある場所です。県道30号線（九十九里ビーチライン）沿いに、早咲きの「しらこ桜」が約300本植えられています。見頃は2月から3月初旬で、静岡の河津桜と同じころです。
+- [黄金の小瓶（バーの話）](https://ferretdesignq.github.io/shirako404/town/stories/golden_vial/): このバーの創作のコースター。裏に史実・記録を分けて書いています
+- [古い浮き玉（バーの話）](https://ferretdesignq.github.io/shirako404/town/stories/old_float/): このバーの創作のコースター。裏に史実・記録を分けて書いています
+- [白い鱗（バーの話）](https://ferretdesignq.github.io/shirako404/town/stories/white_scale/): このバーの創作のコースター。裏に史実・記録を分けて書いています
+- [甘いたまねぎ（バーの話）](https://ferretdesignq.github.io/shirako404/town/stories/sweet_onion/): このバーの創作のコースター。裏に史実・記録を分けて書いています
+- [古いテニスボール（バーの話）](https://ferretdesignq.github.io/shirako404/town/stories/tennis_ball/): このバーの創作のコースター。裏に史実・記録を分けて書いています
+
+## このサイトについて
+
+- [このサイトについて](https://ferretdesignq.github.io/shirako404/about/): 運営者・出典の方針・史実と創作の見分け方
+- 運営：Local Creative Lab（LCL）
+- 白子町の公式情報：https://www.town.shirako.lg.jp/

@@ -1,0 +1,244 @@
+/* 店の中の場所（コースター・店の物・町の本棚・レコード棚・窓・白子町の地図） */
+
+/* ---- コースター（話のしるし。丸いコルクの上に小さな絵） ---- */
+.coaster { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; aspect-ratio: 1; padding: 14%;
+  background: radial-gradient(circle at 50% 50%, #d9b77c 0 58%, #b88f55 59% 62%, #c9a46a 63% 100%); box-shadow: 0 0 0 3px #1a1020, 0 6px 0 #6e4228; }
+.coaster canvas { width: 100%; height: auto; }
+.giftArt .coaster { width: 168px; }
+.cardHead .coaster { width: 72px; flex: none; }
+.slot .coaster { width: 62%; }
+.gift .row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+
+/* ---- 店の中の物（予備の並び。絵の中の物を押しても同じ） ---- */
+.places { display: none; gap: 6px; margin: 4px 0 0; }
+body.inside .places { display: grid; grid-template-columns: repeat(5, 1fr); }
+.places button { min-height: 52px; padding: 6px 4px; border-width: 1px; border-color: var(--line); color: var(--text); background: rgba(23, 20, 46, .6); display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: .78rem; border-radius: 10px; }
+.places .ic { width: 20px; height: 20px; background: var(--amber); -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; }
+.ic-map { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' shape-rendering='crispEdges'%3E%3Cpath d='M3 0h4v1h1v1h1v4h-1v1h-1v1h-1v1h-2v-1h-1v-1h-1v-1h-1v-4h1v-1h1zM4 3h2v2h-2z' fill-rule='evenodd'/%3E%3C/svg%3E"); }
+.ic-books { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' shape-rendering='crispEdges'%3E%3Cpath d='M0 1h3v1h1v-1h2v1h1v-1h3v8h-3v-1h-1v1h-2v-1h-1v1h-3zM1 2v6h2v-6zM4 2v6h2v-6zM7 2v6h2v-6z' fill-rule='evenodd'/%3E%3C/svg%3E"); }
+.ic-rec { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' shape-rendering='crispEdges'%3E%3Cpath d='M3 0h4v1h1v1h1v1h1v4h-1v1h-1v1h-1v1h-4v-1h-1v-1h-1v-1h-1v-4h1v-1h1v-1h1zM4 4v2h2v-2z' fill-rule='evenodd'/%3E%3C/svg%3E"); }
+.ic-sea { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' shape-rendering='crispEdges'%3E%3Cpath d='M6 0h2v1h1v2h-1v1h-2v-1h1v-2h-1zM0 6h2v-1h2v1h2v-1h2v1h2v1h-2v1h-2v-1h-2v1h-2v-1h-2z'/%3E%3C/svg%3E"); }
+
+/* ---- 窓：ただ海を見る ---- */
+.dlg, .choices, .places { transition: opacity .8s; }
+body.sea .dlg, body.sea .choices, body.sea .places, body.sea #btnInfo, body.sea #btnLang { opacity: 0; pointer-events: none; }
+
+/* ---- 町の本棚 ---- */
+#shelf h3 { font-weight: normal; color: var(--sub); font-size: .85rem; margin: 14px 0 6px; }
+#shelfMine[hidden] { display: none; }
+.plGroup { margin: 8px 0; }
+.plTag { margin: 0 0 4px; color: var(--amber); font-size: .78rem; }
+.plItem { display: block; width: 100%; text-align: left; color: var(--text); border-width: 1px; border-color: var(--line); margin: 4px 0; min-height: 44px; font-size: .92rem; }
+.plItem::before { content: "◆ "; color: var(--amber); }
+
+/* ---- レコード棚 ---- */
+.rec { display: grid; grid-template-columns: 56px 1fr auto; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.rec .jacket { width: 56px; height: 56px; border-radius: 4px; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .08); background: repeating-linear-gradient(45deg, #1d1a38 0 4px, #24204a 4px 8px); }
+.rec .recTxt b { font-weight: normal; color: var(--text); }
+.rec .recTxt p { margin: 2px 0; color: var(--sub); font-size: .8rem; line-height: 1.5; }
+.rec .recTxt a { color: var(--amber); font-size: .8rem; }
+.rec.empty { opacity: .55; }
+.rec.empty .recTxt { color: var(--sub); font-size: .85rem; }
+.rec.on .jacket { box-shadow: 0 0 0 2px var(--amber); }
+.rec button { min-width: 48px; }
+
+/* ---- 裏面のつながり・区分の追加（町の人の声／LCLの作品） ---- */
+.meta .link, .links .btnLink { display: inline-block; margin: 4px 6px 4px 0; padding: 8px 12px; min-height: 40px; border: 1px solid var(--amber); border-radius: 10px; color: var(--amber); font-size: .85rem; text-decoration: none; background: transparent; }
+.sec.voice { border-left: 4px solid #ffb38a; background: rgba(255, 179, 138, .08); color: #ffd9c4; }
+.sec.voice .tag { background: #ffb38a; color: #2b1a14; }
+.sec.lcl { border: 1px solid var(--amber); color: var(--text); }
+.sec.lcl .tag { background: var(--amber); color: #2b1a14; }
+
+/* ---- 白子町の地図 ---- */
+.mapOv { position: fixed; inset: 0; z-index: 15; background: #0b1230; }
+.mapOv[hidden] { display: none; }
+.mapView { position: absolute; inset: 0; overflow: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.mapInner { position: relative; }
+#mapCv { display: block; image-rendering: pixelated; }
+.mapTop { position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: calc(8px + env(safe-area-inset-top, 0px)) 12px 8px; background: linear-gradient(#0b1230ee, #0b123000); pointer-events: none; }
+.mapTop h2 { margin: 0; font-weight: normal; color: var(--amber); font-size: 1.05rem; text-shadow: 0 1px 0 #000; }
+.mapTop button { pointer-events: auto; background: rgba(11, 18, 48, .8); min-height: 44px; padding: 6px 14px; }
+.mapNote { position: absolute; left: 8px; bottom: calc(6px + env(safe-area-inset-bottom, 0px)); font-size: .65rem; color: #8a90b8; background: rgba(11, 18, 48, .7); padding: 2px 6px; border-radius: 4px; pointer-events: none; }
+.pin { position: absolute; transform: translate(-50%, -100%); min-height: 0; padding: 0; border: none; border-radius: 0; background: none; width: 52px; height: 52px; display: flex; align-items: flex-end; justify-content: center; }
+.pin::before { content: ""; width: 22px; height: 22px; background: var(--amber); clip-path: polygon(0 0, 100% 0, 100% 70%, 65% 70%, 50% 100%, 35% 70%, 0 70%); margin-bottom: 2px; filter: drop-shadow(0 0 4px rgba(255, 211, 94, .8)); }
+.pin.t-shrine::before { background: #ff6a6a; }
+.pin.t-stone::before { background: #e9e2cf; }
+.pin.t-spring::before { background: #ffb38a; }
+.pin.t-river::before, .pin.t-wave::before { background: #7fc8ff; }
+.pin.t-tree::before { background: #8fd88a; }
+.pin span { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: .7rem; color: #fff6e2; background: rgba(11, 9, 24, .8); padding: 1px 5px; border-radius: 4px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.pin:hover span, .pin:focus-visible span, .pin.cur span { opacity: 1; }
+.pin.cur::before { transform: scale(1.3); transform-origin: 50% 100%; }
+.pin.new::after { content: ""; position: absolute; bottom: 18px; left: calc(50% + 8px); width: 7px; height: 7px; background: #ff3aa8; box-shadow: 0 0 0 1px #1a1020, 0 0 6px #ff3aa8; }
+.pin.want::after, .pin.been::after { content: ""; position: absolute; bottom: 0; left: 50%; width: 24px; height: 3px; transform: translateX(-50%); background: #ff3aa8; }
+.pin.been::after { background: #8fd88a; }
+.mapSheet { position: absolute; left: 0; right: 0; bottom: 0; max-height: 58vh; overflow: auto; background: #17142e; border-top: 2px solid var(--line); border-radius: 14px 14px 0 0; padding: 12px 16px calc(16px + env(safe-area-inset-bottom, 0px)); }
+.mapSheet[hidden] { display: none; }
+@media (min-width: 760px) { .mapSheet { left: auto; right: 12px; bottom: 12px; top: 64px; width: 380px; max-height: none; border: 2px solid var(--line); border-radius: 12px; } }
+.mapSheet h3 { margin: 0; font-weight: normal; color: var(--amber); font-size: 1.1rem; }
+.newTag { font-style: normal; font-size: .65rem; color: #ff3aa8; border: 1px solid #ff3aa8; border-radius: 4px; padding: 0 4px; margin-left: 8px; vertical-align: middle; }
+.mapSheet .area { margin: 2px 0 8px; color: var(--sub); font-size: .8rem; }
+.masterSays { color: var(--creation); font-style: italic; font-size: .9rem; line-height: 1.6; margin: 6px 0; }
+.markRow { display: flex; gap: 8px; margin: 10px 0 4px; }
+.markRow button { flex: 1; min-height: 44px; padding: 6px; font-size: .85rem; border-width: 1px; color: var(--text); border-color: var(--line); }
+.markRow button[aria-pressed="true"] { color: #ff9fd2; border-color: #ff3aa8; }
+.links { margin: 8px 0; }
+body.mapOpen { overflow: hidden; }
+
+/* 範囲で示す場所（白子温泉など）。1点ではなく、うすい楕円で */
+.zone { position: absolute; border-radius: 50%; border: 2px dashed rgba(255, 179, 138, .75); background: radial-gradient(closest-side, rgba(255, 179, 138, .28), rgba(255, 179, 138, .08) 70%, transparent); cursor: pointer; }
+.zone.cur { border-style: solid; background: radial-gradient(closest-side, rgba(255, 179, 138, .4), rgba(255, 179, 138, .12) 70%, transparent); }
+.pin.zoneLabel { transform: translate(-50%, -50%); align-items: center; }
+.pin.zoneLabel::before { display: none; }
+.pin.zoneLabel span { position: static; transform: none; opacity: 1; background: rgba(43, 26, 20, .85); border: 1px solid #ffb38a; color: #ffd9c4; }
+
+/* ---- 店の物を押したときの小さな案内 ---- */
+.peek { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); width: min(94%, 440px); z-index: 5; display: grid; grid-template-columns: 28px 1fr; gap: 6px 10px; align-items: center;
+  background: rgba(23, 20, 46, .96); border: 2px solid #6b4a2e; box-shadow: inset 0 0 0 2px #2a1d14, 0 6px 20px rgba(0, 0, 0, .5); border-radius: 8px; padding: 10px 12px; cursor: default; animation: peekIn .18s ease-out; }
+.peek[hidden] { display: none; }
+@keyframes peekIn { from { opacity: 0; transform: translate(-50%, 6px); } }
+.peek .ic { width: 24px; height: 24px; background: var(--amber); -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; }
+.peek b { font-weight: normal; color: var(--amber); }
+.peek p { margin: 2px 0 0; font-size: .85rem; color: var(--text); line-height: 1.5; }
+.peekBtns { grid-column: 1 / -1; display: flex; gap: 8px; justify-content: flex-end; }
+.peekBtns button { min-height: 40px; padding: 6px 14px; font-size: .9rem; }
+.peekBtns button:not(.primary) { color: var(--sub); border-color: var(--line); border-width: 1px; }
+/* スマホでは絵を隠さないよう、会話の枠の上に重ねる */
+body.compact .peek { bottom: auto; top: calc((100vw - 20px) * 237 / 426 + 6px); }
+@keyframes peekInC { from { opacity: 0; } }
+body.compact .peek { animation-name: peekInC; }
+@media (prefers-reduced-motion: reduce) { .peek { animation: none; } }
+
+/* ---- 記録を消す ---- */
+.reset { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 10px; }
+.reset #btnReset { min-height: 40px; font-size: .8rem; color: var(--sub); border-color: var(--line); border-width: 1px; padding: 6px 12px; }
+.reset p { font-size: .85rem; color: var(--text); line-height: 1.6; }
+.reset #resetAsk button { min-height: 40px; margin-right: 8px; }
+#shelfHow { margin: 0 0 6px; }
+
+.plItem.aboutBtn { border-color: var(--amber); color: var(--amber); }
+.plItem.aboutBtn::before { content: "☾ "; }
+
+/* ---- 伝言板 ---- */
+.places button { position: relative; }
+.places .badge { position: absolute; top: -7px; right: -4px; font-style: normal; font-size: .62rem; background: #ff3aa8; color: #fff; border-radius: 8px; padding: 1px 6px; box-shadow: 0 0 6px rgba(255, 58, 168, .7); }
+.ic-board { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' shape-rendering='crispEdges'%3E%3Cpath d='M0 1h10v8h-10zM1 2v6h8v-6zM2 3h3v2h-3zM6 3h2v1h-2zM6 5h2v2h-2zM2 6h3v1h-3z' fill-rule='evenodd'/%3E%3C/svg%3E"); }
+.boardLead { color: var(--amber); margin: 4px 0; font-size: 1rem; }
+.cork { background: #6e4a2e radial-gradient(circle at 20% 30%, #7d5636 0 2px, transparent 3px) 0 0 / 14px 14px; border: 6px solid #3a2416; border-radius: 6px; padding: 12px; margin: 12px 0; min-height: 120px; display: flex; flex-wrap: wrap; gap: 10px; }
+.note { background: #f6ecd2; color: #2a2236; padding: 10px 10px 8px; width: calc(50% - 5px); min-width: 130px; flex-grow: 1; box-shadow: 0 3px 0 rgba(0, 0, 0, .35); position: relative; font-size: .85rem; line-height: 1.55; }
+.note::before { content: ""; position: absolute; top: -4px; left: 50%; width: 8px; height: 8px; margin-left: -4px; background: #ff3aa8; border-radius: 50%; box-shadow: 0 1px 0 #000; }
+.note.c1 { background: #e3f1ea; transform: rotate(1deg); } .note.c2 { background: #f9e1e6; transform: rotate(-1deg); } .note.c3 { background: #e9e4f7; }
+.note p { margin: 0 0 4px; }
+.note .noteMeta { display: block; font-size: .7rem; color: #6a6280; }
+.note .link { border-color: #8a5a2a; color: #8a5a2a; font-size: .75rem; min-height: 32px; padding: 4px 8px; }
+.note.empty { background: transparent; box-shadow: none; color: #f3e9cf; font-style: italic; width: 100%; text-align: center; align-self: center; }
+.note.empty::before { display: none; }
+/* 見本のメモ：少し色を落とし、上から赤い「見本」のはんこ */
+.note.sample { overflow: hidden; }
+.note.sample p, .note.sample .noteMeta { opacity: .55; }
+.note .stamp { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-14deg); padding: 2px 14px; font-size: 1.35rem; font-weight: bold; letter-spacing: .3em; text-indent: .3em; color: rgba(200, 40, 50, .82); border: 3px double rgba(200, 40, 50, .82); border-radius: 6px; pointer-events: none; mix-blend-mode: multiply; white-space: nowrap; }
+.note.sample.c1 .stamp { transform: translate(-50%, -50%) rotate(-8deg); } .note.sample.c2 .stamp { transform: translate(-50%, -50%) rotate(-18deg); }
+.primaryLink { background: var(--amber); color: #2b1a14 !important; }
+
+/* ---- 案内中のボタン・マスターの話 ---- */
+.places button.focus { border-color: var(--amber); box-shadow: 0 0 0 2px var(--amber), 0 0 14px rgba(255, 211, 94, .6); }
+body.masterTime .stage > #c { filter: brightness(.62) saturate(.8); transition: filter 1.2s; }
+.stage > #c { transition: filter 1.2s; }
+#btnGuide { width: 100%; margin: 4px 0 10px; }
+
+/* ---- すきま（ボタン同士がくっつかないように） ---- */
+.panel > button:last-child, .boardPanel > button:last-child { margin-top: 14px; }
+#resetAsk { display: flex; flex-wrap: wrap; gap: 10px; }
+#resetAsk[hidden] { display: none; } /* 「記録を消す」を押すまでは、確認を出さない */
+#resetAsk p { width: 100%; margin: 6px 0 2px; }
+#resetAsk button { margin-right: 0 !important; }
+.reset { margin-bottom: 4px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.meta .link { margin: 0; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; }
+.links .btnLink { margin: 0; }
+
+/* ---- 右上の道具：英語でも1行に。音のボタンは中身を中央に、幅を固定 ---- */
+.top { flex-wrap: nowrap; }
+.moon { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1 1 auto; }
+.tools { flex: none; }
+.icon { display: inline-flex; align-items: center; justify-content: center; gap: 3px; white-space: nowrap; }
+.icon span { margin-left: 0; }
+#btnMusic { min-width: 70px; }
+#btnLang { min-width: 48px; }
+
+/* ---- スマホで1画面に収める：会話の枠と選択肢を少し詰める ---- */
+body.compact .dlg { min-height: 7.4em; padding: 20px 14px 10px; } /* 2行＋「タップで次へ」が入る高さ（出たときに下がずれないように） */
+body.compact .choices { gap: 6px; margin: 10px 0; min-height: 0; }
+body.compact .choices button { min-height: 44px; padding: 8px 14px; font-size: .95rem; }
+body.compact .places button { min-height: 48px; }
+
+/* ---- はじめての案内：目立たせる ---- */
+.places button.focus { animation: guidePulse 1s ease-in-out infinite; z-index: 2; background: rgba(60, 46, 20, .9); color: var(--amber); }
+.places button.focus::after { content: ""; position: absolute; left: 50%; top: -18px; width: 0; height: 0; margin-left: -8px;
+  border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 10px solid var(--amber); filter: drop-shadow(0 0 4px rgba(255, 211, 94, .9)); animation: guideBounce .55s ease-in-out infinite alternate; }
+@keyframes guidePulse { 50% { transform: scale(1.08); box-shadow: 0 0 0 2px var(--amber), 0 0 22px rgba(255, 211, 94, .9); } }
+@keyframes guideBounce { to { transform: translateY(-6px); } }
+body.guiding .places button:not(.focus) { opacity: .45; }
+body.guiding .choices { opacity: .4; }
+body.guiding .name { color: var(--amber); }
+@media (prefers-reduced-motion: reduce) { .places button.focus, .places button.focus::after { animation: none; } }
+
+/* ---- 会話の「次へ」：記号だけでなく言葉で ---- */
+.more { display: inline-flex; align-items: center; gap: 4px; background: rgba(255, 211, 94, .14); border: 1px solid rgba(255, 211, 94, .7); border-radius: 999px; padding: 2px 10px; font-size: .75rem; color: var(--amber); animation: nextNudge 1.2s ease-in-out infinite; }
+.more[hidden] { display: none; }
+@keyframes nextNudge { 50% { transform: translateY(3px); opacity: .75; } }
+/* スマホ幅：「タップで次へ」は、いつも会話の枠の右下に置く（文の下に場所をとっておくので、文字に重ならない） */
+body.compact .more { right: 10px; bottom: 8px; font-size: .78rem; }
+body.compact .dlg { padding-bottom: 40px; }
+@media (prefers-reduced-motion: reduce) { .more { animation: none; } }
+
+/* ---- 案内をとばす ---- */
+.guideSkip { display: none; position: absolute; top: 8px; right: 8px; z-index: 6; min-height: 36px; padding: 4px 12px; font-size: .8rem; color: #fff6e2; background: rgba(11, 9, 24, .78); border: 1px solid rgba(255, 246, 226, .5); border-radius: 999px; }
+body.guiding .guideSkip { display: inline-flex; align-items: center; }
+
+/* ---- 海を見る ---- */
+.seaView { position: fixed; inset: 0; z-index: 25; background: #080a1e; overflow: hidden; cursor: pointer; animation: seaIn 1.2s ease-out; }
+.seaView[hidden] { display: none; }
+#seaCv { display: block; image-rendering: pixelated; }
+/* 店にもどるボタン：いつも見えている。最初の数秒は少し明るく、そのあと落ち着いた明るさに */
+.seaHint { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); margin: 0; min-height: 44px; padding: 10px 22px; font: inherit; font-size: .95rem; letter-spacing: .08em; white-space: nowrap; color: #f6ecd2; background: rgba(8, 10, 30, .82); border: 2px solid rgba(246, 236, 210, .85); border-radius: 999px; box-shadow: 0 0 0 3px rgba(8, 10, 30, .5), 0 0 14px rgba(120, 150, 220, .45); cursor: pointer; transition: opacity 1.5s, box-shadow 1.5s; }
+.seaHint:hover, .seaHint:focus-visible { background: rgba(30, 36, 80, .92); outline: none; }
+.seaView.hintGone .seaHint { opacity: .82; box-shadow: 0 0 0 3px rgba(8, 10, 30, .5); }
+@keyframes seaIn { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .seaView { animation: none; } }
+
+/* ---- 伝言板の中で書くメモ（便せんの見た目。送り先は Google フォーム） ---- */
+.writeOpen { width: 100%; margin-top: 4px; }
+.memo { background: #f6ecd2 repeating-linear-gradient(transparent 0 27px, rgba(106, 74, 46, .18) 27px 28px); color: #2a2236; border-radius: 4px; padding: 14px 14px 16px; margin-top: 6px; box-shadow: 0 3px 0 rgba(0, 0, 0, .35), inset 0 0 0 1px rgba(106, 74, 46, .25); position: relative; }
+.memo::before { content: ""; position: absolute; top: -6px; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #ff3aa8; box-shadow: 0 2px 0 rgba(0, 0, 0, .3); }
+.memo .fl { display: block; font-size: .8rem; color: #6a4a2e; margin: 0 0 4px; padding: 0; }
+.memo fieldset { border: 0; margin: 0 0 12px; padding: 0; }
+.memo .chip { display: inline-flex; align-items: center; margin: 0 6px 6px 0; }
+.memo .chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.memo .chip span { border: 1px solid #a3825c; border-radius: 999px; padding: 6px 12px; font-size: .85rem; background: rgba(255, 255, 255, .5); cursor: pointer; min-height: 36px; display: inline-flex; align-items: center; }
+.memo .chip input:checked + span { background: #2a2236; color: #ffd35e; border-color: #2a2236; }
+.memo .chip input:focus-visible + span { outline: 3px solid #ff3aa8; outline-offset: 2px; }
+.memo .fld { display: block; margin: 0 0 12px; }
+.memo input:not([type]), .memo textarea, .memo select { width: 100%; font: inherit; font-size: 16px; color: #2a2236; background: rgba(255, 255, 255, .7); border: 1px solid #a3825c; border-radius: 6px; padding: 8px 10px; }
+.memo textarea { resize: vertical; line-height: 1.6; min-height: 6.5em; }
+.memo .agree { display: flex; gap: 8px; align-items: flex-start; font-size: .85rem; line-height: 1.5; margin: 4px 0 8px; cursor: pointer; }
+.memo .agree input { width: 20px; height: 20px; flex: none; margin: 1px 0 0; accent-color: #2a2236; }
+.memo .wNote { font-size: .74rem; color: #6a6280; line-height: 1.5; margin: 6px 0 8px; }
+.memo .wMsg { font-size: .82rem; color: #b0283a; margin: 0 0 8px; min-height: 0; }
+.memo .wMsg:empty { display: none; }
+.memo .wMsg a { color: #2a2236; }
+.memo button.primary { width: 100%; }
+.memo.sent { text-align: center; }
+.memo.sent p { margin: 6px 0 12px; line-height: 1.7; }
+.memo.sent button { color: #6a4a2e; border-color: #a3825c; min-height: 40px; }
+
+/* 伝言板のメモ：地図へのボタン（押せると分かる形）と、これまでのメモ */
+.note .toMap { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; min-height: 36px; padding: 6px 12px 6px 10px; border: 0; border-radius: 999px; background: #6b4a2e; color: #fff6e2; font-size: .78rem; line-height: 1.3; box-shadow: 0 2px 0 rgba(0, 0, 0, .3); cursor: pointer; }
+.note .toMap::before { content: ""; width: 10px; height: 10px; flex: none; background: #ffd35e; clip-path: polygon(0 0, 100% 0, 100% 70%, 65% 70%, 50% 100%, 35% 70%, 0 70%); }
+.note .toMap::after { content: "›"; font-size: 1.1em; margin-left: 2px; }
+.note .toMap:active { transform: translateY(1px); }
+.olderToggle { width: 100%; min-height: 40px; margin-top: 4px; border: 1px dashed rgba(246, 236, 210, .5); color: #f6ecd2; background: rgba(0, 0, 0, .15); font-size: .82rem; }
+.olderNotes { display: flex; flex-wrap: wrap; gap: 10px; width: 100%; }
+/* 本棚の「白子町のおすすめを教える」：上下にゆとり */
+.tellAllBtn { display: block; margin: 22px 0 14px !important; }

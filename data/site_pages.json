@@ -1,0 +1,19 @@
+{
+ "_note": "tools/build_site.js が作る。ゲームの地図・コースターから情報ページへリンクするための一覧",
+ "places": [
+  "shirako_shrine",
+  "jibikiami",
+  "onsen",
+  "hamajuku_iseki",
+  "enjoji_maki",
+  "manji_toro",
+  "shirako_sakura"
+ ],
+ "stories": [
+  "golden_vial",
+  "old_float",
+  "white_scale",
+  "sweet_onion",
+  "tennis_ball"
+ ]
+}

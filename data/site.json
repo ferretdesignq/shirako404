@@ -1,0 +1,171 @@
+{
+  "_note": "サイト全体の情報。情報ページ（town/・about/）・検索エンジン向けの情報・llms.txt は、node tools/build_site.js でここと places.json・items.json から作る。baseUrl は公開URLが決まったら入れる（空なら canonical・sitemap・OGPのURLを出さない）。 prelaunch=true のあいだは、すべてのページに「検索に出さない（noindex）」を付ける。公開日（12/16）に false にして作り直す。",
+  "baseUrl": "https://ferretdesignq.github.io/shirako404",
+  "name": {
+    "ja": "SHIRAKO 404",
+    "en": "SHIRAKO 404"
+  },
+  "tagline": {
+    "ja": "白子町の海辺にある、夜だけの架空のバー",
+    "en": "A fictional night-only bar by the sea in Shirako, Chiba"
+  },
+  "description": {
+    "ja": "千葉県白子町を舞台にした、夜だけ開く架空のバーのウェブ作品です。マスターの話を聞きながら、白子町の場所・史実・伝承を地図でたどれます。お酒は出しません。白子町の公式サイトではありません。",
+    "en": "A web piece set in Shirako, Chiba: a fictional bar that opens only at night. Listen to the master and follow the places, records and legends of Shirako on a map. No drinks are served. This is not an official site of Shirako Town."
+  },
+  "operator": {
+    "name": "Local Creative Lab",
+    "short": "LCL",
+    "role": {
+      "ja": "企画・制作・音楽",
+      "en": "Planning, making and music"
+    }
+  },
+  "townTitle": {
+    "ja": "白子町の案内",
+    "en": "A guide to Shirako"
+  },
+  "townLead": {
+    "ja": "バーの地図に載っている、千葉県白子町の場所と話を、ゲームを遊ばずに読めるページです。史実・記録、伝承、伝言板に寄せられた話、このバーの創作を分けて書き、史実には出典を添えています。",
+    "en": "The places and stories on the bar's map of Shirako, Chiba, readable without playing. Records, legends, notes from the board and our own tales are kept apart, and records come with sources."
+  },
+  "aboutTitle": {
+    "ja": "このサイトについて",
+    "en": "About this site"
+  },
+  "about": [
+    {
+      "ja": "SHIRAKO 404 は、千葉県長生郡白子町を舞台にした、架空のバーのウェブ作品です。実在のお店ではありません。",
+      "en": "SHIRAKO 404 is a web piece about a fictional bar set in Shirako, Chosei District, Chiba. It is not a real shop."
+    },
+    {
+      "ja": "このバーでは、お酒も飲みものも出しません。",
+      "en": "No alcohol or drinks are served."
+    },
+    {
+      "ja": "白子町の公式サイトではありません。町の正式な情報は、白子町のウェブサイトをご覧ください。",
+      "en": "This is not an official site of Shirako Town. For official information, please see the town's website."
+    }
+  ],
+  "officialTown": {
+    "title": {
+      "ja": "白子町のウェブサイト",
+      "en": "Shirako Town official website"
+    },
+    "url": "https://www.town.shirako.lg.jp/"
+  },
+  "kindsTitle": {
+    "ja": "史実・伝承・創作の見分け方",
+    "en": "Records, legends and our own tales"
+  },
+  "kinds": [
+    {
+      "kind": "fact",
+      "ja": "史実・記録：町や県の資料など、出典のある事実です。出典をすぐ下に書いています。",
+      "en": "Record: facts with a source, such as town or prefecture documents. The source is given right below."
+    },
+    {
+      "kind": "legend",
+      "ja": "伝承：昔から伝わっている話です。事実として確かめられたものではありません。",
+      "en": "Legend: stories handed down over time. They are not verified facts."
+    },
+    {
+      "kind": "voice",
+      "ja": "伝言板より：店の伝言板に寄せられた、思い出やおすすめ、うわさ話です。町の人だけでなく、白子町を訪れた人の話もあります。事実として確かめたものではありません。",
+      "en": "From the board: memories, tips and rumors left on the bar’s message board, by locals and visitors alike. Not verified facts."
+    },
+    {
+      "kind": "lcl",
+      "ja": "LCLの作品：Local Creative Lab が作った曲や絵です。",
+      "en": "Work by LCL: songs and pictures made by Local Creative Lab."
+    },
+    {
+      "kind": "creation",
+      "ja": "このバーの創作：マスターのことばや、コースターの見立てなど、このバーの作り話です。事実ではありません。",
+      "en": "Our own tale: the master's words, the coasters and other inventions of this bar. Not facts."
+    }
+  ],
+  "sourcePolicyTitle": {
+    "ja": "出典と確認について",
+    "en": "Sources and checking"
+  },
+  "sourcePolicy": [
+    {
+      "ja": "史実・記録は、白子町・千葉県などの公開資料で確かめたものだけを、このページに載せています。確認中のものは載せていません。",
+      "en": "Only records checked against public sources (Shirako Town, Chiba Prefecture, etc.) appear on these pages. Items still being checked are not shown."
+    },
+    {
+      "ja": "まちがいに気づいたら、バーの伝言板からお知らせください。",
+      "en": "If you find a mistake, please tell us through the bar's message board."
+    }
+  ],
+  "playLabel": {
+    "ja": "バーに入る（ゲーム）",
+    "en": "Enter the bar (game)"
+  },
+  "listenHere": {
+    "ja": "バーでこの場所の話を聞く",
+    "en": "Hear about this place in the bar"
+  },
+  "readTown": {
+    "ja": "町の案内を読む（ゲームなしで）",
+    "en": "Read the town guide (no game)"
+  },
+  "summaryAuto": {
+    "ja": "{name}は、千葉県長生郡白子町にある場所です。{first}",
+    "en": "{name} is a place in Shirako, Chiba. {first}"
+  },
+  "storiesTitle": {
+    "ja": "バーの話（コースター）",
+    "en": "Stories of the bar (coasters)"
+  },
+  "storyLead": {
+    "ja": "バーで聞ける話のひとつです。コースターの絵と見立てはこのバーの創作で、裏に史実・記録を分けて書いています。",
+    "en": "One of the stories you can hear in the bar. The coaster and its image are our invention; records are kept apart on the back."
+  },
+  "masterLabel": {
+    "ja": "マスターのひとこと（このバーの創作）",
+    "en": "The master says (our own tale)"
+  },
+  "frontLabel": {
+    "ja": "コースターの表（このバーの創作）",
+    "en": "Front of the coaster (our own tale)"
+  },
+  "relatedPlace": {
+    "ja": "この話の場所",
+    "en": "Place of this story"
+  },
+  "relatedStory": {
+    "ja": "この場所の話",
+    "en": "Story of this place"
+  },
+  "officialLink": {
+    "ja": "くわしくは公式の案内で",
+    "en": "Official information"
+  },
+  "mapLink": {
+    "ja": "地図アプリで開く",
+    "en": "Open in maps"
+  },
+  "updated": {
+    "ja": "更新日",
+    "en": "Updated"
+  },
+  "madeBy": {
+    "ja": "運営：",
+    "en": "Run by "
+  },
+  "backTown": {
+    "ja": "町の案内の一覧へ",
+    "en": "Back to the town guide"
+  },
+  "footLine": {
+    "ja": "地図にない店の話。白子町に暮らすクリエイターがつくった、架空のナイトバーです。",
+    "en": ""
+  },
+  "infoTitle": {
+    "ja": "資料・運営情報",
+    "en": "Sources & site info"
+  },
+  "prelaunch": true
+}
