@@ -5,6 +5,19 @@
       "id": "bgm",
       "theme": true,
       "title": {
+        "ja": "Night Guide 404（インスト）",
+        "en": "Night Guide 404 (Instrumental)"
+      },
+      "note": {
+        "ja": "店で流れている曲（Night Guide 404 のインスト版）",
+        "en": "The bar music (instrumental version of Night Guide 404)"
+      },
+      "src": "audio/bgm_night_guide_404.mp3",
+      "hidden": true
+    },
+    {
+      "id": "night_guide_404",
+      "title": {
         "ja": "Night Guide 404",
         "en": "Night Guide 404"
       },
@@ -12,23 +25,9 @@
         "ja": "404のテーマソング",
         "en": "The theme song of SHIRAKO 404"
       },
-      "src": "audio/bgm_night_guide_404.mp3",
-      "cover": "img/cover_404.png",
-      "color": "#2b3a6a"
-    },
-    {
-      "id": "theme",
-      "title": {
-        "ja": "夜の波辺",
-        "en": "Night Shore"
-      },
-      "note": {
-        "ja": "夜の海辺の曲",
-        "en": "A song of the night shore"
-      },
-      "src": "audio/theme_yoru_no_namibe.mp3",
+      "src": "audio/night_guide_404.mp3",
       "color": "#2b3a6a",
-      "hidden": true
+      "cover": "img/cover_404.png"
     },
     {
       "id": "kyousoukyoku",
