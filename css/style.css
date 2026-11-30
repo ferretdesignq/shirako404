@@ -1,11 +1,13 @@
-@font-face { font-family: "DotGothic16"; src: url("../fonts/DotGothic16-Regular.ttf") format("truetype"); font-display: swap; }
+/* フォント：使う文字だけの軽い版（tools/make_font.js が作る）。ない文字が出たときだけ全部入りを読む */
+@font-face { font-family: "DotGothic16"; src: url("../fonts/DotGothic16-sub.woff2") format("woff2"), url("../fonts/DotGothic16-sub.woff") format("woff"); font-display: swap; }
+@font-face { font-family: "DotGothic16 Full"; src: url("../fonts/DotGothic16-full.woff2") format("woff2"), url("../fonts/DotGothic16-Regular.ttf") format("truetype"); font-display: swap; }
 :root {
   --bg: #0f0d20; --text: #f3e9cf; --sub: #a9a6c8; --amber: #ffd35e; --line: #34386a;
   /* 史実・伝承・創作の色（裏面カード） */
   --fact: #e9e2cf; --legend: #9fd8c8; --creation: #c9b2ff;
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--bg); color: var(--text); font-family: "DotGothic16", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font-family: "DotGothic16", "DotGothic16 Full", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif; }
 main { max-width: 900px; margin: 0 auto; padding: calc(8px + env(safe-area-inset-top, 0px)) 10px calc(32px + env(safe-area-inset-bottom, 0px)); }
 button { font: inherit; color: var(--amber); background: transparent; border: 2px solid var(--amber); border-radius: 12px; padding: 10px 16px; min-height: 48px; cursor: pointer; }
 button.primary { background: var(--amber); color: #2b1a14; }
