@@ -50,6 +50,7 @@ function fillConcept() {
 
 // ---- 言語 ----
 const tr = o => (o && (o[lang] || o.ja)) || '';
+const colon = () => lang === 'en' ? ': ' : '：';
 const moonName = () => (UI.moon[lang] && UI.moon[lang].length ? UI.moon[lang] : UI.moon.ja)[moon.nameIndex()];
 const fill = s => s.replace(/\{moon\}/g, moonName());
 
@@ -373,9 +374,9 @@ function giveItem(id, done) {
 let cardBackFn = null;
 function srcEl(s) {
   const src = document.createElement('span'); src.className = 'src';
-  src.append(tr(UI.source) + '：');
-  if (s.source.url) { const a = document.createElement('a'); a.href = s.source.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = s.source.title; src.append(a); }
-  else src.append(s.source.title);
+  src.append(tr(UI.source) + (lang === 'en' ? ': ' : '：')); const stl = (lang === 'en' && s.source.title_en) || s.source.title;
+  if (s.source.url) { const a = document.createElement('a'); a.href = s.source.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = stl; src.append(a); }
+  else src.append(stl);
   return src;
 }
 function sectionEl(s) {
@@ -399,7 +400,7 @@ function openCard(it, opt = {}) {
   const pl = it.placeId && town.place(it.placeId);
   if (pl) meta.append(linkBtn(tr(UI.seeOnMap), () => { closePanels(); town.openMap(pl.id); }));
   const tk = it.song && (MUSIC.tracks || []).find(x => x.id === it.song);
-  if (it.id !== 'about') meta.append(linkBtn(tk ? tr(UI.listen) + '：' + tr(tk.title) : tr(UI.song) + '：' + tr(UI.songPending), () => { if (tk) { closePanels(); openRecords(tk.id); } }));
+  if (it.id !== 'about') meta.append(linkBtn(tk ? tr(UI.listen) + colon() + tr(tk.title) : tr(UI.song) + colon() + tr(UI.songPending), () => { if (tk) { closePanels(); openRecords(tk.id); } }));
   body.append(meta);
   cardBackFn = opt.onBack || null;
   $('cardBack').textContent = tr(cardBackFn ? UI.close : UI.back);
@@ -501,7 +502,7 @@ function openBoard(opt = {}) {
   const noteEl = (n, i) => {
     const d = document.createElement('div'); d.className = 'note c' + (i % 4);
     const t = document.createElement('p'); t.textContent = tr(n.text);
-    const m = document.createElement('span'); m.className = 'noteMeta'; m.textContent = (n.from ? tr(n.from) + '　' : '') + tr(UI.boardPinned) + '：' + n.date;
+    const m = document.createElement('span'); m.className = 'noteMeta'; m.textContent = (n.from ? tr(n.from) + (lang === 'en' ? '  ' : '　') : '') + tr(UI.boardPinned) + colon() + n.date;
     d.append(t, m);
     const pl = n.place && town.place(n.place);
     if (pl) { const m = document.createElement('button'); m.className = 'toMap'; m.textContent = tr(UI.noteMap).replace('{name}', tr(pl.name)); m.onclick = () => { closePanels(); town.openMap(pl.id, { pinOnly: true }); }; d.append(m); }

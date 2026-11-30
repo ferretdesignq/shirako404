@@ -22,7 +22,7 @@
   },
   "errSub": {
     "ja": "The requested page could not be found.",
-    "en": ""
+    "en": "The requested page could not be found."
   },
   "fiction1": {
     "ja": "地図にはのらない、白子町のバー。",
@@ -428,47 +428,47 @@
     {
       "t": "title",
       "ja": "地図にない店の話。",
-      "en": ""
+      "en": "A story of a bar that isn’t on any map."
     },
     {
       "t": "p",
       "ja": "SHIRAKO 404は、白子町に暮らすクリエイターがつくった、架空のナイトバーです。",
-      "en": ""
+      "en": "SHIRAKO 404 is a fictional night bar made by a creator who lives in Shirako."
     },
     {
       "t": "h",
       "ja": "なぜ、404なのか。",
-      "en": ""
+      "en": "Why 404?"
     },
     {
       "t": "p",
       "ja": "404は、Not Found。",
-      "en": ""
+      "en": "404 means Not Found."
     },
     {
       "t": "p",
       "ja": "現実には存在しないこのバーで、まだ知らなかった白子町に出会う。そんな意味を込めています。",
-      "en": ""
+      "en": "In a bar that doesn’t exist in reality, you meet a Shirako you didn’t know yet. That is what the name means to us."
     },
     {
       "t": "h",
       "ja": "町の記憶を、未来へ。",
-      "en": ""
+      "en": "Carrying the town’s memory into the future."
     },
     {
       "t": "p",
       "ja": "町史に記された歴史や、地域に伝わる物語。",
-      "en": ""
+      "en": "The history recorded in the town chronicles, and the stories passed down in the community."
     },
     {
       "t": "p",
       "ja": "白子町が持つ大切な文化資産を、今の時代に合った表現で伝え、未来へつないでいきたい。",
-      "en": ""
+      "en": "We want to share Shirako’s precious cultural heritage in a form that fits our time, and pass it on to the future."
     },
     {
       "t": "p",
       "ja": "この場所が、白子町を知る入り口のひとつになればうれしいです。",
-      "en": ""
+      "en": "We would be happy if this place became one of the doorways to getting to know Shirako."
     },
     {
       "t": "credit",

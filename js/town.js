@@ -22,7 +22,7 @@ export async function init(o) {
 export function setLang(l) {
   lang = l;
   $('mapTitle').textContent = tr(UI.mapTitle); $('mapClose').textContent = tr(UI.close);
-  $('mapAttr').textContent = GEO ? GEO.attribution : '';
+  $('mapAttr').textContent = !GEO ? '' : lang === 'en' ? GEO.attribution.replace(/^地図の元データ\s*/, 'Map data ') : GEO.attribution;
 }
 export const place = id => PLACES.find(p => p.id === id);
 export const about = () => META.about;
@@ -120,9 +120,9 @@ function entryEl(s) {
   if (s.status === 'pending') { const p = document.createElement('span'); p.className = 'pending'; p.textContent = tr(UI.pending); d.append(p); }
   d.append(document.createElement('br'), document.createTextNode(tr(s.text)));
   if (s.source) {
-    const src = document.createElement('span'); src.className = 'src'; src.append(tr(UI.source) + '：');
-    if (s.source.url) { const a = document.createElement('a'); a.href = s.source.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = s.source.title; src.append(a); }
-    else src.append(s.source.title);
+    const src = document.createElement('span'); src.className = 'src'; src.append(tr(UI.source) + (lang === 'en' ? ': ' : '：')); const stl = (lang === 'en' && s.source.title_en) || s.source.title;
+    if (s.source.url) { const a = document.createElement('a'); a.href = s.source.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = stl; src.append(a); }
+    else src.append(stl);
     d.append(src);
   }
   return d;

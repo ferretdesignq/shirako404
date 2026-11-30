@@ -25,18 +25,19 @@
    "official": "https://maruchiba.jp/spot/detail_10291.html",
    "master": {
     "ja": "……ここは、静かな場所ですよ。",
-    "en": ""
+    "en": "...It's a quiet place."
    },
    "entries": [
     {
      "kind": "legend",
      "text": {
       "ja": "白子神社には、沖から白い亀の上に白蛇がとぐろを巻いてやって来たのを里人が見つけ、その白蛇を祀った、という由来が伝わっています。",
-      "en": ""
+      "en": "At Shirako Shrine, it is told that villagers found a white snake coiled on the back of a white turtle that came in from the open sea, and enshrined that white snake."
      },
      "source": {
       "title": "千葉県公式観光サイト ちば観光ナビ「白子神社」",
-      "url": "https://maruchiba.jp/spot/detail_10291.html"
+      "url": "https://maruchiba.jp/spot/detail_10291.html",
+      "title_en": "Chiba Prefecture official tourism site \"Maruchiba\": Shirako Shrine (in Japanese)"
      },
      "status": "checked"
     },
@@ -44,11 +45,12 @@
      "kind": "fact",
      "text": {
       "ja": "白子神社の本殿は、千葉県の有形文化財に指定されています（平成28年）。",
-      "en": ""
+      "en": "The main hall of Shirako Shrine is designated a Tangible Cultural Property of Chiba Prefecture (2016)."
      },
      "source": {
       "title": "白子町「町の指定文化財」",
-      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+      "url": "https://www.town.shirako.lg.jp/0000000309.html",
+      "title_en": "Shirako Town: Town-designated cultural properties (in Japanese)"
      },
      "status": "checked"
     },
@@ -56,11 +58,12 @@
      "kind": "fact",
      "text": {
       "ja": "「白子神社の樹木群」は町の天然記念物です（平成13年指定）。町の一覧では「自由開放」となっています。",
-      "en": ""
+      "en": "The \"trees of Shirako Shrine\" are a town Natural Monument (designated 2001). The town's list marks them as \"open to the public.\""
      },
      "source": {
       "title": "白子町「町の指定文化財」",
-      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+      "url": "https://www.town.shirako.lg.jp/0000000309.html",
+      "title_en": "Shirako Town: Town-designated cultural properties (in Japanese)"
      },
      "status": "checked"
     }
@@ -88,18 +91,19 @@
    "official": "https://www.town.shirako.lg.jp/0000000309.html",
    "master": {
     "ja": "網を引く声が、聞こえてきそうな場所です。",
-    "en": ""
+    "en": "A place where you can almost hear the voices hauling in the nets."
    },
    "entries": [
     {
      "kind": "legend",
      "text": {
       "ja": "紀州の西宮久助が難風で南白亀浦に流れ着き、剃金村の長嶋某の家に身を寄せて、九十九里浦にはじめて地曳網の漁法を伝えた、という説があります。",
-      "en": ""
+      "en": "According to one theory, Nishinomiya Kyusuke of Kishu was blown off course by a storm, drifted ashore at Nabaki-ura, stayed with a man named Nagashima of Sorigane village, and was the first to bring beach-seine fishing to the Kujukuri coast."
      },
      "source": {
       "title": "『白子町史』（1965年）序五ページ（「房総水産図誌」などの記す説として）",
-      "url": ""
+      "url": "",
+      "title_en": "Shirako Town History (1965), preface p. 5 (a theory recorded in the Boso Suisan Zushi and other sources)"
      },
      "status": "checked"
     },
@@ -107,11 +111,12 @@
      "kind": "fact",
      "text": {
       "ja": "九十九里の地曳網漁場は日本最大の漁場で、ここでとれたいわしの干鰯（ほしか）は、各地の畑の肥料として全国に流れました。",
-      "en": ""
+      "en": "The Kujukuri beach-seine grounds were the largest in Japan, and the dried sardines (hoshika) caught here were shipped all over the country as fertilizer for fields."
      },
      "source": {
       "title": "『白子町史』（1965年）序五ページ",
-      "url": ""
+      "url": "",
+      "title_en": "Shirako Town History (1965), preface p. 5"
      },
      "status": "checked"
     },
@@ -119,11 +124,12 @@
      "kind": "fact",
      "text": {
       "ja": "剃金には「九十九里地引網発祥の地記念碑」があり、町の指定文化財（史跡）です。",
-      "en": ""
+      "en": "In Sorigane stands the Monument to the Birthplace of Kujukuri Beach-Seine Fishing, a town-designated cultural property (historic site)."
      },
      "source": {
       "title": "白子町「町の指定文化財」",
-      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+      "url": "https://www.town.shirako.lg.jp/0000000309.html",
+      "title_en": "Shirako Town: Town-designated cultural properties (in Japanese)"
      },
      "status": "checked"
     },
@@ -131,11 +137,12 @@
      "kind": "fact",
      "text": {
       "ja": "町の文化財の一覧では、同じ剃金に「チリー津波の碑」（町の史跡、昭和53年指定）もあり、どちらも「自由開放」となっています。",
-      "en": ""
+      "en": "The town's list of cultural properties also includes the Chile Tsunami Monument in Sorigane (town historic site, designated 1978). Both are marked \"open to the public.\""
      },
      "source": {
       "title": "白子町「町の指定文化財」",
-      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+      "url": "https://www.town.shirako.lg.jp/0000000309.html",
+      "title_en": "Shirako Town: Town-designated cultural properties (in Japanese)"
      },
      "status": "checked"
     }
@@ -164,18 +171,19 @@
    "official": "https://www.town.shirako.lg.jp/0000000376.html",
    "master": {
     "ja": "あたたかい海の名残りが、湧いているそうです。",
-    "en": ""
+    "en": "They say what's left of a warm sea wells up here."
    },
    "entries": [
     {
      "kind": "fact",
      "text": {
       "ja": "白子町には白子温泉があります。平成元年（1989年）1月に「白子温泉誕生（中里民宿）」と町の年表にあります。",
-      "en": ""
+      "en": "Shirako has a hot spring, Shirako Onsen. The town chronicle records \"Shirako Onsen opens (Nakazato guesthouses)\" in January 1989."
      },
      "source": {
       "title": "白子町「白子町のあゆみ」",
-      "url": "https://www.town.shirako.lg.jp/0000000287.html"
+      "url": "https://www.town.shirako.lg.jp/0000000287.html",
+      "title_en": "Shirako Town: History of Shirako (in Japanese)"
      },
      "status": "checked"
     },
@@ -183,11 +191,12 @@
      "kind": "fact",
      "text": {
       "ja": "町の紹介では「美肌の湯」とされ、天然成分のヨードを含みます。",
-      "en": ""
+      "en": "The town describes it as a \"hot spring for beautiful skin\"; it contains natural iodine."
      },
      "source": {
       "title": "白子町「白子温泉」",
-      "url": "https://www.town.shirako.lg.jp/0000000376.html"
+      "url": "https://www.town.shirako.lg.jp/0000000376.html",
+      "title_en": "Shirako Town: Shirako Onsen (in Japanese)"
      },
      "status": "checked"
     },
@@ -195,11 +204,12 @@
      "kind": "fact",
      "text": {
       "ja": "湯のもとは、地下約2,000mから天然ガスと一緒に上がる「かん水」です。",
-      "en": ""
+      "en": "The source of the water is \"kansui\" (brine) that rises with natural gas from about 2,000 m underground."
      },
      "source": {
       "title": "白子町「白子町観光振興プラン」",
-      "url": "https://www.town.shirako.lg.jp/cmsfiles/contents/0000004/4615/kankousinnkoupuran.pdf"
+      "url": "https://www.town.shirako.lg.jp/cmsfiles/contents/0000004/4615/kankousinnkoupuran.pdf",
+      "title_en": "Shirako Town: Tourism Promotion Plan (in Japanese)"
      },
      "status": "pending"
     }
@@ -231,17 +241,18 @@
    "added": "2026-12-16",
    "master": {
     "ja": "川の名前に、白い亀がいるんです。",
-    "en": ""
+    "en": "There's a white turtle in the river's name."
    },
    "entries": [
     {
      "kind": "legend",
      "text": {
       "ja": "紀州の西宮久助という人が、嵐で南白亀浦に流れ着き、剃金村に身を寄せて、九十九里浦に地曳網の漁を伝えた――そういう説を、町史は「房総水産図誌」などから紹介しています。",
-      "en": ""
+      "en": "A man from Kishu named Nishinomiya Kyusuke drifted ashore at Nabaki-ura in a storm, stayed in Sorigane village, and brought beach-seine fishing to the Kujukuri coast. The town history introduces this theory from sources such as the \"Boso Suisan Zushi.\""
      },
      "source": {
-      "title": "『白子町史』（1965年）序五ページ"
+      "title": "『白子町史』（1965年）序五ページ",
+      "title_en": "Shirako Town History (1965), preface p. 5"
      }
     }
    ]
@@ -267,27 +278,29 @@
    "added": "2026-12-16",
    "master": {
     "ja": "昔は、ここまで海だったのかもしれませんね。",
-    "en": ""
+    "en": "Perhaps the sea once came all the way here."
    },
    "entries": [
     {
      "kind": "fact",
      "text": {
       "ja": "町史によると、縄文時代の後期・晩期の海岸線は標高約5mと考えられ、町の西部の関地区は、ちょうどそのころの海岸線にあたります。潟湖を囲む砂州が発達していたと推察されています。",
-      "en": ""
+      "en": "According to the town history, the shoreline in the late and final Jomon period is thought to have been about 5 m above today's sea level, and the Seki district in the west of town lies right on that old shoreline. Sandbars are believed to have formed around a lagoon."
      },
      "source": {
-      "title": "『白子町史』（1965年）三〇ページ"
+      "title": "『白子町史』（1965年）三〇ページ",
+      "title_en": "Shirako Town History (1965), p. 30"
      }
     },
     {
      "kind": "fact",
      "text": {
       "ja": "町史は、縄文時代の白子町の大半は海または潟湖だったと考えられる、と書いています。",
-      "en": ""
+      "en": "The town history writes that most of Shirako in the Jomon period is thought to have been sea or lagoon."
      },
      "source": {
-      "title": "『白子町史』（1965年）二八ページ"
+      "title": "『白子町史』（1965年）二八ページ",
+      "title_en": "Shirako Town History (1965), p. 28"
      }
     }
    ]
@@ -314,28 +327,30 @@
    "official": "https://www.town.shirako.lg.jp/0000000309.html",
    "master": {
     "ja": "蛇塚、という名前が、少し気になりますね。",
-    "en": ""
+    "en": "The name \"Snake Mound\" is a little intriguing, isn't it."
    },
    "entries": [
     {
      "kind": "fact",
      "text": {
       "ja": "昭和9年3月、上沼の溜池を掘っていて「蛇塚」と呼ぶ付近の水底から、土師器と板碑が見つかりました。なぜ一緒に埋まっていたのかは分かっていません。町史は、6世紀ごろ上沼の近くに人が住んでいたと考えています。",
-      "en": ""
+      "en": "In March 1934, while digging the Kaminuma reservoir, Haji ware pottery and a stone memorial tablet (itabi) were found on the bottom near a spot called the \"Snake Mound.\" Why they were buried together is unknown. The town history suggests people lived near Kaminuma around the 6th century."
      },
      "source": {
-      "title": "『白子町史』（1965年）六八〜六九ページ"
+      "title": "『白子町史』（1965年）六八〜六九ページ",
+      "title_en": "Shirako Town History (1965), pp. 68-69"
      }
     },
     {
      "kind": "fact",
      "text": {
       "ja": "「浜宿新田遺跡」は町の史跡です（昭和55年指定）。",
-      "en": ""
+      "en": "The Hamajuku-shinden Site is a town historic site (designated 1980)."
      },
      "source": {
       "title": "白子町「町の指定文化財」",
-      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+      "url": "https://www.town.shirako.lg.jp/0000000309.html",
+      "title_en": "Shirako Town: Town-designated cultural properties (in Japanese)"
      },
      "status": "checked"
     }
@@ -365,11 +380,12 @@
      "kind": "fact",
      "text": {
       "ja": "町の天然記念物です（平成8年指定）。町の一覧では「自由開放」となっています。",
-      "en": ""
+      "en": "A town Natural Monument (designated 1996). The town's list marks it as \"open to the public.\""
      },
      "source": {
       "title": "白子町「町の指定文化財」",
-      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+      "url": "https://www.town.shirako.lg.jp/0000000309.html",
+      "title_en": "Shirako Town: Town-designated cultural properties (in Japanese)"
      },
      "status": "checked"
     }
@@ -399,11 +415,12 @@
      "kind": "fact",
      "text": {
       "ja": "町の有形文化財（工芸品）です（昭和55年指定）。町の一覧では「自由開放」となっています。",
-      "en": ""
+      "en": "A town Tangible Cultural Property (craft, designated 1980). The town's list marks it as \"open to the public.\""
      },
      "source": {
       "title": "白子町「町の指定文化財」",
-      "url": "https://www.town.shirako.lg.jp/0000000309.html"
+      "url": "https://www.town.shirako.lg.jp/0000000309.html",
+      "title_en": "Shirako Town: Town-designated cultural properties (in Japanese)"
      },
      "status": "checked"
     }
@@ -430,18 +447,19 @@
    "official": "https://shirako.net/shirako-sakura/",
    "master": {
     "ja": "……海の風に当たる桜は、少しせっかちなんです。",
-    "en": ""
+    "en": "...Cherry trees in the sea breeze are a little impatient."
    },
    "entries": [
     {
      "kind": "fact",
      "text": {
       "ja": "県道30号線（九十九里ビーチライン）沿いに、早咲きの「しらこ桜」が約300本植えられています。見頃は2月から3月初旬で、静岡の河津桜と同じころです。",
-      "en": ""
+      "en": "About 300 early-blooming \"Shirako cherry\" trees line Prefectural Route 30 (the Kujukuri Beach Line). They are at their best from February to early March, around the same time as the Kawazu cherries of Shizuoka."
      },
      "source": {
       "title": "白子町観光協会「しらこ温泉桜祭り」",
-      "url": "https://shirako.net/shirako-sakura/"
+      "url": "https://shirako.net/shirako-sakura/",
+      "title_en": "Shirako Tourism Association: Shirako Onsen Cherry Blossom Festival (in Japanese)"
      },
      "status": "checked"
     },
@@ -449,11 +467,12 @@
      "kind": "fact",
      "text": {
       "ja": "見頃に合わせて「しらこ温泉桜祭り」が開かれます。会場は白子町中里の、中里海岸入り口の南側のあたりです。",
-      "en": ""
+      "en": "The Shirako Onsen Cherry Blossom Festival is held when they bloom. The venue is in Nakazato, Shirako, south of the Nakazato beach entrance."
      },
      "source": {
       "title": "白子町観光協会「しらこ温泉桜祭り」",
-      "url": "https://shirako.net/shirako-sakura/"
+      "url": "https://shirako.net/shirako-sakura/",
+      "title_en": "Shirako Tourism Association: Shirako Onsen Cherry Blossom Festival (in Japanese)"
      },
      "status": "checked"
     },
@@ -461,10 +480,11 @@
      "kind": "voice",
      "text": {
       "ja": "海沿いの桜道。早咲きの桜なので、まわりのどこよりも早く桜を楽しめます。春じゃなくても、お散歩コースにぴったり。",
-      "en": ""
+      "en": "A cherry-lined road by the sea. These trees bloom early, so you can enjoy cherry blossoms here before anywhere else around. Even outside spring, it's a perfect place for a walk."
      },
      "source": {
-      "title": "店の伝言板（2026-12-16、呼び名 123P）"
+      "title": "店の伝言板（2026-12-16、呼び名 123P）",
+      "title_en": "The bar's message board (2026-12-16, from 123P)"
      },
      "status": "checked"
     }
@@ -488,11 +508,12 @@
     "kind": "fact",
     "text": {
      "ja": "千葉県の中央部、九十九里浜沿いにある町です。東京都心から約70km圏にあります。",
-     "en": ""
+     "en": "A town in central Chiba Prefecture, along Kujukuri Beach, within about 70 km of central Tokyo."
     },
     "source": {
      "title": "白子町「町の位置・地勢」",
-     "url": "https://www.town.shirako.lg.jp/0000000255.html"
+     "url": "https://www.town.shirako.lg.jp/0000000255.html",
+     "title_en": "Shirako Town: Location and geography (in Japanese)"
     },
     "status": "checked"
    },
@@ -500,11 +521,12 @@
     "kind": "fact",
     "text": {
      "ja": "東西5.7km、南北6.3kmの、ほぼ正方形の町です。面積は27.50km²。ほとんどが平らな田園地帯です。",
-     "en": ""
+     "en": "An almost square town, 5.7 km east to west and 6.3 km north to south, with an area of 27.50 km². Most of it is flat farmland."
     },
     "source": {
      "title": "白子町「町の位置・地勢」",
-     "url": "https://www.town.shirako.lg.jp/0000000255.html"
+     "url": "https://www.town.shirako.lg.jp/0000000255.html",
+     "title_en": "Shirako Town: Location and geography (in Japanese)"
     },
     "status": "checked"
    },
@@ -512,11 +534,12 @@
     "kind": "fact",
     "text": {
      "ja": "町の東は九十九里浜。砂浜と松林がつづき、太平洋が広がります。天気の良い日は、西に富士山が見えます。",
-     "en": ""
+     "en": "To the east is Kujukuri Beach: sand and pine groves, and the Pacific Ocean beyond. On clear days, you can see Mt. Fuji to the west."
     },
     "source": {
      "title": "白子町「町の位置・地勢」",
-     "url": "https://www.town.shirako.lg.jp/0000000255.html"
+     "url": "https://www.town.shirako.lg.jp/0000000255.html",
+     "title_en": "Shirako Town: Location and geography (in Japanese)"
     },
     "status": "checked"
    },
@@ -524,11 +547,12 @@
     "kind": "fact",
     "text": {
      "ja": "昭和30年（1955年）、1町2村が合併し、白子神社の名をとって「白子町」が生まれました。",
-     "en": ""
+     "en": "In 1955, one town and two villages merged, and \"Shirako Town\" was born, named after Shirako Shrine."
     },
     "source": {
      "title": "白子町「町の沿革」",
-     "url": "https://www.town.shirako.lg.jp/0000000246.html"
+     "url": "https://www.town.shirako.lg.jp/0000000246.html",
+     "title_en": "Shirako Town: History of the town (in Japanese)"
     },
     "status": "checked"
    },
@@ -536,11 +560,12 @@
     "kind": "fact",
     "text": {
      "ja": "町の中央を、南白亀川（なばきがわ）が流れています。",
-     "en": ""
+     "en": "The Nabaki River flows through the middle of town."
     },
     "source": {
      "title": "白子町「南白亀川（なばきがわ）」",
-     "url": "https://www.town.shirako.lg.jp/0000000367.html"
+     "url": "https://www.town.shirako.lg.jp/0000000367.html",
+     "title_en": "Shirako Town: Nabaki River (in Japanese)"
     },
     "status": "checked"
    },
@@ -548,11 +573,12 @@
     "kind": "fact",
     "text": {
      "ja": "海水浴場は、古所と中里の2つです。",
-     "en": ""
+     "en": "There are two swimming beaches: Kodokoro and Nakazato."
     },
     "source": {
      "title": "白子町「海水浴」",
-     "url": "https://www.town.shirako.lg.jp/0000000371.html"
+     "url": "https://www.town.shirako.lg.jp/0000000371.html",
+     "title_en": "Shirako Town: Swimming beaches (in Japanese)"
     },
     "status": "checked"
    },
@@ -560,11 +586,12 @@
     "kind": "fact",
     "text": {
      "ja": "平成元年（1989年）に白子温泉が誕生しました。",
-     "en": ""
+     "en": "Shirako Onsen opened in 1989."
     },
     "source": {
      "title": "白子町「白子町のあゆみ」",
-     "url": "https://www.town.shirako.lg.jp/0000000287.html"
+     "url": "https://www.town.shirako.lg.jp/0000000287.html",
+     "title_en": "Shirako Town: History of Shirako (in Japanese)"
     },
     "status": "checked"
    },
@@ -572,11 +599,12 @@
     "kind": "fact",
     "text": {
      "ja": "特産は「白子たまねぎ」（4月下旬〜5月の限定）、葉たまねぎ、トマトなど。",
-     "en": ""
+     "en": "Local specialties include \"Shirako onions\" (late April to May only), green onions, and tomatoes."
     },
     "source": {
      "title": "白子町「白子町の特産野菜」",
-     "url": "https://www.town.shirako.lg.jp/0000001324.html"
+     "url": "https://www.town.shirako.lg.jp/0000001324.html",
+     "title_en": "Shirako Town: Local specialty vegetables (in Japanese)"
     },
     "status": "checked"
    },
@@ -584,11 +612,12 @@
     "kind": "fact",
     "text": {
      "ja": "町内には約340面のテニスコートがあり、テニスやサッカーの合宿でも人気です。",
-     "en": ""
+     "en": "There are about 340 tennis courts in town, popular for tennis and soccer training camps."
     },
     "source": {
      "title": "白子町温泉ホテル協同組合「白子温泉を2倍楽しむ」",
-     "url": "https://www.shirako-onsen.jp/enjoy/sports.html"
+     "url": "https://www.shirako-onsen.jp/enjoy/sports.html",
+     "title_en": "Shirako Onsen Hotel Cooperative: Enjoy Shirako Onsen (in Japanese)"
     },
     "status": "checked"
    },
@@ -596,7 +625,7 @@
     "kind": "creation",
     "text": {
      "ja": "このバーは、地図にはのらない店です。でも、窓の外の町は、本当にあります。",
-     "en": ""
+     "en": "This bar isn't on any map. But the town outside the window is real."
     }
    }
   ]

@@ -39,28 +39,28 @@
      "who": "otter",
      "text": {
       "ja": "……あれ、迷い込んだ？",
-      "en": ""
+      "en": "...Oh? Did you wander in by mistake?"
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "ここは、地図にのってないお店。飲みものは出さないけど、物語ならあるよ。",
-      "en": ""
+      "en": "This place isn't on any map. We don't serve drinks, but we do have stories."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "今夜は、マスターもいるよ。めずらしいんだよ。",
-      "en": ""
+      "en": "The Master is here tonight, too. That doesn't happen often."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "はじめてだよね。お店の中を、少しだけ案内するね。",
-      "en": ""
+      "en": "It's your first time, right? Let me show you around a little."
      }
     }
    ],
@@ -72,14 +72,14 @@
      "who": "otter",
      "text": {
       "ja": "おかえり。また来てくれたんだね。",
-      "en": ""
+      "en": "Welcome back. You came again."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "今夜は満月だから、マスターも表にいるんだ。",
-      "en": ""
+      "en": "It's a full moon tonight, so the Master is out front too."
      },
      "if": {
       "full": true
@@ -92,7 +92,7 @@
      },
      "text": {
       "ja": "そういえば、先日の小瓶……まだ、あたたかい？",
-      "en": ""
+      "en": "By the way, that little vial from the other night... is it still warm?"
      }
     },
     {
@@ -103,14 +103,14 @@
      },
      "text": {
       "ja": "このあいだの浮き玉のコースター、まだ持ってる？",
-      "en": ""
+      "en": "Do you still have the float coaster from last time?"
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "さて、今夜はどうしましょうか。",
-      "en": ""
+      "en": "So, what shall we do tonight?"
      }
     }
    ],
@@ -122,7 +122,7 @@
      "who": "otter",
      "text": {
       "ja": "ほかに、なにか気になる？",
-      "en": ""
+      "en": "Anything else catch your eye?"
      }
     }
    ],
@@ -134,7 +134,7 @@
     {
      "text": {
       "ja": "カウンターの、あれは何？",
-      "en": ""
+      "en": "What's that on the counter?"
      },
      "next": "mystery"
     },
@@ -148,7 +148,7 @@
     {
      "text": {
       "ja": "昔の話を聞かせて",
-      "en": ""
+      "en": "Tell me an old story"
      },
      "next": "old_story",
      "if": {
@@ -158,7 +158,7 @@
     {
      "text": {
       "ja": "そろそろ帰ります",
-      "en": ""
+      "en": "I should get going"
      },
      "next": "leave"
     }
@@ -170,7 +170,7 @@
      "who": "otter",
      "text": {
       "ja": "今夜は、これが届いてるよ。どれが気になる？",
-      "en": ""
+      "en": "These came in tonight. Which one are you curious about?"
      },
      "if": {
       "pool": "some"
@@ -180,7 +180,7 @@
      "who": "otter",
      "text": {
       "ja": "今夜の品は、もうぜんぶ話しちゃった。次に来たときは、また別の品が並んでるよ。",
-      "en": ""
+      "en": "I've already told you about everything here tonight. Next time, there'll be different things on the counter."
      },
      "if": {
       "pool": "later"
@@ -190,7 +190,7 @@
      "who": "otter",
      "text": {
       "ja": "新しい品は、まだ届いてないんだ。話は少しずつ増えていくから、また来てね。",
-      "en": ""
+      "en": "Nothing new has come in yet. The stories grow little by little, so come again."
      },
      "if": {
       "pool": "none"
@@ -202,7 +202,7 @@
     {
      "text": {
       "ja": "やっぱり、いいや",
-      "en": ""
+      "en": "Never mind"
      },
      "next": "hub"
     }
@@ -215,7 +215,7 @@
      "who": "otter",
      "text": {
       "ja": "これ？ 地面のずっと下から、上がってきたんだって。",
-      "en": ""
+      "en": "This? They say it came up from deep, deep underground."
      }
     }
    ],
@@ -223,14 +223,14 @@
     {
      "text": {
       "ja": "飲みもの？",
-      "en": ""
+      "en": "Is it a drink?"
      },
      "next": "vial_2a"
     },
     {
      "text": {
       "ja": "どうして金色なの？",
-      "en": ""
+      "en": "Why is it golden?"
      },
      "next": "vial_2b"
     }
@@ -243,7 +243,7 @@
      "who": "otter",
      "text": {
       "ja": "ううん、飲まないよ。ここは、なにも飲まないバーだから。",
-      "en": ""
+      "en": "Nope, we don't drink it. This is a bar where nobody drinks anything."
      }
     }
    ],
@@ -256,7 +256,7 @@
      "who": "otter",
      "text": {
       "ja": "地面のずっと下から汲み上げた水には、ヨウ素っていう成分がたくさん含まれているんだって。",
-      "en": ""
+      "en": "Water pumped up from deep underground is full of something called iodine, they say."
      }
     }
    ],
@@ -269,21 +269,21 @@
      "who": "master",
      "text": {
       "ja": "……深いところから、ガスと一緒に、塩の水が上がってくるんです。",
-      "en": ""
+      "en": "...From far below, salty water rises up together with gas."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "白子では、それをお湯にしています。",
-      "en": ""
+      "en": "In Shirako, they turn it into hot springs."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "あたたかい海の、名残りなんだって。",
-      "en": ""
+      "en": "They say it's what's left of a warm, ancient sea."
      }
     }
    ],
@@ -293,7 +293,7 @@
      "who": "otter",
      "text": {
       "ja": "はい、話のしるしに、コースターを置いておいたよ。",
-      "en": ""
+      "en": "Here, I left you a coaster as a keepsake of the story."
      }
     }
    ],
@@ -306,7 +306,7 @@
      "who": "otter",
      "text": {
       "ja": "これは浮き玉。網を海に浮かべておくためのもの。",
-      "en": ""
+      "en": "This is a float. It keeps fishing nets floating on the sea."
      }
     }
    ],
@@ -314,14 +314,14 @@
     {
      "text": {
       "ja": "どこから来たの？",
-      "en": ""
+      "en": "Where did it come from?"
      },
      "next": "float_2"
     },
     {
      "text": {
       "ja": "網って？",
-      "en": ""
+      "en": "Nets?"
      },
      "next": "float_2"
     }
@@ -334,21 +334,21 @@
      "who": "master",
      "text": {
       "ja": "昔、この浜に流れ着いた漁師がいた、という話があります。",
-      "en": ""
+      "en": "There is a story of a fisherman who once drifted ashore on this beach."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "紀州から来たその人が、地曳網の漁を伝えた……町の本には、そういう説が書かれています。",
-      "en": ""
+      "en": "A man from Kishu, who taught people beach-seine fishing... The town's book records that theory."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "浜から、みんなで網を引くんだって。",
-      "en": ""
+      "en": "Everyone pulls the net in together, from the beach."
      }
     }
    ],
@@ -356,14 +356,14 @@
     {
      "text": {
       "ja": "みんなで？",
-      "en": ""
+      "en": "Everyone?"
      },
      "next": "float_3"
     },
     {
      "text": {
       "ja": "ふうん",
-      "en": ""
+      "en": "Huh"
      },
      "next": "float_3"
     }
@@ -376,14 +376,14 @@
      "who": "master",
      "text": {
       "ja": "とれたいわしは干されて、遠くの畑の肥料になったそうです。",
-      "en": ""
+      "en": "The sardines they caught were dried and became fertilizer for faraway fields."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "海のものが、遠くの畑に行くの。ふしぎだね。",
-      "en": ""
+      "en": "Something from the sea, going off to faraway fields. Isn't that funny?"
      }
     }
    ],
@@ -393,7 +393,7 @@
      "who": "otter",
      "text": {
       "ja": "これも、コースターにしておいたよ。",
-      "en": ""
+      "en": "I made this one into a coaster, too."
      }
     }
    ],
@@ -405,28 +405,28 @@
      "who": "otter",
      "text": {
       "ja": "昔の話なら、マスターのほうがくわしいよ。",
-      "en": ""
+      "en": "For old stories, the Master knows more than I do."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "では、神社に伝わる話をひとつ。",
-      "en": ""
+      "en": "Then, one story handed down at the shrine."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "沖から、白い亀がやって来た。その背には、白い蛇がとぐろを巻いていた。",
-      "en": ""
+      "en": "A white turtle came in from the open sea. On its back, a white snake lay coiled."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "里の人は、その白蛇を祀った……白子神社には、そう伝わっています。",
-      "en": ""
+      "en": "The villagers enshrined that white snake... So it is told at Shirako Shrine."
      }
     }
    ],
@@ -434,14 +434,14 @@
     {
      "text": {
       "ja": "続きは？",
-      "en": ""
+      "en": "And then?"
      },
      "next": "old_2"
     },
     {
      "text": {
       "ja": "本当の話？",
-      "en": ""
+      "en": "Is that true?"
      },
      "next": "old_2"
     }
@@ -453,21 +453,21 @@
      "who": "otter",
      "text": {
       "ja": "ここからは、このバーだけの話ね。",
-      "en": ""
+      "en": "From here on, it's a story only this bar tells."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "白蛇はときどき、夜の浜に鱗を一枚だけ落としていくんだ。",
-      "en": ""
+      "en": "Every now and then, the white snake leaves a single scale on the beach at night."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "今夜は{moon}。……ほら、ひとつ見つけておいたよ。",
-      "en": ""
+      "en": "Tonight's moon is {moon}. ...Look, I found one for you."
      }
     }
    ],
@@ -477,21 +477,21 @@
      "who": "otter",
      "text": {
       "ja": "コースターの裏に、神社の話と、ぼくの話を分けて書いておいたよ。",
-      "en": ""
+      "en": "On the back of the coaster, I wrote the shrine's story and my story separately."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "……",
-      "en": ""
+      "en": "..."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "その鱗は、大事にしてあげてください。",
-      "en": ""
+      "en": "Please take good care of that scale."
      }
     }
    ],
@@ -503,14 +503,14 @@
      "who": "otter",
      "text": {
       "ja": "うん。いいよ。",
-      "en": ""
+      "en": "Sure. Let's."
      }
     },
     {
      "who": "narr",
      "text": {
       "ja": "（波の音だけが、しばらく続く）",
-      "en": ""
+      "en": "(For a while, there is only the sound of the waves.)"
      }
     }
    ],
@@ -518,14 +518,14 @@
     {
      "text": {
       "ja": "もう少しだけ",
-      "en": ""
+      "en": "A little longer"
      },
      "next": "sea_2"
     },
     {
      "text": {
       "ja": "話を聞かせて",
-      "en": ""
+      "en": "Tell me a story"
      },
      "next": "hub"
     }
@@ -537,14 +537,14 @@
      "who": "narr",
      "text": {
       "ja": "（沖のほうで、灯りがひとつ揺れている）",
-      "en": ""
+      "en": "(Far out at sea, a single light is swaying.)"
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "今夜は{moon}だね。",
-      "en": ""
+      "en": "The moon is {moon} tonight."
      }
     }
    ],
@@ -552,14 +552,14 @@
     {
      "text": {
       "ja": "うん",
-      "en": ""
+      "en": "Yeah"
      },
      "next": "hub"
     },
     {
      "text": {
       "ja": "そろそろ帰ります",
-      "en": ""
+      "en": "I should get going"
      },
      "next": "leave"
     }
@@ -571,14 +571,14 @@
      "who": "otter",
      "text": {
       "ja": "またおいで。窓の外の町も、よかったら地図で歩いてみて。",
-      "en": ""
+      "en": "Come again. If you like, take a walk through the town outside the window on the map."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "おやすみなさい。",
-      "en": ""
+      "en": "Good night."
      }
     }
    ],
@@ -590,28 +590,28 @@
      "who": "otter",
      "text": {
       "ja": "白子町？ 千葉県の九十九里浜にある、朝日がきれいな町だよ。",
-      "en": ""
+      "en": "Shirako? It's a town on Kujukuri Beach in Chiba, with beautiful sunrises."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "東京から車で約1時間半。黄金色の温泉が湧く、小さな海辺の町なんだ。",
-      "en": ""
+      "en": "About an hour and a half by car from Tokyo. A small seaside town with golden hot springs."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "白い蛇と亀の、不思議な言い伝えもあるんだよ。",
-      "en": ""
+      "en": "There's a mysterious legend about a white snake and a turtle, too."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "くわしいことは、このカードに書いておいたよ。",
-      "en": ""
+      "en": "I wrote down the details on this card."
      }
     }
    ],
@@ -624,7 +624,7 @@
      "who": "otter",
      "text": {
       "ja": "左の壁の額は、白子町の地図。窓の外の町を、歩くように見られるよ。",
-      "en": ""
+      "en": "The frame on the left wall is a map of Shirako. You can stroll the town outside the window."
      },
      "focus": "map"
     },
@@ -632,7 +632,7 @@
      "who": "otter",
      "text": {
       "ja": "本の山は、町の本棚。聞いた話のコースターと、白子町のことがしまってある。",
-      "en": ""
+      "en": "The books are the town bookshelf. Your story coasters and notes on Shirako are kept there."
      },
      "focus": "books"
     },
@@ -640,7 +640,7 @@
      "who": "otter",
      "text": {
       "ja": "レコードプレイヤーでは、店の曲を選んで聴けるよ。",
-      "en": ""
+      "en": "On the record player, you can choose and listen to the bar's songs."
      },
      "focus": "player"
     },
@@ -648,7 +648,7 @@
      "who": "otter",
      "text": {
       "ja": "窓は、ただ海をながめたいときに。押すと、文字が消えるよ。",
-      "en": ""
+      "en": "The window is for when you just want to gaze at the sea. Tap it and the words disappear."
      },
      "focus": "window"
     },
@@ -656,7 +656,7 @@
      "who": "otter",
      "text": {
       "ja": "伝言板では、町の話を集めてるんだ。知ってることがあったら、教えてね。",
-      "en": ""
+      "en": "On the message board, we're collecting stories about the town. If you know something, please tell us."
      },
      "focus": "board"
     },
@@ -664,14 +664,14 @@
      "who": "otter",
      "text": {
       "ja": "それと、カウンターには、ときどき新しい品が届くの。話は少しずつ増えていくから、また来てね。",
-      "en": ""
+      "en": "And now and then, new things arrive at the counter. The stories grow little by little, so come again."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "光っているものは、いつでも押していいからね。お店の案内は、右上の「？」からもう一度見られるよ。",
-      "en": ""
+      "en": "You can tap anything that's glowing, anytime. You can see this tour again from the \"?\" at the top right."
      },
      "focus": "info"
     },
@@ -679,7 +679,7 @@
      "who": "otter",
      "text": {
       "ja": "さて、どうしましょうか。",
-      "en": ""
+      "en": "So, what shall we do?"
      }
     }
    ],
@@ -692,7 +692,7 @@
      "who": "otter",
      "text": {
       "ja": "これ？ たまねぎ。……でも、ちょっと特別なの。",
-      "en": ""
+      "en": "This? An onion. ...But a little special."
      }
     }
    ],
@@ -700,14 +700,14 @@
     {
      "text": {
       "ja": "たまねぎ？",
-      "en": ""
+      "en": "An onion?"
      },
      "next": "onion_2"
     },
     {
      "text": {
       "ja": "特別って？",
-      "en": ""
+      "en": "Special how?"
      },
      "next": "onion_2"
     }
@@ -720,21 +720,21 @@
      "who": "master",
      "text": {
       "ja": "白子の畑は、海のミネラルを含んだ土なんだそうです。",
-      "en": ""
+      "en": "The fields of Shirako have soil rich in minerals from the sea, I'm told."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "そこで育つたまねぎは、肉厚で、甘い。春の終わりから五月にかけての、限られた時期だけのものです。",
-      "en": ""
+      "en": "Onions grown there are thick and sweet. They're only around for a short time, from late spring into May."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "果物みたいに甘いんだって。ちょっと不思議でしょ？",
-      "en": ""
+      "en": "They say they're as sweet as fruit. Strange, right?"
      }
     }
    ],
@@ -744,7 +744,7 @@
      "who": "otter",
      "text": {
       "ja": "話のしるしに、コースターを置いておいたよ。五月になったら、本物で確かめてみて。",
-      "en": ""
+      "en": "I left you a coaster as a keepsake of the story. When May comes, try the real thing."
      }
     }
    ],
@@ -757,14 +757,14 @@
      "who": "otter",
      "text": {
       "ja": "これはね、浜で拾ったテニスボール。",
-      "en": ""
+      "en": "This one? A tennis ball I picked up on the beach."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "この町では、ボールがときどき、海まで転がってくるんだ。……なんてね。",
-      "en": ""
+      "en": "In this town, balls sometimes roll all the way to the sea. ...Just kidding."
      }
     }
    ],
@@ -772,14 +772,14 @@
     {
      "text": {
       "ja": "どうして？",
-      "en": ""
+      "en": "Why?"
      },
      "next": "tennis_2"
     },
     {
      "text": {
       "ja": "テニス？",
-      "en": ""
+      "en": "Tennis?"
      },
      "next": "tennis_2"
     }
@@ -792,21 +792,21 @@
      "who": "master",
      "text": {
       "ja": "町には、およそ三百四十面のテニスコートがあるそうです。",
-      "en": ""
+      "en": "There are said to be about 340 tennis courts in town."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "暖かい土地なので、テニスやサッカーの合宿の人たちが、たくさん来るんですよ。",
-      "en": ""
+      "en": "It's a warm place, so lots of people come for tennis and soccer training camps."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "夏の夜はね、遠くでボールの音がする気がする。",
-      "en": ""
+      "en": "On summer nights, I feel like I can hear balls being hit far away."
      }
     }
    ],
@@ -816,7 +816,7 @@
      "who": "otter",
      "text": {
       "ja": "これも、コースターにしておいたよ。",
-      "en": ""
+      "en": "I made this one into a coaster, too."
      }
     }
    ],
@@ -829,7 +829,7 @@
      "who": "otter",
      "text": {
       "ja": "この貝がら、どこで見つけたと思う？",
-      "en": ""
+      "en": "Where do you think I found this shell?"
      }
     }
    ],
@@ -837,14 +837,14 @@
     {
      "text": {
       "ja": "海？",
-      "en": ""
+      "en": "The sea?"
      },
      "next": "shell_2"
     },
     {
      "text": {
       "ja": "どこ？",
-      "en": ""
+      "en": "Where?"
      },
      "next": "shell_2"
     }
@@ -857,28 +857,28 @@
      "who": "otter",
      "text": {
       "ja": "海じゃないの。町のずっと西、田んぼのほう。",
-      "en": ""
+      "en": "Not the sea. Way out on the west side of town, by the rice paddies."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "ずっと昔、縄文のころ。町の西の関のあたりは、ちょうど海岸線だったと、町の本にあります。",
-      "en": ""
+      "en": "Long ago, in the Jomon era, Seki in the west of town was right on the shoreline, says the town's book."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "白子町の大半は、海か、潟湖だったと考えられているそうです。",
-      "en": ""
+      "en": "Most of Shirako is thought to have been sea or lagoon back then."
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "田んぼの下に、昔の海が眠ってるんだね。",
-      "en": ""
+      "en": "So an old sea is sleeping under the rice paddies."
      }
     }
    ],
@@ -888,7 +888,7 @@
      "who": "otter",
      "text": {
       "ja": "コースターの裏に、町の本の話を書いておいたよ。",
-      "en": ""
+      "en": "I wrote what the town's book says on the back of the coaster."
      }
     }
    ],
@@ -901,56 +901,56 @@
      "who": "narr",
      "text": {
       "ja": "（店の灯りが、ひとつ落ちた。奥から、マスターが出てくる）",
-      "en": ""
+      "en": "(One of the bar's lights goes out. The Master comes out from the back.)"
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "……五つ目、ですね。",
-      "en": ""
+      "en": "...That makes five, doesn't it."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "少しだけ、わたしの話をしましょうか。",
-      "en": ""
+      "en": "Shall I tell you a little about myself?"
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "この店の灯りは、いつ消えても、おかしくないものなんです。地図にはのらない店ですから。",
-      "en": ""
+      "en": "The lights of this bar could go out at any time. It's a place that isn't on any map, after all."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "でも、誰かが話を聞きに来るたびに、灯りが、ひとつ戻る。",
-      "en": ""
+      "en": "But each time someone comes to hear a story, one light comes back."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "……昔、浜で、白いものに助けられたことがありましてね。その話は、また今度。",
-      "en": ""
+      "en": "...Long ago, on the beach, I was saved by something white. But that's a story for another time."
      }
     },
     {
      "who": "narr",
      "text": {
       "ja": "（灯りが戻る）",
-      "en": ""
+      "en": "(The light comes back.)"
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "マスターが自分の話をするの、はじめて聞いた……。",
-      "en": ""
+      "en": "That's the first time I've heard the Master's own story..."
      }
     }
    ],
@@ -963,49 +963,49 @@
      "who": "narr",
      "text": {
       "ja": "（店の灯りが、ふたつ落ちた。奥から、マスターが出てくる）",
-      "en": ""
+      "en": "(Two of the bar's lights go out. The Master comes out from the back.)"
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "……十枚目、ですね。よく、通ってくださいました。",
-      "en": ""
+      "en": "...That makes ten. Thank you for coming so often."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "前に、浜で白いものに助けられた、とお話ししましたね。",
-      "en": ""
+      "en": "I once told you I was saved by something white on the beach."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "若いころ、霧の濃い晩に、夜の浜で帰り道を見うしなったことがあるんです。波の音ばかりで、どちらが海かも分からない。",
-      "en": ""
+      "en": "When I was young, I lost my way on the beach one foggy night. Only the sound of waves; I couldn't tell where the sea was."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "そのとき、足もとで、白いものが一枚だけ、月の光みたいに光っていました。",
-      "en": ""
+      "en": "Then, at my feet, one white thing was shining, like moonlight."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "拾って顔を上げたら、霧の向こうに、小さな灯りがひとつ。……この店の灯りでした。",
-      "en": ""
+      "en": "I picked it up and looked up, and beyond the fog was a single small light. ...The light of this bar."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "わたしがここで灯りの番をしているのは、たぶん、そのときのお礼なんでしょう。",
-      "en": ""
+      "en": "I suppose I keep watch over the lights here as a way of saying thank you for that night."
      }
     },
     {
@@ -1015,28 +1015,28 @@
      },
      "text": {
       "ja": "……それって、もしかして、あの鱗と同じ……？",
-      "en": ""
+      "en": "...Wait, could that have been the same as that scale...?"
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "さあ、どうでしょう。……拾ったものが何だったのかは、また今度。",
-      "en": ""
+      "en": "Who knows. ...What it was that I picked up, I'll tell you another time."
      }
     },
     {
      "who": "narr",
      "text": {
       "ja": "（灯りが戻る）",
-      "en": ""
+      "en": "(The lights come back.)"
      }
     },
     {
      "who": "otter",
      "text": {
       "ja": "マスター、ずっと前から、ここにいたんだね……。",
-      "en": ""
+      "en": "So the Master has been here for a long, long time..."
      }
     }
    ],
@@ -1048,7 +1048,7 @@
      "who": "otter",
      "text": {
       "ja": "うん、わかった。光っているものは、いつでも押していいからね。案内は、右上の「？」からまた見られるよ。",
-      "en": ""
+      "en": "Okay, got it. You can tap anything that's glowing, anytime. You can see the tour again from the \"?\" at the top right."
      }
     }
    ],
@@ -1060,7 +1060,7 @@
    "id": "golden_vial",
    "choice": {
     "ja": "金色の小瓶",
-    "en": ""
+    "en": "The golden vial"
    },
    "start": "vial_1"
   },
@@ -1068,7 +1068,7 @@
    "id": "old_float",
    "choice": {
     "ja": "丸いガラスの玉",
-    "en": ""
+    "en": "The round glass ball"
    },
    "start": "float_1"
   },
@@ -1076,7 +1076,7 @@
    "id": "sweet_onion",
    "choice": {
     "ja": "つやつやの、たまねぎ？",
-    "en": ""
+    "en": "A shiny... onion?"
    },
    "start": "onion_1"
   },
@@ -1084,7 +1084,7 @@
    "id": "tennis_ball",
    "choice": {
     "ja": "古いテニスボール",
-    "en": ""
+    "en": "The old tennis ball"
    },
    "start": "tennis_1"
   },
@@ -1092,7 +1092,7 @@
    "id": "small_shell",
    "choice": {
     "ja": "小さな貝がら",
-    "en": ""
+    "en": "The small shell"
    },
    "start": "shell_1"
   }
