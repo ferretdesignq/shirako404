@@ -30,6 +30,7 @@ const PAIR = { otterX: 96, otterScale: 0.82, masterX: 178, masterY: 68 }; // 並
 // 2人が並ぶと、カウンターの上の本とランプより前に出てしまうので、描いたあとで店の絵から戻す
 const FRONT = [[52, 131, 99, 150], [287, 104, 316, 150]];
 let masterHere = false;          // 背景に描かれた月の範囲
+let masterVisit = false;          // マスターの話のあいだだけ、奥から出てきて隣に立つ
 const IMG = ['bg', 'ov', 'm_base', 'm_blink', 'm_talk', 'f_base', 'f_blink', 'f_smile', 'f_small', 'f_open', ...Array.from({ length: 10 }, (_, i) => 'w' + i)];
 
 let UI, SCRIPT, ITEMS, MUSIC, BOARD, responder, lang;
@@ -239,6 +240,8 @@ function nextLine() {
   cur = queue.shift();
   if (!cur) { anim.talking = false; setFocus(null); const d = onQueueDone; onQueueDone = null; d && d(); return; }
   const who = SCRIPT.cast[cur.who] || {};
+  // マスターの話（奥から出てくる場面）では、最初のセリフから姿を見せる
+  if (cur.who === 'master' && !masterHere && document.body.classList.contains('masterTime')) { masterHere = true; masterVisit = true; }
   nameEl.textContent = cur.who === 'master' && masterHere ? tr(UI.masterSays) : tr(who.name); // 姿が見える夜は「奥の声」ではない
   if (cur.focus) { const order = ['map', 'books', 'player', 'window', 'board'], i = order.indexOf(cur.focus); if (i >= 0) nameEl.textContent += '　' + tr(UI.guideStep).replace('{n}', i + 1).replace('{all}', order.length); }
   msgEl.className = 'msg' + (cur.who === 'narr' ? ' narr' : '');
@@ -313,6 +316,7 @@ async function play(id) {
   if (id === 'hub') { const m = pendingMaster(); if (m) { store.see(m.node); id = m.node; } }
   const node = await responder.node(id, { items: store.state().items });
   document.body.classList.toggle('masterTime', !!node.special);
+  if (!node.special && masterVisit) { masterHere = false; masterVisit = false; } // 話が終わったら奥へ戻る
   setChoices([]);
   anim.item = node.show || null;
   const choices = [...(node.pool ? poolChoices() : []), ...(node.choices || [])].filter(c => cond(c.if));
@@ -400,15 +404,18 @@ function openCard(it, opt = {}) {
   const pl = it.placeId && town.place(it.placeId);
   if (pl) meta.append(linkBtn(tr(UI.seeOnMap), () => { closePanels(); town.openMap(pl.id); }));
   const tk = it.song && (MUSIC.tracks || []).find(x => x.id === it.song);
-  if (it.id !== 'about') meta.append(linkBtn(tk ? tr(UI.listen) + colon() + tr(tk.title) : tr(UI.song) + colon() + tr(UI.songPending), () => { if (tk) { closePanels(); openRecords(tk.id); } }));
-  body.append(meta);
+  // 曲があるカードにだけ曲の行を出す（曲が増えたら music.json と items.json の song で自動で出る）
+  if (it.id !== 'about' && tk) meta.append(linkBtn(tr(UI.listen) + colon() + tr(tk.title), () => { closePanels(); openRecords(tk.id); }));
+  if (meta.children.length) body.append(meta);
   cardBackFn = opt.onBack || null;
   $('cardBack').textContent = tr(cardBackFn ? UI.close : UI.back);
   $('card').hidden = false;
   $('card').querySelector('.panel').scrollTop = 0; $('cardBack').focus({ preventScroll: true });
 }
-$('cardBack').onclick = () => { $('card').hidden = true; const f = cardBackFn; cardBackFn = null; if (f) f(); else openShelf(); };
-function closePanels() { ['shelf', 'card', 'records', 'info', 'board'].forEach(id => { $(id).hidden = true; }); }
+// 会話の途中で開いたカードは、どの閉じ方でも会話の続きに戻す（外側を押す・地図へ・レコードへでも止まらない）
+function closeCard(orElse) { $('card').hidden = true; const f = cardBackFn; cardBackFn = null; if (f) f(); else if (orElse) orElse(); }
+$('cardBack').onclick = () => closeCard(openShelf);
+function closePanels() { ['shelf', 'records', 'info', 'board'].forEach(id => { $(id).hidden = true; }); closeCard(); }
 
 // ---- 町の本棚（本の山）：場所の一覧と、聞いた話のコースター ----
 function openShelf() {
@@ -429,7 +436,7 @@ function openShelf() {
   $('shelf').hidden = false; $('shelfClose').focus({ preventScroll: true });
 }
 $('shelfClose').onclick = () => { $('shelf').hidden = true; };
-['shelf', 'card', 'records', 'board'].forEach(id => $(id).addEventListener('click', e => { if (e.target.id === id) $(id).hidden = true; }));
+['shelf', 'card', 'records', 'board'].forEach(id => $(id).addEventListener('click', e => { if (e.target.id === id) { if (id === 'card') closeCard(); else $(id).hidden = true; } }));
 
 // ---- レコード棚 ----
 function openRecords(focusId) {
@@ -655,7 +662,7 @@ function enter() {
   $('door').hidden = true; document.body.classList.add('inside');
   const first = store.state().visits === 0;
   // マスターがカウンターに立つのは、満月の夜と、はじめての夜（はじめての人は必ず一度会える）
-  masterHere = moon.nameIndex() === 4 || first;
+  masterHere = moon.nameIndex() === 4 || first; masterVisit = false;
   store.visit(); anim.coaster = null; leaveSea(); closePeek(); tonightPick = null;
   play(first ? SCRIPT.start.first : SCRIPT.start.return);
   // はじめての夜だけ、「このバーについて」を一度案内する

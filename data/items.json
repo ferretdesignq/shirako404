@@ -17,7 +17,7 @@
      "kind": "creation",
      "text": {
       "ja": "小瓶は、このバーの見立てです。中身を飲むものではありません。",
-      "en": "The vial is a fictional representation created for this bar. Its contents are not meant to be drunk."
+      "en": "The vial is part of the bar's fiction. Its contents are not meant to be drunk."
      }
     },
     {
@@ -106,7 +106,7 @@
      "kind": "fact",
      "text": {
       "ja": "九十九里の地曳網漁場は日本最大の漁場で、ここでとれたいわしの干鰯（ほしか）は、各地の畑の肥料として全国に流れました。",
-      "en": "The Kujukuri beach-seine grounds were the largest in Japan, and the dried sardines (hoshika) caught here were shipped all over the country as fertilizer for fields."
+      "en": "The Kujukuri beach-seine grounds were the largest in Japan. Sardines caught here were dried to make hoshika, a fertilizer shipped to fields across the country."
      },
      "source": {
       "title": "『白子町史』（1965年）序五ページ",
@@ -211,7 +211,7 @@
      "kind": "creation",
      "text": {
       "ja": "このたまねぎは、このバーの見立てです。",
-      "en": "This particular onion is a fictional representation created for this bar."
+      "en": "This particular onion is part of the bar's fiction."
      }
     },
     {

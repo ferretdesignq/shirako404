@@ -256,7 +256,7 @@
      "who": "otter",
      "text": {
       "ja": "地面のずっと下から汲み上げた水には、ヨウ素っていう成分がたくさん含まれているんだって。",
-      "en": "They say the water from deep underground is rich in iodine."
+      "en": "They say the water pumped up from deep underground is rich in something called iodine."
      }
     }
    ],
@@ -383,7 +383,7 @@
      "who": "otter",
      "text": {
       "ja": "海のものが、遠くの畑に行くの。ふしぎだね。",
-      "en": "Something from the sea ends up in fields far away. Isn't that strange?"
+      "en": "Something from the sea ends up in fields far away. Isn't that something?"
      }
     }
    ],
@@ -590,7 +590,7 @@
      "who": "otter",
      "text": {
       "ja": "白子町？ 千葉県の九十九里浜にある、朝日がきれいな町だよ。",
-      "en": "Shirako? It's a town on Kujukuri Beach in Chiba, with beautiful sunrises."
+      "en": "Shirako? It's a town along Kujukuri Beach in Chiba, with beautiful sunrises."
      }
     },
     {
@@ -632,7 +632,7 @@
      "who": "otter",
      "text": {
       "ja": "本の山は、町の本棚。聞いた話のコースターと、白子町のことがしまってある。",
-      "en": "That pile of books is the Town Bookshelf. It keeps the coasters from stories you've heard, and notes on Shirako."
+      "en": "That pile of books is the Town Bookshelf. You'll find your coasters there, plus notes on Shirako."
      },
      "focus": "books"
     },
@@ -726,7 +726,7 @@
     {
      "who": "master",
      "text": {
-      "ja": "そこで育つたまねぎは、肉厚で、甘い。春の終わりから五月にかけての、限られた時期だけのものです。",
+      "ja": "そこで育つたまねぎは、肉厚で、甘い。四月の終わりから五月にかけての、限られた時期だけのものです。",
       "en": "The onions grown there have thick, sweet layers. They're only in season for a short time, from late April through May."
      }
     },
@@ -734,7 +734,7 @@
      "who": "otter",
      "text": {
       "ja": "果物みたいに甘いんだって。ちょっと不思議でしょ？",
-      "en": "They say they're as sweet as fruit. Strange, right?"
+      "en": "They say they're as sweet as fruit. Surprising, isn't it?"
      }
     }
    ],
@@ -950,7 +950,7 @@
      "who": "otter",
      "text": {
       "ja": "マスターが自分の話をするの、はじめて聞いた……。",
-      "en": "The Master telling a personal story... I've never heard that before."
+      "en": "The Master sharing a personal story... That's a first."
      }
     }
    ],
@@ -991,14 +991,14 @@
      "who": "master",
      "text": {
       "ja": "そのとき、足もとで、白いものが一枚だけ、月の光みたいに光っていました。",
-      "en": "Then, at my feet, I saw one small white piece, shining like moonlight."
+      "en": "Then I noticed something white at my feet. Just one, shining like moonlight."
      }
     },
     {
      "who": "master",
      "text": {
       "ja": "拾って顔を上げたら、霧の向こうに、小さな灯りがひとつ。……この店の灯りでした。",
-      "en": "I picked it up and looked up, and beyond the fog was a single small light. ...The light of this bar."
+      "en": "When I picked it up and looked up, I saw a single small light beyond the fog. ...The light of this bar."
      }
     },
     {
@@ -1015,7 +1015,7 @@
      },
      "text": {
       "ja": "……それって、もしかして、あの鱗と同じ……？",
-      "en": "...Wait, could that have been the same as that scale...?"
+      "en": "...Wait, was it the same as that scale...?"
      }
     },
     {
