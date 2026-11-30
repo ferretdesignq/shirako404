@@ -24,8 +24,13 @@ const HOT = {
 };
 // 押せる物のしるし（光の粒）を置く位置
 const SPARK = { map: [47, 79], books: [96, 132], player: [133, 138], window: [338, 22] };
-const MOON_BOX = [386, 29, 403, 46];          // 背景に描かれた月の範囲
-const IMG = ['bg', 'ov', 'f_base', 'f_blink', 'f_smile', 'f_small', 'f_open', ...Array.from({ length: 10 }, (_, i) => 'w' + i)];
+const MOON_BOX = [386, 29, 403, 46];
+// マスターがいる夜（満月の夜と、はじめての夜）：しーらっこは左に寄り、右にマスターが並ぶ
+const PAIR = { otterX: 84, masterX: 178, masterY: 68 };
+// 2人が並ぶと、カウンターの上の本とランプより前に出てしまうので、描いたあとで店の絵から戻す
+const FRONT = [[52, 131, 99, 150], [287, 104, 316, 150]];
+let masterHere = false;          // 背景に描かれた月の範囲
+const IMG = ['bg', 'ov', 'm_base', 'm_blink', 'm_talk', 'f_base', 'f_blink', 'f_smile', 'f_small', 'f_open', ...Array.from({ length: 10 }, (_, i) => 'w' + i)];
 
 let UI, SCRIPT, ITEMS, MUSIC, BOARD, responder, lang;
 const IM = {};
@@ -51,7 +56,7 @@ const fill = s => s.replace(/\{moon\}/g, moonName());
 // ---- 描画 ----
 const cv = $('c'), ctx = cv.getContext('2d');
 ctx.imageSmoothingEnabled = false;
-let anim = { talking: false, smileUntil: 0, blinkUntil: 0, nextBlink: 0, wave: null, item: null, coaster: null };
+let anim = { mTalking: false, mBlinkUntil: 0, mNextBlink: 0, talking: false, smileUntil: 0, blinkUntil: 0, nextBlink: 0, wave: null, item: null, coaster: null };
 let hoverHot = null, seaMode = false, peekKey = null, focusKey = null;
 let focusFrom = 0;
 function setFocus(k) { if (k !== focusKey) focusFrom = performance.now(); focusKey = k; document.body.classList.toggle('guiding', !!k); document.querySelectorAll('#places button').forEach(b => b.classList.toggle('focus', b.dataset.k === k)); }
@@ -73,12 +78,25 @@ function drawFrame(t) {
     if (t < anim.blinkUntil && !anim.talking) f = 'blink';
     key = 'f_' + f;
   }
+  const ox = masterHere ? PAIR.otterX : G.OX;
   ctx.save(); ctx.beginPath(); ctx.rect(0, 0, G.GW, G.CY); ctx.clip();
-  ctx.drawImage(IM[key] || IM.f_base, G.OX, G.OY);
+  ctx.drawImage(IM[key] || IM.f_base, ox, G.OY);
+  // マスター（話すときは口が開き、ときどきまばたき）
+  if (masterHere) {
+    let m = 'm_base';
+    if (anim.mTalking && Math.floor(t / 160) % 2 === 0) m = 'm_talk';
+    if (t > anim.mNextBlink) { anim.mBlinkUntil = t + 180; anim.mNextBlink = t + 2600 + Math.random() * 3800; }
+    if (t < anim.mBlinkUntil) m = 'm_blink';
+    ctx.drawImage(IM[m], PAIR.masterX, PAIR.masterY);
+  }
   ctx.restore();
   const sg = ctx.createLinearGradient(0, G.CY - 6, 0, G.CY);
   sg.addColorStop(0, 'rgba(12,6,24,0)'); sg.addColorStop(1, 'rgba(12,6,24,0.5)');
-  ctx.fillStyle = sg; ctx.fillRect(G.OX, G.CY - 6, 99, 6);
+  ctx.fillStyle = sg; ctx.fillRect(ox, G.CY - 6, 99, 6);
+  if (masterHere) {
+    ctx.fillRect(PAIR.masterX, G.CY - 6, IM.m_base.width, 6);
+    FRONT.forEach(([x0, y0, x1, y1]) => ctx.drawImage(IM.bg, x0, y0, x1 - x0, y1 - y0, x0, y0, x1 - x0, y1 - y0));
+  }
 
   // ランタンとライトのゆらぎ
   const k = G.GW / 1672, fl = 0.5 + 0.5 * Math.sin(t / 260) + 0.25 * Math.sin(t / 97);
@@ -218,12 +236,12 @@ function nextLine() {
   cur = queue.shift();
   if (!cur) { anim.talking = false; setFocus(null); const d = onQueueDone; onQueueDone = null; d && d(); return; }
   const who = SCRIPT.cast[cur.who] || {};
-  nameEl.textContent = tr(who.name);
+  nameEl.textContent = cur.who === 'master' && masterHere ? tr(UI.masterSays) : tr(who.name); // 姿が見える夜は「奥の声」ではない
   if (cur.focus) { const order = ['map', 'books', 'player', 'window', 'board'], i = order.indexOf(cur.focus); if (i >= 0) nameEl.textContent += '　' + tr(UI.guideStep).replace('{n}', i + 1).replace('{all}', order.length); }
   msgEl.className = 'msg' + (cur.who === 'narr' ? ' narr' : '');
   cur.full = fill(tr(cur.text)); shown = 0; msgEl.textContent = '';
   setFocus(cur.focus || null);
-  anim.talking = cur.who === 'otter';
+  anim.talking = cur.who === 'otter'; anim.mTalking = cur.who === 'master' && masterHere;
   layout();
 }
 function typeStep(t) {
@@ -235,7 +253,7 @@ function typeStep(t) {
 function finishLine() {
   msgEl.textContent = cur.full; shown = cur.full.length;
   if (anim.talking) anim.smileUntil = performance.now() + 900;
-  anim.talking = false; waitingTap = true;
+  anim.talking = false; anim.mTalking = false; waitingTap = true;
   // 最後のセリフで選択肢が出る場合は、タップを待たずに出す
   if (!queue.length && pendingChoices) { const d = onQueueDone; onQueueDone = null; d && d(); return; }
   moreEl.hidden = false;
@@ -633,6 +651,8 @@ $('btnLang').onclick = () => { lang = lang === 'ja' ? 'en' : 'ja'; store.set('la
 function enter() {
   $('door').hidden = true; document.body.classList.add('inside');
   const first = store.state().visits === 0;
+  // マスターがカウンターに立つのは、満月の夜と、はじめての夜（はじめての人は必ず一度会える）
+  masterHere = moon.nameIndex() === 4 || first;
   store.visit(); anim.coaster = null; leaveSea(); closePeek(); tonightPick = null;
   play(first ? SCRIPT.start.first : SCRIPT.start.return);
   // はじめての夜だけ、「このバーについて」を一度案内する
