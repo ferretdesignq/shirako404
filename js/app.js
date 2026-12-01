@@ -665,6 +665,10 @@ function applyLang() {
   $('resetYes').textContent = tr(UI.resetYes); $('resetNo').textContent = tr(UI.resetNo);
   document.querySelectorAll('#places button').forEach(b => { b.querySelector('span').textContent = tr(UI['place_' + b.dataset.k]); });
   town.setLang(lang);
+  { // 画面下の案内：英語のときは template#footEn の中身に差し替える（日本語は index.html のまま）
+    const f = document.querySelector('.siteFoot'), t = $('footEn');
+    if (f && t) { f.dataset.ja ??= f.innerHTML; f.innerHTML = lang === 'en' ? t.innerHTML : f.dataset.ja; }
+  }
   $('shelfClose').textContent = tr(UI.close); $('cardBack').textContent = tr(UI.back);
   $('moonLabel').textContent = tr(UI.moonLabel) + (lang === 'en' ? ': ' : '：') + moonName();
   longest = Object.values(SCRIPT.nodes).flatMap(n => [...(n.lines || []), ...(n.after || [])]).map(l => fill(tr(l.text))).reduce((a, b) => (b.length > a.length ? b : a), '');
