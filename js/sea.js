@@ -36,16 +36,25 @@ export function start(canvas, moonPhase) {
   cols = Math.ceil(r.width / DOT); rows = Math.ceil(r.height / DOT);
   cv.width = cols; cv.height = rows;
   cv.style.width = cols * DOT + 'px'; cv.style.height = rows * DOT + 'px';
+  setup();
+  stop();
+  const tick = () => draw(performance.now());
+  tick();
+  if (!reduce) timer = setInterval(tick, 85);
+}
+// 告知動画用：大きさを決めた canvas に、決まった時刻（ms）の1コマだけ描く（タイマーは使わない）
+export function renderAt(canvas, moonPhase, tMs) {
+  if (cv !== canvas || cols !== canvas.width || rows !== canvas.height) { stop(); cv = canvas; cols = canvas.width; rows = canvas.height; setup(); }
+  phase = moonPhase; reduce = false;
+  draw(tMs);
+}
+function setup() {
   ctx = cv.getContext('2d'); img = ctx.createImageData(cols, rows);
   cloudMask = new Uint8Array(cols * rows);
   // 明るい星（十字に光る）の場所を決めておく
   stars = [];
   const n = Math.round(cols * rows * 0.0009) + 3;
   for (let i = 0; i < n; i++) stars.push({ x: Math.floor(hash(i, 7) * cols), y: Math.floor(hash(i, 13) ** 1.6 * rows * 0.42), p: hash(i, 29) * 6.3, big: hash(i, 31) < 0.35 });
-  stop();
-  const tick = () => draw(performance.now());
-  tick();
-  if (!reduce) timer = setInterval(tick, 85);
 }
 export function stop() { if (timer) clearInterval(timer); timer = null; }
 
