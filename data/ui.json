@@ -335,8 +335,8 @@
     "en": "Clear this browser's record"
   },
   "resetQ": {
-    "ja": "聞いた話（コースター）、来た回数、地図の印を消して、はじめての夜にもどります。よろしいですか？",
-    "en": "This clears your coasters, visits and map marks, and starts again from your first night. OK?"
+    "ja": "聞いた話（コースター）、来た回数、地図の印、言語や音楽の設定を消して、はじめての夜にもどります。よろしいですか？",
+    "en": "This clears your coasters, visits, map marks and language and music settings, and starts again from your first night. OK?"
   },
   "resetYes": {
     "ja": "消す",
@@ -497,6 +497,11 @@
     "en": "Sources & site info"
   },
   "infoExtUrl": "about/",
+  "infoStory": {
+    "ja": "つくった人の話",
+    "en": "The maker's story (Japanese)"
+  },
+  "infoStoryUrl": "https://localcreativelab.com/story/",
   "soundHint": {
     "ja": "音をオンにして、お楽しみください。",
     "en": "Best enjoyed with sound on."
@@ -542,8 +547,8 @@
     "en": "Nickname on the board (optional; if blank, \"someone in town\")"
   },
   "wAgree": {
-    "ja": "内容を整えて伝言板に貼ることがあると分かりました",
-    "en": "I understand the note may be edited before it is pinned"
+    "ja": "内容を整えたり英語に訳したりして、伝言板やこの作品の紹介に載せることがあると分かりました",
+    "en": "I understand my note may be edited or translated before it is shown on the board or used to introduce this piece"
   },
   "wNote": {
     "ja": "お名前や連絡先、ほかの人が分かることは書かないでください。書いたメモは、店の外の受付（Googleフォーム）に届きます。",

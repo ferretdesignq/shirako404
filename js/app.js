@@ -47,6 +47,8 @@ function fillConcept() {
     box.append(el);
   }
   const ext = $('infoExt'); ext.hidden = !UI.infoExtUrl; ext.textContent = tr(UI.infoExt); if (UI.infoExtUrl) ext.href = UI.infoExtUrl;
+  // つくった人の話（LCL の「はじまりの話」/story/。別のサイトなので新しいタブで開く）
+  const story = $('infoStory'); story.hidden = !UI.infoStoryUrl; story.textContent = tr(UI.infoStory); if (UI.infoStoryUrl) story.href = UI.infoStoryUrl;
 }
 
 // ---- 言語 ----

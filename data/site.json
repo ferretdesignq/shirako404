@@ -1,5 +1,5 @@
 {
-  "_note": "サイト全体の情報。情報ページ（town/・about/）・検索エンジン向けの情報・llms.txt は、node tools/build_site.js でここと places.json・items.json から作る。baseUrl は公開URLが決まったら入れる（空なら canonical・sitemap・OGPのURLを出さない）。 prelaunch=true のあいだは、すべてのページに「検索に出さない（noindex）」を付ける。公開日（12/16）に false にして作り直す。",
+  "_note": "サイト全体の情報。情報ページ（town/・about/）・検索エンジン向けの情報・llms.txt は、node tools/build_site.js でここと places.json・items.json から作る。baseUrl は公開URLが決まったら入れる（空なら canonical・sitemap・OGPのURLを出さない）。 prelaunch=true のあいだは、すべてのページに「検索に出さない（noindex）」を付ける。公開日（12/16）に false にして作り直す。 cfAnalyticsToken は Cloudflare Web Analytics のトークン（いずみPのアカウントで ferretdesignq.github.io を登録したもの）。入っていれば全ページに解析の1行が入る。空にすると外れる。",
   "baseUrl": "https://ferretdesignq.github.io/shirako404",
   "name": {
     "ja": "SHIRAKO 404",
@@ -167,5 +167,6 @@
     "ja": "資料・運営情報",
     "en": "Sources & site info"
   },
-  "prelaunch": true
+  "prelaunch": true,
+  "cfAnalyticsToken": "38588929fd2e4fb18f407a198a31073d"
 }

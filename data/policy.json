@@ -1,10 +1,10 @@
 {
   "_note": "ご利用案内（/guide/）とプライバシーポリシー（/privacy/）の文章。tools/build_site.js がここから情報ページを作る。{contact} はお問い合わせ先（contact）に置きかわる。文章の確定はいずみP。 contact.url にお問い合わせフォーム（Googleフォーム）のURLを入れると、文字がリンクになる。",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "contact": {
-    "ja": "お問い合わせフォーム（準備中）",
-    "en": "Contact form (coming soon)",
-    "url": ""
+    "ja": "お問い合わせフォーム",
+    "en": "Contact form (in Japanese)",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7U4aMYsBNMmeGTyVpl9c7VDs4xOnAus46WAzJVikp-qBoNw/viewform"
   },
   "guide": {
     "title": {
@@ -23,20 +23,20 @@
         },
         "p": [
           {
-            "ja": "SHIRAKO 404 は、千葉県長生郡白子町を舞台にした、架空のバーのウェブ作品です。実在のお店ではありません。",
-            "en": "SHIRAKO 404 is a web piece about a fictional bar set in Shirako, Chosei District, Chiba. It is not a real shop."
+            "ja": "SHIRAKO 404 は、千葉県長生郡白子町を舞台にした、架空のナイトバーのWeb作品です。実在する飲食店ではありません。",
+            "en": "SHIRAKO 404 is a web piece about a fictional night bar set in Shirako, Chosei District, Chiba. It is not a real bar or restaurant."
           },
           {
-            "ja": "このバーでは、お酒も飲みものも出しません。お酒をすすめる作品ではありません。",
-            "en": "No alcohol or drinks are served, and this piece does not encourage drinking."
-          },
-          {
-            "ja": "白子町・白子町観光協会など、町や団体の公式の事業ではありません。町の正式な情報は、白子町のウェブサイトをご覧ください。",
-            "en": "This is not an official project of Shirako Town, the Shirako Tourism Association or any other body. For official information, please see the town's website."
+            "ja": "このバーで提供されるのは、お酒ではなく、町の物語です。",
+            "en": "What this bar serves isn't drinks — it's the town's stories."
           },
           {
             "ja": "無料で、登録もいりません。",
             "en": "It is free and needs no sign-up."
+          },
+          {
+            "ja": "本作品は Local Creative Lab（LCL）が独自に制作・運営するものであり、白子町や白子町観光協会などの公式事業ではありません。町の正式な情報は、白子町のウェブサイトをご覧ください。",
+            "en": "This piece is created and run independently by Local Creative Lab (LCL). It is not an official project of Shirako Town, the Shirako Tourism Association or any other body. For official information, please see the town's website."
           }
         ]
       },
@@ -84,16 +84,24 @@
             "en": "Please do not write names, contact details, addresses or anything that identifies you or anyone else. If you give a nickname, it may be shown with your note."
           },
           {
-            "ja": "次のような内容は載せません：人やお店を傷つける内容、個人が分かる内容、私有地や危ない場所への立ち入りをうながす内容、宣伝が目的の内容、ほかの人の文章や写真の書き写し。",
-            "en": "We will not show notes that hurt people or shops, identify individuals, encourage entering private or dangerous places, are mainly advertising, or copy someone else's writing or photos."
+            "ja": "町に伝わる言い伝えや昔話、うわさ話も歓迎です。確かめられない話も、作品の趣旨に合うものは「伝言板より」として、事実とは分けて載せることがあります。",
+            "en": "Local legends, old tales and rumors are welcome too. Stories that cannot be checked may still be shown, labeled “From the board” and kept apart from facts, if they suit the spirit of this piece."
+          },
+          {
+            "ja": "次のような内容は載せません：人やお店を傷つける内容（誹謗中傷）、個人やお店についての確かめられていない話を事実のように伝える内容、プライバシーを侵害する内容や個人が分かる内容、私有地や危ない場所への立ち入りをうながす内容、宣伝が目的の内容、ほかの人の文章や写真の書き写し。",
+            "en": "We will not show notes that insult or hurt people or shops, present unverified claims about a person or shop as fact, invade privacy or identify individuals, encourage entering private or dangerous places, are mainly advertising, or copy someone else's writing or photos."
           },
           {
             "ja": "載せた話は「伝言板より」として、事実と確かめたものではないことが分かるようにしています。",
             "en": "Notes that are shown are labeled “From the board”, so it is clear they are not verified facts."
           },
           {
-            "ja": "投稿された文章は、この作品の中や作品の紹介で、言葉を整えたり英語に訳したりして使わせていただきます（費用はかかりません）。載せた話を取り下げたいときは、お問い合わせください。",
-            "en": "By posting, you allow us to use your note, with light edits or an English translation, in this piece and in introductions to it, free of charge. If you want a shown note taken down, please contact us."
+            "ja": "投稿された文章の著作権は、投稿した方にあります。投稿した方は、運営者がこの作品とその紹介のために、投稿内容を無償で掲載・編集・翻訳することを許諾するものとします。編集は、読みやすくするための言葉の整えや短くすることにとどめ、話の意味は変えません。",
+            "en": "You keep the copyright to what you post. By posting, you allow the operator to publish, edit and translate it, free of charge, in this piece and in introductions to it. Edits are limited to light wording and shortening for readability; we will not change the meaning of your story."
+          },
+          {
+            "ja": "掲載された話を取り下げたいときは、お問い合わせください。",
+            "en": "If you want a shown note taken down, please contact us."
           }
         ]
       },
@@ -104,20 +112,152 @@
         },
         "p": [
           {
-            "ja": "この作品の文章・絵・曲・キャラクター（しーらっこ・マスター）の権利は、制作者にあります。無断での転載・配布・販売はご遠慮ください。",
-            "en": "The text, art, music and characters (Shiiracco and the Master) of this piece belong to their creators. Please do not repost, distribute or sell them without permission."
+            "ja": "この作品の文章・絵・曲・キャラクターなどに関する権利は、運営者またはそれぞれの権利者にあります。法令で認められる場合を除き、無断での転載・配布・販売はご遠慮ください。",
+            "en": "Rights to the text, art, music, characters and other parts of this piece belong to the operator or to their respective rights holders. Except where the law allows, please do not repost, distribute or sell them without permission."
           },
           {
             "ja": "画面のスクリーンショットを、作品名「SHIRAKO 404」を添えて SNS などで紹介していただくのは歓迎です。",
             "en": "You are welcome to share screenshots on social media with the title “SHIRAKO 404”."
           },
           {
-            "ja": "店の曲は、Local Creative Lab が Suno（Proプラン）で制作したものです。",
-            "en": "The music in the bar was made by Local Creative Lab with Suno (Pro plan)."
+            "ja": "店の音楽は、Local Creative Lab が音楽生成AI「Suno」を使って制作しています。",
+            "en": "The music in the bar is made by Local Creative Lab using the AI music generator Suno."
           },
           {
-            "ja": "地図の元データは OpenStreetMap を使っています（© OpenStreetMap contributors）。町や県の資料は、それぞれ出典を書いて引用しています。",
-            "en": "The map is based on OpenStreetMap data (© OpenStreetMap contributors). Town and prefecture materials are quoted with their sources."
+            "ja": "地図は OpenStreetMap のデータをもとに作っています（© OpenStreetMap contributors。データは Open Database License で提供されています）。町や県の資料は、それぞれ出典を書いて引用しています。",
+            "en": "The map is based on OpenStreetMap data (© OpenStreetMap contributors, available under the Open Database License). Town and prefecture materials are quoted with their sources."
+          }
+        ],
+        "links": [
+          {
+            "ja": "OpenStreetMap の著作権とライセンス（英語）",
+            "en": "OpenStreetMap copyright and license",
+            "url": "https://www.openstreetmap.org/copyright"
+          }
+        ]
+      },
+      {
+        "cls": "origin",
+        "h": {
+          "ja": "この作品の原点 ― 白子町史",
+          "en": "Where this piece began — the Shirako Town History"
+        },
+        "p": [
+          {
+            "ja": "SHIRAKO 404 は、「白子町のことをもっと知りたい」という思いから、『白子町史』を読み解き始めたことをきっかけに生まれました。",
+            "en": "SHIRAKO 404 began with a simple wish to know Shirako better, and with starting to read the Shirako Town History (Shirako Chōshi)."
+          },
+          {
+            "ja": "町の成り立ち、土地の移り変わり、人々の暮らしや文化。長い年月をかけて記録されてきた白子町の歴史は、この作品の世界を形づくる大切な資料です。マスターが語る昔の話や、コースターの裏の「史実・記録」の多くは、この町史をもとにしています。",
+            "en": "How the town came to be, how the land changed, how people lived and what they made — the history recorded over many years in this book shapes the world of this piece. Many of the old stories the Master tells, and many of the “Records” on the backs of the coasters, are based on it."
+          }
+        ],
+        "dl": [
+          [
+            {
+              "ja": "書名",
+              "en": "Title"
+            },
+            {
+              "ja": "白子町史",
+              "en": "白子町史 (Shirako Chōshi, “Shirako Town History”)"
+            }
+          ],
+          [
+            {
+              "ja": "編者",
+              "en": "Edited by"
+            },
+            {
+              "ja": "白子町史編纂委員会",
+              "en": "The Shirako Town History Compilation Committee"
+            }
+          ],
+          [
+            {
+              "ja": "発行",
+              "en": "Published by"
+            },
+            {
+              "ja": "白子町（千葉県長生郡）",
+              "en": "Shirako Town, Chiba"
+            }
+          ],
+          [
+            {
+              "ja": "発行年",
+              "en": "Year"
+            },
+            {
+              "ja": "1965年（昭和40年）8月",
+              "en": "August 1965"
+            }
+          ],
+          [
+            {
+              "ja": "執筆",
+              "en": "Written by"
+            },
+            {
+              "ja": "川戸彰（前篇第一・二章）、川村優（序説・前篇第三章、全体の統一）、牧野誠一（前篇第四・五章・後篇）",
+              "en": "Akira Kawado (Part 1, ch. 1–2), Masaru Kawamura (introduction, Part 1 ch. 3, and overall editing), Seiichi Makino (Part 1 ch. 4–5 and Part 2)"
+            }
+          ],
+          [
+            {
+              "ja": "体裁",
+              "en": "Format"
+            },
+            {
+              "ja": "24・1080・32ページ、図版・地図つき。「白子町史年表」つき",
+              "en": "24 + 1,080 + 32 pages, with plates and maps, and a chronological table"
+            }
+          ],
+          [
+            {
+              "ja": "内容",
+              "en": "Contents"
+            },
+            {
+              "ja": "前篇は序説と五章で、白子の歴史の移り変わりを、史料にもとづいてたどります。後篇は三章で、文芸、スポーツ、民俗・伝承をまとめています。町の合併十周年の記念事業として、1963年（昭和38年）から編纂されました。",
+              "en": "Part 1 (an introduction and five chapters) traces Shirako's history from local records. Part 2 (three chapters) covers literature, sports, and folklore and legends. It was compiled from 1963 to mark the tenth anniversary of the town's merger."
+            }
+          ],
+          [
+            {
+              "ja": "読める場所",
+              "en": "Where to read it"
+            },
+            {
+              "ja": "国立国会図書館デジタルコレクションに収められています（国立国会図書館の館内、または本登録した方向けの個人送信サービスで閲覧できます。個人送信は日本国内に住む方のみ）。紙の本は、全国の大学図書館などに所蔵があります。",
+              "en": "It is in the National Diet Library (NDL) Digital Collections, viewable at the NDL or through its individual digital transmission service for registered users living in Japan. Print copies are held by university libraries and others across Japan."
+            }
+          ]
+        ],
+        "p2": [
+          {
+            "ja": "この町の歴史を調べ、記録し、後の世代へ残してくださった編纂委員・執筆者の方々、そして史料を寄せられた町内外の皆さまに、心から敬意と感謝を申し上げます。",
+            "en": "We offer our deep respect and thanks to the committee members and writers who researched and recorded the history of this town and left it for later generations, and to everyone, in and beyond the town, who contributed records to it."
+          },
+          {
+            "ja": "この作品は LCL が独自に制作したもので、白子町や町史の編纂に関わった方々が制作に協力・監修したものではありません。店での会話や物語には、町史の記述をもとにした LCL の解釈や創作が含まれます。",
+            "en": "This piece was made independently by LCL. Shirako Town and the people involved in the town history did not take part in or supervise its making. The conversations and stories at the bar include LCL's own interpretations and fiction based on the book."
+          },
+          {
+            "ja": "SHIRAKO 404 が、『白子町史』や白子町の歴史そのものに興味を持つきっかけになればうれしいです。",
+            "en": "We hope SHIRAKO 404 becomes a way into the Shirako Town History, and into the history of Shirako itself."
+          }
+        ],
+        "links": [
+          {
+            "ja": "国立国会図書館デジタルコレクション『白子町史』",
+            "en": "“Shirako Chōshi” in the NDL Digital Collections",
+            "url": "https://dl.ndl.go.jp/pid/3043735"
+          },
+          {
+            "ja": "CiNii Books（所蔵している図書館）",
+            "en": "CiNii Books (libraries holding it)",
+            "url": "https://ci.nii.ac.jp/ncid/BN07692203"
           }
         ]
       },
@@ -140,12 +280,16 @@
         },
         "p": [
           {
-            "ja": "内容は、できるだけ正しく保つよう努めていますが、その正しさや新しさを保証するものではありません。この作品の情報を使ったことで起きたことについて、運営者は責任を負いかねます。",
-            "en": "We do our best to keep the content correct, but cannot guarantee that it is accurate or up to date. The operator cannot take responsibility for anything that results from using the information here."
+            "ja": "本作品の情報は、できる限り正確な内容となるよう努めていますが、正確性・完全性・最新性を保証するものではありません。",
+            "en": "We do our best to keep the information in this piece accurate, but we cannot guarantee that it is accurate, complete or up to date."
           },
           {
-            "ja": "内容は、お知らせなく変えたり、終えたりすることがあります。",
-            "en": "The content may change or end without notice."
+            "ja": "本作品の利用により生じた損害について、法令上運営者が責任を負う場合を除き、運営者は責任を負いません。",
+            "en": "The operator is not liable for any damage arising from the use of this piece, except where the operator is liable under the law."
+          },
+          {
+            "ja": "内容は、お知らせなく変更したり、公開を終了したりすることがあります。",
+            "en": "The content may be changed, or the piece closed, without notice."
           }
         ]
       },
@@ -156,8 +300,12 @@
         },
         "p": [
           {
-            "ja": "運営：Local Creative Lab（LCL）",
-            "en": "Run by Local Creative Lab (LCL)"
+            "ja": "制作・運営：Local Creative Lab（LCL）",
+            "en": "Created and run by Local Creative Lab (LCL)"
+          },
+          {
+            "ja": "運営者：FerretDesignQ",
+            "en": "Operator: FerretDesignQ"
           },
           {
             "ja": "{contact}",
@@ -204,8 +352,20 @@
         },
         "p": [
           {
-            "ja": "この作品は Cookie を使っていません。アクセス解析（来た人の数や動きを調べる仕組み）や広告も使っていません。今後使うことにした場合は、始める前にこのページでお知らせします。",
-            "en": "This piece does not use cookies, analytics (tools that count or track visitors) or ads. If that ever changes, we will update this page before it starts."
+            "ja": "この作品では、広告の配信や、Cookie を使ったアクセス解析は行っていません。",
+            "en": "This piece shows no ads and does not use cookie-based analytics."
+          },
+          {
+            "ja": "作品の利用状況を知り、よりよい体験にしていくために、Cloudflare Web Analytics（Cloudflare, Inc. が提供するアクセス解析サービス）を使っています。",
+            "en": "To understand how the piece is used and make it better, we use Cloudflare Web Analytics, an analytics service provided by Cloudflare, Inc."
+          },
+          {
+            "ja": "ページを開くと、見たページ、どこから来たか（リンク元）、国・地域、端末・ブラウザ・OS の種類、ページの表示にかかった時間などの情報が Cloudflare に送られ、運営者は集計された情報を確認します。",
+            "en": "When you open a page, information such as the page viewed, the referring site, your country or region, your device, browser and OS type, and how long the page took to load is sent to Cloudflare, and we look at the totals."
+          },
+          {
+            "ja": "このアクセス解析は Cookie やブラウザへの保存を使いません。通信の仕組み上、接続元の IP アドレスも Cloudflare に届きますが、Cloudflare は、IP アドレスなどで個人を見分けたり、ほかのウェブサイトでの行動を追跡したりはしないと説明しています。詳しくは、Cloudflare のプライバシーポリシーをご覧ください。",
+            "en": "This analytics uses no cookies or browser storage. Your IP address reaches Cloudflare as part of the connection, but Cloudflare states that it does not identify individuals by IP address or other data, or track them across other websites. See Cloudflare's privacy policy for details."
           }
         ]
       },
@@ -224,12 +384,8 @@
             "en": "Notes are sent through Google Forms (a Google LLC service) and stored in a spreadsheet in the operator's Google account. The submission reaches Google's servers and is handled under Google's privacy policy."
           },
           {
-            "ja": "使い道は、伝言板・地図・情報ページに載せるかどうかを決めて載せることと、この作品づくりの参考にすることだけです。宣伝のメールを送ったり、ほかの人に渡したりはしません（法律で求められた場合をのぞきます）。",
-            "en": "We use notes only to decide whether to show them on the board, the map or the info pages, and as reference for making this piece. We never send marketing messages or pass notes to anyone else, unless the law requires it."
-          },
-          {
-            "ja": "受け取った内容は、運営者だけが見られる場所で管理し、作品の公開を終えるときに消します。",
-            "en": "Notes are kept where only the operator can see them, and deleted when the piece closes."
+            "ja": "受け取った情報は、伝言板・地図・情報ページへの掲載の検討および掲載、この作品の紹介、作品づくりの参考に使います。宣伝のメールを送ることはありません。",
+            "en": "We use notes to decide whether to show them on the board, the map or the info pages and to show them there, to introduce this piece, and as reference for making it. We never send marketing messages."
           }
         ]
       },
@@ -244,8 +400,44 @@
             "en": "Through the contact form (Google Forms) we receive the type of inquiry, your message, details of any note you want taken down or deleted, and an email address only if you want a reply."
           },
           {
-            "ja": "メールアドレスは、お返事のためだけに使い、ほかの目的には使いません。受け取った内容は運営者だけが見られる場所で管理し、対応が終わったら消します。",
-            "en": "Your email address is used only to reply to you and for nothing else. Messages are kept where only the operator can see them and deleted once the matter is closed."
+            "ja": "メールアドレスは、お返事のためだけに使い、ほかの目的には使いません。",
+            "en": "Your email address is used only to reply to you and for nothing else."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "ほかの人への提供",
+          "en": "Sharing with others"
+        },
+        "p": [
+          {
+            "ja": "受け取った情報は、外部サービス（Google フォームなど）の利用にともなう取り扱いや、法令にもとづく場合などをのぞき、ご本人の同意なく第三者に提供することはありません。ただし、投稿した方が同意した伝言板などへの掲載はのぞきます。",
+            "en": "We do not give the information we receive to third parties without your consent, except as part of using outside services (such as Google Forms) or where the law requires it. This does not include showing notes on the board and elsewhere, which posters agree to."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "保存の期間と管理",
+          "en": "How long we keep it, and how"
+        },
+        "p": [
+          {
+            "ja": "伝言板・お問い合わせで受け取った情報は、利用目的に必要な期間、運営者だけが見られる場所で安全に管理し、保有する必要がなくなったものは適切に削除します。",
+            "en": "Information from the board and the contact form is kept securely, where only the operator can see it, for as long as needed for the purposes above, and deleted appropriately once it is no longer needed."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "ご自身の情報について",
+          "en": "Your requests"
+        },
+        "p": [
+          {
+            "ja": "送った内容の開示・訂正・利用の停止・削除をご希望のときは、お問い合わせフォームからご連絡ください。送った日や内容などの手がかりを添えていただければ、法令にしたがって対応します。",
+            "en": "If you want to see, correct, stop the use of, or delete what you sent, please contact us through the contact form with details such as when you sent it and what it said. We will respond in line with the law."
           }
         ]
       },
@@ -279,6 +471,26 @@
       },
       {
         "h": {
+          "ja": "運営者",
+          "en": "Operator"
+        },
+        "p": [
+          {
+            "ja": "制作・運営：Local Creative Lab（LCL）",
+            "en": "Created and run by Local Creative Lab (LCL)"
+          },
+          {
+            "ja": "運営者：FerretDesignQ",
+            "en": "Operator: FerretDesignQ"
+          },
+          {
+            "ja": "運営者の氏名・住所は、お問い合わせフォームからお求めいただければ、遅滞なくお知らせします。",
+            "en": "The operator's name and address will be provided without delay on request through the contact form."
+          }
+        ]
+      },
+      {
+        "h": {
           "ja": "このページの変更",
           "en": "Changes to this page"
         },
@@ -286,10 +498,6 @@
           {
             "ja": "内容を変えたときは、このページを更新し、更新日を書きかえます。",
             "en": "If anything changes, we will update this page and its date."
-          },
-          {
-            "ja": "運営：Local Creative Lab（LCL）",
-            "en": "Run by Local Creative Lab (LCL)"
           }
         ]
       }
@@ -304,6 +512,11 @@
         "ja": "GitHub のプライバシーに関する説明（英語）",
         "en": "GitHub Privacy Statement",
         "url": "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement"
+      },
+      {
+        "ja": "Cloudflare のプライバシーポリシー",
+        "en": "Cloudflare Privacy Policy",
+        "url": "https://www.cloudflare.com/privacypolicy/"
       }
     ]
   }
