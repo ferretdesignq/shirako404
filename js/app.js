@@ -685,9 +685,22 @@ function enter() {
   // マスターがカウンターに立つのは、満月の夜と、はじめての夜（はじめての人は必ず一度会える）
   masterHere = moon.nameIndex() === 4 || first; masterVisit = false;
   store.visit(); anim.coaster = null; leaveSea(); closePeek(); tonightPick = null;
+  markInside();
   play(first ? SCRIPT.start.first : SCRIPT.start.return);
   // はじめての夜だけ、「このバーについて」を一度案内する
   if (first) infoHintPending = true;
+  if (deepPlace && town.place(deepPlace)) { const id = deepPlace; deepPlace = null; setTimeout(() => town.openMap(id), 400); }
+}
+// 店に入ったことを、このタブの中だけ覚えておく（案内ページへ行って戻ったとき、入口から出直さないため）。
+// タブを閉じれば消えるので、次の夜はまた看板から始まる
+const INSIDE = 'lclnb.inside';
+function markInside() { try { sessionStorage.setItem(INSIDE, JSON.stringify({ m: masterHere ? 1 : 0 })); } catch (e) { /* 保存できない環境 */ } }
+function wasInside() { try { return JSON.parse(sessionStorage.getItem(INSIDE) || 'null'); } catch (e) { return null; } }
+// 店の中に戻る：看板も「おかえり」もとばして、「ほかに、なにか気になる？」から続ける（来た回数は数えない）
+function resumeInside(saved) {
+  $('door').hidden = true; document.body.classList.add('inside');
+  masterHere = !!saved.m; masterVisit = false; anim.coaster = null; tonightPick = null;
+  play('hub');
   if (deepPlace && town.place(deepPlace)) { const id = deepPlace; deepPlace = null; setTimeout(() => town.openMap(id), 400); }
 }
 // 情報ページの「バーでこの場所の話を聞く」から来たとき（例：?place=shirako_shrine）
@@ -786,7 +799,8 @@ async function boot() {
   await town.init({ UI, ITEMS, tr: o => tr(o), openCard: it => openCard(it), toast, tell: BOARD.post ? placeName => openBoard({ write: true, place: placeName || '' }) : null });
   $('infoTown').hidden = !town.hasPages();
   applyLang();
-  drawWall(); runEntrance();
+  const saved = wasInside();
+  if (saved) resumeInside(saved); else { drawWall(); runEntrance(); }
   $('btnMusic').setAttribute('aria-pressed', 'false'); $('musicTxt').textContent = 'OFF';
   store.state().music = false; // 自動では鳴らさない
   $('soundTxt').textContent = tr(UI.soundOff);
