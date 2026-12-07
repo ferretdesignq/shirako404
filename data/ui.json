@@ -605,5 +605,17 @@
   "boardOlderHide": {
     "ja": "これまでのメモをしまう",
     "en": "Hide earlier notes"
+  },
+  "closedFic": {
+    "ja": "ただいま、開店の準備中。",
+    "en": "Getting ready to open."
+  },
+  "closedDate": {
+    "ja": "12月16日（水）",
+    "en": "Wed, December 16"
+  },
+  "closedNote": {
+    "ja": "この夜、開店します。",
+    "en": "We open our doors that night."
   }
 }

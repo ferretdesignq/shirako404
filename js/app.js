@@ -657,6 +657,7 @@ function applyLang() {
   fillConcept();
   for (const k of ['fiction1', 'fiction2', 'skip', 'shelfTitle', 'shelfNote', 'shelfMine', 'recTitle', 'recNote']) $(k === 'skip' ? 'btnSkip' : k).textContent = tr(UI[k]);
   $('infoTitle').textContent = tr(UI.info); $('btnInfo').title = tr(UI.info); $('infoClose').textContent = tr(UI.close);
+  applyClosed();
   $('btnEnter').textContent = tr(UI.enter); $('soundHint').textContent = tr(UI.soundHint); $('soundTxt').textContent = tr(store.state().music ? UI.soundOn : UI.soundOff); $('giftOk').textContent = tr(UI.close); $('giftBack').textContent = tr(UI.flip);
   $('recClose').textContent = tr(UI.close);
   $('moreTxt').textContent = tr(UI.tapNext); $('guideSkip').textContent = tr(UI.guideSkip);
@@ -691,6 +692,28 @@ function enter() {
   if (first) infoHintPending = true;
   if (deepPlace && town.place(deepPlace)) { const id = deepPlace; deepPlace = null; setTimeout(() => town.openMap(id), 400); }
 }
+// ---- 開店前（2026-12-16 0:00 日本時間まで）：扉のかわりに開店日の札を出す ----
+// 確認用の裏口：?ura=鍵 で一度開けば、そのブラウザではずっと入れる。開店日を過ぎたらこの仕組みは何もしない
+const OPEN_AT = Date.parse('2026-12-16T00:00:00+09:00'), URA = 'lclnb.ura';
+let uraNow = false;
+{ const q = new URLSearchParams(location.search);
+  if (q.get('ura') === 'd9c85da11b') {
+    uraNow = true; try { localStorage.setItem(URA, '1'); } catch (e) { /* 保存できない環境 */ }
+    q.delete('ura'); history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+  } }
+function isClosed() {
+  if (Date.now() >= OPEN_AT || uraNow) return false;
+  try { return !localStorage.getItem(URA); } catch (e) { return true; }
+}
+function applyClosed() {
+  const c = isClosed();
+  $('door').classList.toggle('closed', c); $('openDay').hidden = !c;
+  $('fiction2').textContent = tr(c ? UI.closedFic : UI.fiction2);
+  $('openDate').textContent = tr(UI.closedDate); $('openNote').textContent = tr(UI.closedNote);
+  return c;
+}
+// 開いたまま0時をむかえたら、そのまま扉が出る
+setInterval(() => { if (UI && $('door').classList.contains('closed') && !isClosed()) { applyClosed(); drawWall(); } }, 30000);
 // 店に入ったことを、このタブの中だけ覚えておく（案内ページへ行って戻ったとき、入口から出直さないため）。
 // タブを閉じれば消えるので、次の夜はまた看板から始まる
 const INSIDE = 'lclnb.inside';
@@ -774,7 +797,7 @@ $('resetYes').onclick = () => { store.clear(); location.reload(); };
 // 扉を開ける：中央に細い光 → 画面いっぱいに広がる → 光が引いて店の中
 let opening = false;
 $('btnEnter').onclick = e => {
-  e.stopPropagation(); if (opening) return; opening = true;
+  e.stopPropagation(); if (opening || isClosed()) return; opening = true;
   if (store.state().music) setMusic(true);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   $('door').classList.add('opening');
@@ -800,7 +823,7 @@ async function boot() {
   $('infoTown').hidden = !town.hasPages();
   applyLang();
   const saved = wasInside();
-  if (saved) resumeInside(saved); else { drawWall(); runEntrance(); }
+  if (saved && !isClosed()) resumeInside(saved); else { drawWall(); runEntrance(); }
   $('btnMusic').setAttribute('aria-pressed', 'false'); $('musicTxt').textContent = 'OFF';
   store.state().music = false; // 自動では鳴らさない
   $('soundTxt').textContent = tr(UI.soundOff);

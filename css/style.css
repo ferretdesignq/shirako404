@@ -123,6 +123,13 @@ body.compact .more { right: 10px; bottom: 6px; }
 .door.p5 #fiction1, .door.p6 #fiction2 { opacity: 1; transform: none; }
 .door #btnEnter { opacity: 0; pointer-events: none; transition: opacity 1s; min-width: 12em; }
 .door.p7 #btnEnter { opacity: 1; pointer-events: auto; }
+/* 開店前：扉のかわりに「開店日」の札（12/16 の0時になると自動で消えて扉が出る） */
+.door.closed #btnEnter, .door.closed .sound { display: none; }
+.openDay { margin: 4px 0 0; padding: 12px 26px 13px; display: flex; flex-direction: column; align-items: center; gap: 4px; background: #1a1428; border: 1px solid #ffcf3a66; border-radius: 6px; box-shadow: 0 0 18px #ffcf3a22; opacity: 0; transition: opacity 1s; }
+.openDay[hidden] { display: none; }
+.door.p7 .openDay { opacity: 1; }
+.openDay b { font-size: clamp(1.1rem, min(3vw, 3.2vh), 1.6rem); letter-spacing: .08em; color: #ffcf3a; text-shadow: 0 0 10px #ffcf3a88; }
+.openDay span { font-size: .85rem; color: #efe6d0; }
 .door .skip { position: absolute; right: 10px; bottom: 8px; min-height: 32px; padding: 4px 10px; font-size: .75rem; color: #777; border: 1px solid #333; border-radius: 8px; }
 .door.p7 .skip { display: none; }
 
