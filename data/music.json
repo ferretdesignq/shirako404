@@ -42,6 +42,34 @@
       "src": "audio/shirako_kyousoukyoku.mp3",
       "color": "#7a3b2a",
       "cover": "img/cover_kyousoukyoku.webp"
+    },
+    {
+      "id": "mermaids_secret",
+      "title": {
+        "ja": "Mermaid’s Secret",
+        "en": "Mermaid’s Secret"
+      },
+      "note": {
+        "ja": "白子温泉をテーマにした唄",
+        "en": "A song inspired by Shirako's hot spring"
+      },
+      "src": "audio/mermaids_secret.mp3",
+      "color": "#12325c",
+      "cover": "img/cover_mermaids_secret.webp"
+    },
+    {
+      "id": "hoshinori",
+      "title": {
+        "ja": "星祈 -Hoshinori-",
+        "en": "Hoshinori"
+      },
+      "note": {
+        "ja": "白蛇と白亀の伝説をテーマにした唄",
+        "en": "A song inspired by the legend of the white snake and white turtle"
+      },
+      "src": "audio/hoshinori.mp3",
+      "color": "#2a1f6a",
+      "cover": "img/cover_hoshinori.webp"
     }
   ]
 }

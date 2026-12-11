@@ -67,7 +67,7 @@
     },
     "map": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E5%AD%90%E6%B8%A9%E6%B3%89"
    },
-   "song": null,
+   "song": "mermaids_secret",
    "placeId": "onsen"
   },
   {
@@ -192,7 +192,7 @@
     },
     "map": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E5%AD%90%E7%A5%9E%E7%A4%BE+%E7%99%BD%E5%AD%90%E7%94%BA"
    },
-   "song": null,
+   "song": "hoshinori",
    "placeId": "shirako_shrine"
   },
   {
