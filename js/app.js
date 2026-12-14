@@ -692,9 +692,9 @@ function enter() {
   if (first) infoHintPending = true;
   if (deepPlace && town.place(deepPlace)) { const id = deepPlace; deepPlace = null; setTimeout(() => town.openMap(id), 400); }
 }
-// ---- 開店前（2026-12-16 0:00 日本時間まで）：扉のかわりに開店日の札を出す ----
-// 確認用の裏口：?ura=鍵 で一度開けば、そのブラウザではずっと入れる。開店日を過ぎたらこの仕組みは何もしない
-const OPEN_AT = Date.parse('2026-12-16T00:00:00+09:00'), URA = 'lclnb.ura';
+// ---- 開店前（2026-12-16 18:00 日本時間まで）：扉のかわりに開店日の札を出す ----
+// 12/16 0:00 からは札を「今夜18時」に変える。確認用の裏口：?ura=鍵 で一度開けば、そのブラウザではずっと入れる。開店後はこの仕組みは何もしない
+const OPEN_AT = Date.parse('2026-12-16T18:00:00+09:00'), OPEN_DAY = Date.parse('2026-12-16T00:00:00+09:00'), URA = 'lclnb.ura';
 let uraNow = false;
 { const q = new URLSearchParams(location.search);
   if (q.get('ura') === 'd9c85da11b') {
@@ -709,11 +709,16 @@ function applyClosed() {
   const c = isClosed();
   $('door').classList.toggle('closed', c); $('openDay').hidden = !c;
   $('fiction2').textContent = tr(c ? UI.closedFic : UI.fiction2);
-  $('openDate').textContent = tr(UI.closedDate); $('openNote').textContent = tr(UI.closedNote);
+  const today = Date.now() >= OPEN_DAY;
+  $('openDate').textContent = tr(today ? UI.closedDateToday : UI.closedDate);
+  $('openNote').textContent = tr(today ? UI.closedNoteToday : UI.closedNote);
   return c;
 }
-// 開いたまま0時をむかえたら、そのまま扉が出る
-setInterval(() => { if (UI && $('door').classList.contains('closed') && !isClosed()) { applyClosed(); drawWall(); } }, 30000);
+// 開いたまま0時をむかえたら札が「今夜」に変わり、18時をむかえたら、そのまま扉が出る
+setInterval(() => {
+  if (!UI || !$('door').classList.contains('closed')) return;
+  if (isClosed()) applyClosed(); else { applyClosed(); drawWall(); }
+}, 30000);
 // 店に入ったことを、このタブの中だけ覚えておく（案内ページへ行って戻ったとき、入口から出直さないため）。
 // タブを閉じれば消えるので、次の夜はまた看板から始まる
 const INSIDE = 'lclnb.inside';

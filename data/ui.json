@@ -615,7 +615,15 @@
     "en": "Wed, December 16"
   },
   "closedNote": {
-    "ja": "この夜、開店します。",
-    "en": "We open our doors that night."
+    "ja": "18時、開店します。",
+    "en": "Doors open at 6 p.m. (Japan time)."
+  },
+  "closedDateToday": {
+    "ja": "今夜18時",
+    "en": "Tonight at 6 p.m."
+  },
+  "closedNoteToday": {
+    "ja": "開店します。",
+    "en": "Doors open (Japan time)."
   }
 }
