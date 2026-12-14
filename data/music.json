@@ -70,6 +70,20 @@
       "src": "audio/hoshinori.mp3",
       "color": "#2a1f6a",
       "cover": "img/cover_hoshinori.webp"
+    },
+    {
+      "id": "tennis_summer",
+      "title": {
+        "ja": "I Remember the Summer in Shirako",
+        "en": "I Remember the Summer in Shirako"
+      },
+      "note": {
+        "ja": "テニスの町・白子の夏をテーマにした唄",
+        "en": "A song inspired by summer in Shirako, a town of tennis"
+      },
+      "src": "audio/tennis_summer.mp3",
+      "color": "#1f6f9a",
+      "cover": "img/cover_tennis_summer.webp"
     }
   ]
 }
