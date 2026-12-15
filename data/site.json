@@ -167,6 +167,6 @@
     "ja": "資料・運営情報",
     "en": "Sources & site info"
   },
-  "prelaunch": true,
+  "prelaunch": false,
   "cfAnalyticsToken": "38588929fd2e4fb18f407a198a31073d"
 }
