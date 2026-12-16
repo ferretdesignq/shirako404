@@ -84,6 +84,34 @@
       "src": "audio/tennis_summer.mp3",
       "color": "#1f6f9a",
       "cover": "img/cover_tennis_summer.webp"
+    },
+    {
+      "id": "tamanegi",
+      "title": {
+        "ja": "たまねぎのせいさ",
+        "en": "Tamanegi no Seisa"
+      },
+      "note": {
+        "ja": "白子たまねぎと、ふるさとをテーマにした唄",
+        "en": "\"Blame It on the Onions\": a song inspired by Shirako onions and home"
+      },
+      "src": "audio/tamanegi.mp3",
+      "color": "#3a2a5a",
+      "cover": "img/cover_tamanegi.webp"
+    },
+    {
+      "id": "wadatsumi",
+      "title": {
+        "ja": "わだつみの記憶",
+        "en": "Wadatsumi no Kioku"
+      },
+      "note": {
+        "ja": "田んぼの下に眠る、昔の海をテーマにした唄",
+        "en": "\"Memories of the Sea\": a song inspired by the ancient sea beneath the rice paddies"
+      },
+      "src": "audio/wadatsumi.mp3",
+      "color": "#1a6fa8",
+      "cover": "img/cover_wadatsumi.webp"
     }
   ]
 }
