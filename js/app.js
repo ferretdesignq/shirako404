@@ -795,10 +795,11 @@ addEventListener('resize', () => { clearTimeout(wallTimer); wallTimer = setTimeo
 $('btnSkip').onclick = e => { e.stopPropagation(); skipEntrance(); };
 $('btnInfo').onclick = () => { $('btnInfo').classList.remove('hint'); $('info').hidden = false; $('infoClose').focus({ preventScroll: true }); };
 $('infoClose').onclick = () => { $('info').hidden = true; $('resetAsk').hidden = true; };
-$('btnReset').onclick = () => { $('resetAsk').hidden = false; };
+$('btnReset').onclick = () => { $('resetAsk').hidden = false; $('resetYes').scrollIntoView({ block: 'center' }); }; // 「消す」が枠の下に隠れないように
 $('btnGuide').onclick = () => { $('info').hidden = true; if (document.body.classList.contains('inside')) { setChoices([]); play('guide'); } };
 $('resetNo').onclick = () => { $('resetAsk').hidden = true; };
-$('resetYes').onclick = () => { store.clear(); location.reload(); };
+// 「店の中にいる」印も消す（残すと、入口からではなく店の中から始まり、消えていないように見える）
+$('resetYes').onclick = () => { store.clear(); try { sessionStorage.removeItem(INSIDE); } catch (e) { /* 保存できない環境 */ } location.reload(); };
 // 扉を開ける：中央に細い光 → 画面いっぱいに広がる → 光が引いて店の中
 let opening = false;
 $('btnEnter').onclick = e => {
