@@ -828,7 +828,8 @@ async function boot() {
   await town.init({ UI, ITEMS, tr: o => tr(o), openCard: it => openCard(it), toast, tell: BOARD.post ? placeName => openBoard({ write: true, place: placeName || '' }) : null });
   $('infoTown').hidden = !town.hasPages();
   applyLang();
-  const saved = wasInside();
+  // 記録を消したあと（来た回数が0）は、「店の中にいる」印が残っていても入口から始める
+  const saved = store.state().visits > 0 ? wasInside() : null;
   if (saved && !isClosed()) resumeInside(saved); else { drawWall(); runEntrance(); }
   $('btnMusic').setAttribute('aria-pressed', 'false'); $('musicTxt').textContent = 'OFF';
   store.state().music = false; // 自動では鳴らさない
