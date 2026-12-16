@@ -204,7 +204,30 @@
       "ja": "やっぱり、いいや",
       "en": "Never mind"
      },
-     "next": "hub"
+     "next": "hub",
+     "if": {
+      "pool": "some"
+     }
+    },
+    {
+     "text": {
+      "ja": "ほかのことを聞く",
+      "en": "Ask about something else"
+     },
+     "next": "hub",
+     "if": {
+      "pool": "empty"
+     }
+    },
+    {
+     "text": {
+      "ja": "そろそろ帰ります",
+      "en": "I should get going"
+     },
+     "next": "leave",
+     "if": {
+      "pool": "empty"
+     }
     }
    ]
   },

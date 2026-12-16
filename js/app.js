@@ -64,7 +64,9 @@ let anim = { mTalking: false, mBlinkUntil: 0, mNextBlink: 0, talking: false, smi
 let hoverHot = null, seaMode = false, peekKey = null, focusKey = null;
 let focusFrom = 0;
 function setFocus(k) { if (k !== focusKey) focusFrom = performance.now(); focusKey = k; document.body.classList.toggle('guiding', !!k); document.querySelectorAll('#places button').forEach(b => b.classList.toggle('focus', b.dataset.k === k)); $('btnInfo').classList.toggle('focus', k === 'info'); }
-const audio = $('audio');
+const audio = $('audio');        // 店のBGM
+const song = new Audio(); song.loop = true; song.preload = 'none'; // レコード棚・コースターの裏で選んだ曲（止めるとBGMに戻れるよう、BGMと分けておく）
+const sounding = () => !audio.paused || !song.paused;
 
 function drawFrame(t) {
   ctx.clearRect(0, 0, G.GW, G.GH);
@@ -114,7 +116,7 @@ function drawFrame(t) {
   ctx.restore();
 
   // レコードプレイヤー（曲が鳴っているあいだは盤の光が回る）
-  drawPlayer(ctx, PLAYER_POS.x, PLAYER_POS.y, audio && !audio.paused ? (t / 1800) % 1 : -1);
+  drawPlayer(ctx, PLAYER_POS.x, PLAYER_POS.y, sounding() ? (t / 1800) % 1 : -1);
 
   // 話のあとに残ったコースター（カウンターの上の小さな丸）
   if (anim.coaster && !anim.item) {
@@ -231,6 +233,7 @@ function cond(c) {
   if (c.first !== undefined && (store.state().visits <= 1) !== c.first) return false;
   if (c.full !== undefined && (moon.nameIndex() === 4) !== c.full) return false; // 満月の夜（マスターが表にいる）
   if (c.pool === 'some' && !poolChoices().length) return false;
+  if (c.pool === 'empty' && poolChoices().length) return false; // 今夜の品を、もう聞き終わった
   const allHeard = () => (SCRIPT.stories || []).every(s => store.has(s.id));
   if (c.pool === 'none' && (poolChoices().length || !allHeard())) return false;
   if (c.pool === 'later' && (poolChoices().length || allHeard())) return false;
@@ -341,7 +344,7 @@ function route(node, choices) {
   if (node.next) return play(node.next);
   if (node.end) {
     cur = null; anim.item = null;
-    setChoices([{ label: tr(UI.again), primary: true, go: () => enter() }]);
+    leaveBar();
   }
 }
 function setChoices(list) {
@@ -407,7 +410,10 @@ function openCard(it, opt = {}) {
   if (pl) meta.append(linkBtn(tr(UI.seeOnMap), () => { closePanels(); town.openMap(pl.id); }));
   const tk = it.song && (MUSIC.tracks || []).find(x => x.id === it.song);
   // 曲があるカードにだけ曲の行を出す（曲が増えたら music.json と items.json の song で自動で出る）
-  if (it.id !== 'about' && tk) meta.append(linkBtn(tr(UI.listen) + colon() + tr(tk.title), () => { closePanels(); openRecords(tk.id); }));
+  if (it.id !== 'about' && tk) {
+    const h = document.createElement('p'); h.className = 'songHead'; h.textContent = tr(UI.listen);
+    const box = document.createElement('div'); box.className = 'cardSong'; box.append(h, recRow(tk)); body.append(box); // その場で聴ける（棚の一覧から探さなくていい）
+  }
   if (meta.children.length) body.append(meta);
   cardBackFn = opt.onBack || null;
   $('cardBack').textContent = tr(cardBackFn ? UI.close : UI.back);
@@ -441,31 +447,37 @@ $('shelfClose').onclick = () => { $('shelf').hidden = true; };
 ['shelf', 'card', 'records', 'board'].forEach(id => $(id).addEventListener('click', e => { if (e.target.id === id) { if (id === 'card') closeCard(); else $(id).hidden = true; } }));
 
 // ---- レコード棚 ----
-function openRecords(focusId) {
+// 曲の1行（ジャケット・曲名・再生／一時停止・停止）。レコード棚とコースターの裏で同じものを使う
+function recRow(tk) {
+  const li = document.createElement('div'); li.className = 'rec'; li.dataset.id = tk.id;
+  const jacket = document.createElement('div'); jacket.className = 'jacket'; jacket.style.background = tk.color || '#3a2e5a';
+  if (tk.cover) { const im = document.createElement('img'); im.src = imgSrc(tk.cover); im.alt = ''; jacket.append(im); }
+  const txt = document.createElement('div'); txt.className = 'recTxt';
+  const h = document.createElement('b'); h.textContent = tr(tk.title);
+  const p = document.createElement('p'); p.textContent = tr(tk.note);
+  txt.append(h, p);
+  if (tk.link) { const a = document.createElement('a'); a.href = tk.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = tr(UI.listenElsewhere); txt.append(a); }
+  // 再生／一時停止（同じボタン）と、停止（最初に戻す）
+  const ctl = document.createElement('div'); ctl.className = 'recCtl';
+  const b = document.createElement('button'); b.className = 'play';
+  b.onclick = () => (song.dataset.id === tk.id && !song.paused ? pauseSong() : playSong(tk));
+  const st = document.createElement('button'); st.textContent = '■'; st.className = 'stop'; st.setAttribute('aria-label', tr(UI.recStop)); st.title = tr(UI.recStop);
+  st.onclick = () => { stopSong(); b.focus({ preventScroll: true }); };
+  ctl.append(b, st);
+  li.append(jacket, txt, ctl); updateRec(li);
+  return li;
+}
+function updateRec(li) {
+  const loaded = song.dataset.id === li.dataset.id, playing = loaded && !song.paused, paused = loaded && !playing && song.currentTime > 0;
+  li.classList.toggle('on', playing); li.classList.toggle('paused', paused);
+  const b = li.querySelector('.play'); b.textContent = playing ? '❚❚' : '▶'; b.title = tr(playing ? UI.recPause : UI.recPlay); b.setAttribute('aria-label', b.title);
+  li.querySelector('.stop').disabled = !(playing || paused);
+}
+function openRecords() {
   closePanels();
   const list = $('recList'); list.innerHTML = '';
   const tracks = (MUSIC.tracks || []).filter(t => !t.hidden); // 店のBGM（hidden）は棚に並べない
-  tracks.forEach(tk => {
-    const loaded = audio.dataset.id === tk.id, playing = loaded && !audio.paused;
-    const li = document.createElement('div'); li.className = 'rec' + (playing ? ' on' : loaded && audio.currentTime > 0 ? ' paused' : '');
-    const jacket = document.createElement('div'); jacket.className = 'jacket'; jacket.style.background = tk.color || '#3a2e5a';
-    if (tk.cover) { const im = document.createElement('img'); im.src = imgSrc(tk.cover); im.alt = ''; jacket.append(im); }
-    const txt = document.createElement('div'); txt.className = 'recTxt';
-    const h = document.createElement('b'); h.textContent = tr(tk.title);
-    const p = document.createElement('p'); p.textContent = tr(tk.note);
-    txt.append(h, p);
-    if (tk.link) { const a = document.createElement('a'); a.href = tk.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = tr(UI.listenElsewhere); txt.append(a); }
-    // 再生／一時停止（同じボタン）と、停止（最初に戻す）
-    const ctl = document.createElement('div'); ctl.className = 'recCtl';
-    const b = document.createElement('button'); b.textContent = playing ? '❚❚' : '▶'; b.setAttribute('aria-label', tr(playing ? UI.recPause : UI.recPlay)); b.title = b.getAttribute('aria-label');
-    b.onclick = () => { playTrack(playing ? null : tk); openRecords(); };
-    const st = document.createElement('button'); st.textContent = '■'; st.className = 'stop'; st.setAttribute('aria-label', tr(UI.recStop)); st.title = tr(UI.recStop);
-    st.disabled = !(loaded && (playing || audio.currentTime > 0));
-    st.onclick = () => { stopTrack(); openRecords(); };
-    ctl.append(b, st);
-    li.append(jacket, txt, ctl); list.append(li);
-    if (tk.id === focusId) setTimeout(() => li.scrollIntoView({ block: 'nearest' }), 0);
-  });
+  tracks.forEach(tk => list.append(recRow(tk)));
   // まだ曲がない棚は「入荷待ち」の空きジャケットを見せる
   for (let i = tracks.length; i < 3; i++) {
     const li = document.createElement('div'); li.className = 'rec empty';
@@ -621,24 +633,34 @@ document.querySelectorAll('#places button').forEach(b => {
 
 // ---- 音楽（押したときだけ鳴る。今夜の一曲は月の形で選ぶ） ----
 function tonightTrack() { const t = MUSIC.tracks || []; return t.find(x => x.theme) || (t.length ? t[moon.nameIndex() % t.length] : null); }
-function playTrack(tk) {
-  if (!tk) { audio.pause(); store.set('music', false); }
-  else {
-    if (audio.dataset.id !== tk.id) { audio.src = tk.src; audio.dataset.id = tk.id; }
-    audio.play().catch(() => {}); store.set('music', true);
-  }
-  const on = !!tk;
+// ♪＝店の音ぜんぶのオン／オフ。BGMを流しているときに曲を選ぶとBGMは休み、曲を止めるとBGMが続きから戻る
+let bgmOn = false;
+function playBgm() {
+  const tk = tonightTrack(); if (!tk) return;
+  if (audio.dataset.id !== tk.id) { audio.src = tk.src; audio.dataset.id = tk.id; }
+  audio.play().catch(() => {});
+}
+function playSong(tk) {
+  audio.pause();
+  if (song.dataset.id !== tk.id) { song.src = tk.src; song.dataset.id = tk.id; }
+  song.play().catch(() => {}); showMusic();
+}
+function pauseSong() { song.pause(); if (bgmOn) playBgm(); showMusic(); }
+function stopSong() { song.pause(); try { song.currentTime = 0; } catch (e) { /* 読み込み前 */ } if (bgmOn) playBgm(); showMusic(); }
+function showMusic() {
+  const on = sounding(); store.set('music', on);
   $('btnMusic').setAttribute('aria-pressed', on);
   $('btnSound').setAttribute('aria-pressed', on); $('soundTxt').textContent = tr(on ? UI.soundOn : UI.soundOff);
   $('musicTxt').textContent = on ? 'ON' : 'OFF';
+  document.querySelectorAll('.rec[data-id]').forEach(updateRec);
 }
-function stopTrack() { playTrack(null); try { audio.currentTime = 0; } catch (e) { /* 読み込み前 */ } }
 // 画像の場所（スマホ用の1ファイル版では、中に埋め込んだ画像を使う）
 function imgSrc(p) { return (typeof __IMG !== 'undefined' && __IMG[p]) || p; }
 function setMusic(on) {
-  const tk = tonightTrack();
-  if (on && !tk) { toast(tr(UI.musicPending)); on = false; }
-  playTrack(on ? (MUSIC.tracks.find(x => x.id === audio.dataset.id) || tk) : null);
+  if (on && !tonightTrack()) { toast(tr(UI.musicPending)); on = false; }
+  bgmOn = on;
+  if (on) { if (song.paused) playBgm(); } else { audio.pause(); song.pause(); }
+  showMusic();
 }
 $('btnMusic').onclick = () => setMusic(!store.state().music);
 // 入口：音をオンにして入ってもらう案内（押したときだけ鳴る。自動では鳴らさない）
@@ -691,6 +713,22 @@ function enter() {
   // はじめての夜だけ、「このバーについて」を一度案内する
   if (first) infoHintPending = true;
   if (deepPlace && town.place(deepPlace)) { const id = deepPlace; deepPlace = null; setTimeout(() => town.openMap(id), 400); }
+}
+// 店を出る：店の中が暗くなって、入口（看板と扉）に戻る。扉を開ければ、また入れる
+function leaveBar() {
+  closePanels(); closePeek(); if (!song.paused) stopSong();
+  try { sessionStorage.removeItem(INSIDE); } catch (e) { /* 保存できない環境 */ }
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const dark = document.createElement('div'); dark.className = 'goOut'; document.body.append(dark); // 暗くなる幕（この間は押せない）
+  setTimeout(() => {
+    const d = $('door');
+    entranceTimers.forEach(clearTimeout);
+    d.classList.remove('instant', 'opening', 'p0', 'p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7');
+    document.body.classList.remove('inside', 'masterTime', 'fromLight'); nameEl.textContent = ''; msgEl.textContent = ''; moreEl.hidden = true;
+    d.classList.add('ret'); applyClosed(); d.hidden = false;
+    scrollTo(0, 0); layout(); drawWall(); runEntrance();
+    dark.remove();
+  }, still ? 0 : 700);
 }
 // ---- 開店前（2026-12-16 18:00 日本時間まで）：扉のかわりに開店日の札を出す ----
 // 12/16 0:00 からは札を「今夜18時」に変える。確認用の裏口：?ura=鍵 で一度開けば、そのブラウザではずっと入れる。開店後はこの仕組みは何もしない

@@ -80,10 +80,6 @@
     "ja": "「{name}」のコースターが、席に残りました。",
     "en": "A coaster of “{name}” was left at your seat."
   },
-  "again": {
-    "ja": "もう一度、店に入る",
-    "en": "Come in again"
-  },
   "kind_fact": {
     "ja": "史実・記録",
     "en": "Record"

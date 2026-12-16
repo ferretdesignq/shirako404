@@ -247,3 +247,11 @@ body.guiding .guideSkip { display: inline-flex; align-items: center; }
 .olderNotes { display: flex; flex-wrap: wrap; gap: 10px; width: 100%; }
 /* 本棚の「白子町のおすすめを教える」：上下にゆとり */
 .tellAllBtn { display: block; margin: 22px 0 14px !important; }
+
+/* コースターの裏で、その話の曲をそのまま聴く */
+.cardSong { margin: 12px 0; }
+.cardSong .songHead { margin: 0; color: var(--amber); font-size: .85rem; }
+.cardSong .rec { border-bottom: 0; }
+/* 店を出るとき、暗くなって入口に戻る */
+.goOut { position: fixed; inset: 0; z-index: 50; background: #000; animation: goOut .65s ease-in both; }
+@keyframes goOut { from { opacity: 0; } }
