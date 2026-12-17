@@ -1,6 +1,6 @@
 {
   "_note": "ご利用案内（/guide/）とプライバシーポリシー（/privacy/）の文章。tools/build_site.js がここから情報ページを作る。{contact} はお問い合わせ先（contact）に置きかわる。文章の確定はいずみP。 contact.url にお問い合わせフォーム（Googleフォーム）のURLを入れると、文字がリンクになる。",
-  "updated": "2026-12-03",
+  "updated": "2026-12-17",
   "contact": {
     "ja": "お問い合わせフォーム",
     "en": "Contact form (in Japanese)",
@@ -352,20 +352,42 @@
         },
         "p": [
           {
-            "ja": "この作品では、広告の配信や、Cookie を使ったアクセス解析は行っていません。",
-            "en": "This piece shows no ads and does not use cookie-based analytics."
+            "ja": "この作品では、広告の配信は行っていません。",
+            "en": "This piece shows no ads."
           },
           {
-            "ja": "作品の利用状況を知り、よりよい体験にしていくために、Cloudflare Web Analytics（Cloudflare, Inc. が提供するアクセス解析サービス）を使っています。",
-            "en": "To understand how the piece is used and make it better, we use Cloudflare Web Analytics, an analytics service provided by Cloudflare, Inc."
+            "ja": "作品がどのように楽しまれているかを知り、よりよい体験をつくるために、Google アナリティクス（Google LLC）と Cloudflare Web Analytics（Cloudflare, Inc.）を利用しています。",
+            "en": "To learn how the piece is enjoyed and to make it better, we use Google Analytics (Google LLC) and Cloudflare Web Analytics (Cloudflare, Inc.)."
           },
           {
-            "ja": "ページを開くと、見たページ、どこから来たか（リンク元）、国・地域、端末・ブラウザ・OS の種類、ページの表示にかかった時間などの情報が Cloudflare に送られ、運営者は集計された情報を確認します。",
-            "en": "When you open a page, information such as the page viewed, the referring site, your country or region, your device, browser and OS type, and how long the page took to load is sent to Cloudflare, and we look at the totals."
+            "sub": true,
+            "ja": "Google アナリティクスについて",
+            "en": "About Google Analytics"
           },
           {
-            "ja": "このアクセス解析は Cookie やブラウザへの保存を使いません。通信の仕組み上、接続元の IP アドレスも Cloudflare に届きますが、Cloudflare は、IP アドレスなどで個人を見分けたり、ほかのウェブサイトでの行動を追跡したりはしないと説明しています。詳しくは、Cloudflare のプライバシーポリシーをご覧ください。",
-            "en": "This analytics uses no cookies or browser storage. Your IP address reaches Cloudflare as part of the connection, but Cloudflare states that it does not identify individuals by IP address or other data, or track them across other websites. See Cloudflare's privacy policy for details."
+            "ja": "Google アナリティクスでは、Cookieなどの技術を利用して、閲覧したページ、アクセス元、おおよその地域、端末やブラウザの種類、ページ内での一部の操作などを収集します。",
+            "en": "Google Analytics uses cookies and similar technologies to collect information such as the pages viewed, where the visit came from, approximate location, device and browser type, and some actions on the page."
+          },
+          {
+            "ja": "これらの情報はGoogleに送信され、アクセス状況の分析に利用されます。運営者は、収集された情報を訪問者個人の特定を目的として利用することはありません。",
+            "en": "This information is sent to Google and used to analyze how the site is visited. The operator does not use the collected information for the purpose of identifying individual visitors."
+          },
+          {
+            "ja": "Google アナリティクスによる計測を希望しない場合は、Googleが提供する「Google アナリティクス オプトアウト アドオン」を対応ブラウザで利用できます。",
+            "en": "If you do not want to be measured by Google Analytics, you can use the Google Analytics Opt-out Browser Add-on, provided by Google, in supported browsers."
+          },
+          {
+            "sub": true,
+            "ja": "Cloudflare Web Analyticsについて",
+            "en": "About Cloudflare Web Analytics"
+          },
+          {
+            "ja": "Cloudflare Web Analyticsは、Cookieを使用せずにサイトの利用状況を計測するサービスです。閲覧したページ、アクセス元、国・地域、端末やブラウザの種類、ページの表示にかかった時間などの情報が、Cloudflareに送信されます。収集した情報は、アクセス状況やサイトの動作を把握するために利用しています。",
+            "en": "Cloudflare Web Analytics is a service that measures how a site is used without using cookies. Information such as the pages viewed, where the visit came from, country or region, device and browser type, and how long the page took to load is sent to Cloudflare. We use the information collected to understand visits and how the site is performing."
+          },
+          {
+            "ja": "各サービスのデータの取り扱いについては、ページ下部の関連リンクから確認できます。",
+            "en": "For how each service handles data, see the related links at the bottom of this page."
           }
         ]
       },
@@ -507,6 +529,16 @@
         "ja": "Google のプライバシーポリシー",
         "en": "Google Privacy Policy",
         "url": "https://policies.google.com/privacy"
+      },
+      {
+        "ja": "Google のサービスを使うサイトから集めた情報の、Google での使われ方",
+        "en": "How Google uses information from sites that use its services",
+        "url": "https://policies.google.com/technologies/partner-sites"
+      },
+      {
+        "ja": "Google アナリティクス オプトアウト アドオン",
+        "en": "Google Analytics Opt-out Browser Add-on",
+        "url": "https://tools.google.com/dlpage/gaoptout"
       },
       {
         "ja": "GitHub のプライバシーに関する説明（英語）",
